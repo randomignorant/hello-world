@@ -177,6 +177,135 @@ def load_meal():
     d = json.load(open(MEAL, encoding='utf-8'))
     return {(s['id'], v['id']): v['translation'] for s in d for v in s['verses']}, [s['translation'] for s in d]
 
+# ---------- Arapca ipuclari: okuma kartinda gosterilecek kisa bilgilerin cumledeki yeri ----------
+GUNES = 'تثدذرزسشصضطظلن'   # gunes harfleri
+HARF_ON = {'wa+', 'fa+', 'bi+', 'l:P+', 'l:PRP+', 'ka+'}
+def ipuclari(ws, sifatlar=frozenset()):
+    """ws: bir durak parcasinin kelimeleri [(yazilis, morfoloji, birim anahtarlari)]; sifatlar: corpus'ta sifat (ADJ) da olan lemmalar.
+    Her kelime icin belirtec listesi doner: ad[.alt][:n]; n, isaretlenecek ardisik kelime sayisi (varsayilan 1).
+    Her ipucu parcada bir kez, ilk gectigi yerde isaretlenir."""
+    out, var = [[] for _ in ws], set()
+    def ekle(i, ad, alt='', n=1):
+        if ad in var: return
+        var.add(ad); out[i].append(ad + ('.' + alt if alt else '') + (':%d' % n if n > 1 else ''))
+    K = []
+    for t, m, keys in ws:
+        pre, st, suf = parse(m)
+        K.append((t, set(pre), st, suf, keys))
+    tek = lambda k, *pos: len(k[2]) == 1 and k[2][0]['pos'] in pos           # tek govdeli isim vb.
+    hal = lambda k: next((c for c in ('NOM', 'ACC', 'GEN') if k[2] and c in k[2][-1]['feat']), None)
+    eksiz = lambda k: not (k[1] - {'Al+'})                                   # ال disinda on eki yok
+    zamirli = lambda k: any(x.startswith('S:') for x in k[4])
+    for i, k in enumerate(K):
+        t, P, st, suf, keys = k
+        nx = K[i + 1] if i + 1 < len(K) else None
+        F = [f for s in st for f in s['feat']]
+        # harfler ve on ekler
+        if P & HARF_ON: ekle(i, 'harf')
+        if 'A+' in P or any(s['pos'] == 'INTG' and s['lem'] == 'hal' for s in st): ekle(i, 'soru')
+        if 'sa+' in P: ekle(i, 'sin')
+        if 'ya+' in P or any(s['pos'] == 'VOC' for s in st):
+            ekle(i, 'nida', 'k' if '1S' in suf and not harfler(t).endswith('ي') else '')
+        on = '(?:[وفبكلأ][\u064b-\u0652]*){%d}' % len(P & {'wa+', 'fa+', 'bi+', 'ka+', 'l:P+', 'l:PRP+', 'A+'})   # on ek harfleri
+        if 'Al+' in P:
+            ekle(i, 'el')
+            if re.match('^%sا?ل(?:[%s][\u064b-\u0650\u0652]*)?\u0651' % (on, GUNES), t): ekle(i, 'sems')
+        if (i > 0 or P & {'wa+', 'fa+', 'bi+', 'ka+'}) and not P & {'A+', 'l:P+', 'l:PRP+'} \
+                and re.match('^%sا(?=[ء-ي])' % on, t): ekle(i, 'vasl')   # harekesiz bas elif = vasl elifi
+        if 'INDEF' in F and re.search('[\u064b-\u064d]', t): ekle(i, 'tenvin')
+        # Mushaf yazimi
+        if 'و\u0670' in t: ekle(i, 'resm')
+        if '\u0670' in t: ekle(i, 'ustelif')
+        if '\u06df' in t: ekle(i, 'sessiz')
+        if '\u06e5' in t or '\u06e6' in t: ekle(i, 'kucukharf')
+        if '\u0653' in t: ekle(i, 'med')
+        if 'ة' in t: ekle(i, 'temarbuta')
+        # fiil
+        for s in st:
+            if s['pos'] != 'V': continue
+            f = s['feat']; ki = next((x for x in f if KISI.fullmatch(x)), '')
+            if 'IMPV' in f or 'l:IMPV+' in P: ekle(i, 'emir', 'l' if 'l:IMPV+' in P else '')
+            elif 'PERF' in f: ekle(i, 'mazi')
+            elif 'IMPF' in f: ekle(i, 'muzari')
+            if 'PASS' in f: ekle(i, 'edilgen')
+            if ki in ('3MP', '2MP') and not suf:
+                sk = harfler(t)
+                if sk.endswith('ون') and 'IMPF' in f and not any(x.startswith('MOOD:') for x in f): ekle(i, 'cogulfiil', 'n')
+                elif sk.endswith('وا'): ekle(i, 'cogulfiil', 'a')
+            if ki == '3FS' and 'PERF' in f and not suf and harfler(t).endswith('ت'): ekle(i, 'disil')
+            if ki.endswith('D'): ekle(i, 'ikil')
+            if s['form'] != 'I': ekle(i, 'bab', s['form'])
+            if s['root'] == 'kwn' and s['form'] == 'I' and 'PERF' in f and nx and not nx[1] and any(x['pos'] == 'V' and 'IMPF' in x['feat'] for x in nx[2]) \
+                    and not any(x['pos'] == 'COND' for k2 in K[:i + 1] for x in k2[2]):   # إِن كُنتُمْ تَعْلَمُونَ: 'biliyorsaniz'
+                ekle(i, 'kane', n=2)
+            break
+        # isim
+        for s in st:
+            if s['pos'] not in ('N', 'ADJ'): continue
+            f = s['feat']
+            if 'ACT' in f and 'PCPL' in f: ekle(i, 'fail', 'm' if s['form'] != 'I' else '')
+            if ('MP' in f or 'FP' in f) and not suf and s['lem'] not in ('<insa`n', "nisaA^'"):   # ناس, نساء: kendi kokunden tekili yok
+                sk = harfler(t.replace('\u0670', 'ا'))
+                ekle(i, 'cogulisim', 's' if ('MP' in f and sk[-2:] in ('ون', 'ين')) or ('FP' in f and sk.endswith('ات')) else 'k')
+            if 'MD' in f or 'FD' in f: ekle(i, 'ikil')
+        # zamirler, isaret, ilgi, soru kelimeleri
+        if zamirli(k) and not any(s['pos'] in ('DEM', 'ACC') for s in st) and not ('S:1S' in keys and not harfler(t).endswith('ي')):
+            ekle(i, 'zamir', 'f' if any(s['pos'] == 'V' for s in st) else 'i' if st and st[0]['pos'] in ('N', 'PN', 'ADJ', 'LOC', 'T') else 'h')
+        if any(x.startswith('R:') for x in keys): ekle(i, 'zamirayri')
+        if any(s['pos'] == 'DEM' for s in st): ekle(i, 'isaretzamir')
+        if any(s['lem'] == '{l~a*iY' for s in st): ekle(i, 'ellezi')
+        if any(s['pos'] == 'ACC' and s['lem'] == '<in~' for s in st) and any(s['pos'] == 'PREV' for s in st): ekle(i, 'innema')
+        for s in st:
+            if s['lem'] == 'maA' and s['pos'] in ('REL', 'NEG', 'INTG'): ekle(i, 'ma', {'REL': 'r', 'NEG': 'n', 'INTG': 'i'}[s['pos']])
+            if s['lem'] == 'man' and s['pos'] in ('REL', 'INTG', 'COND'): ekle(i, 'men')
+            if s['pos'] == 'ACC' and s['lem'] in ('<in~', '>an~') and not any(x['pos'] == 'PREV' for x in st):
+                if zamirli(k): ekle(i, 'inne', 'z')
+                elif nx and tek(nx, 'N', 'PN') and eksiz(nx) and hal(nx) == 'ACC': ekle(i, 'inne', n=2)
+            if s['pos'] == 'NEG' and nx:
+                v = next((x for x in nx[2] if x['pos'] == 'V'), None)
+                if s['lem'] == 'laA':
+                    # لَا رَيْبَ / لَآ إِلَٰهَ (üstünlü, tenvinsiz) ve لَا خَوْفٌ (ötreli, tenvinli): 'hiç ... yok'
+                    if tek(nx, 'N') and not nx[1] and not nx[3] and ((hal(nx) == 'ACC' and 'INDEF' not in nx[2][0]['feat'])
+                                                                    or (hal(nx) == 'NOM' and 'INDEF' in nx[2][0]['feat'])): ekle(i, 'la', 'c', 2)
+                    elif v and 'IMPF' in v['feat'] and 'MOOD:JUS' in v['feat']: ekle(i, 'la', 'y', 2)
+                    elif v and 'IMPF' in v['feat'] and not any(x.startswith('MOOD:') for x in v['feat']): ekle(i, 'la', 'n', 2)
+                elif s['lem'] == 'lam' and v: ekle(i, 'lem', n=2)
+                elif s['lem'] == 'lan' and v: ekle(i, 'len', n=2)
+        # harf-i cer, tamlama, sifat, fiil cumlesi
+        if P & {'bi+', 'l:P+', 'ka+'} and tek(k, 'N', 'PN', 'ADJ') and hal(k) == 'GEN': ekle(i, 'harfcer')
+        elif tek(k, 'P') and not suf and nx and tek(nx, 'N', 'PN', 'ADJ') and eksiz(nx) and hal(nx) == 'GEN': ekle(i, 'harfcer', n=2)
+        if nx and tek(k, 'N', 'LOC', 'T') and 'Al+' not in P and 'INDEF' not in F and not suf \
+                and tek(nx, 'N', 'PN') and eksiz(nx) and hal(nx) == 'GEN': ekle(i, 'izafet', n=2)
+        # الْعَلِيمُ الْحَكِيمُ gibi iki sifat (cogu zaman iki haber) sayilmaz: bastaki kelime sifat olarak hic gecmemeli
+        if nx and len(st) == 1 and st[0]['pos'] in ('N', 'PN') and st[0]['lem'] not in sifatlar and tek(nx, 'ADJ') and eksiz(nx) and not nx[3] and hal(k) and hal(k) == hal(nx):
+            if (('Al+' in P or st[0]['pos'] == 'PN' or suf) and 'Al+' in nx[1]) or ('INDEF' in F and 'INDEF' in nx[2][0]['feat']):
+                ekle(i, 'sifat', n=2)
+        if nx and any(s['pos'] == 'V' and 'IMPV' not in s['feat'] and set(s['feat']) & {'3MS', '3FS'} for s in st) \
+                and tek(nx, 'N', 'PN') and eksiz(nx) and hal(nx) == 'NOM':
+            ekle(i, 'fiilbasta', 'c' if set(nx[2][0]['feat']) & {'MP', 'FP'} else '', 2)
+        # son hareke (i'rab): sonu harekeyle biten, harekesi haline uyan ilk tekil isim (cogul, ikil, gayri munsarif degil)
+        sh = re.search('([\u064b-\u0650])[^ء-ي]*$', t)
+        if tek(k, 'N', 'PN', 'ADJ') and not suf and sh and not set(F) & {'MP', 'FP', 'MD', 'FD'} \
+                and hal(k) == {'\u064b': 'ACC', '\u064e': 'ACC', '\u064c': 'NOM', '\u064f': 'NOM', '\u064d': 'GEN', '\u0650': 'GEN'}[sh.group(1)]:
+            ekle(i, 'son', {'NOM': 'u', 'ACC': 'a', 'GEN': 'i'}[hal(k)])
+    # isim cumlesi: parcada fiil ve inne/kane yoksa, belirli bir ismin (ya da zamirin) ardindan belirsiz yalin isim
+    if not any(s['pos'] in ('V', 'ACC') or (s['pos'] == 'NEG' and s['lem'] == 'maA') for k in K for s in k[2]):
+        for i, k in enumerate(K):
+            belirli = (tek(k, 'N', 'PN', 'ADJ') and hal(k) == 'NOM' and not (k[1] - {'Al+', 'wa+', 'fa+'})
+                       and ('Al+' in k[1] or k[2][0]['pos'] == 'PN' or k[3])) \
+                      or (any(x.startswith('R:') for x in k[4]) and not (k[1] - {'wa+', 'fa+'}))
+            for j in range(i + 1, min(i + 5, len(K))) if belirli else ():
+                b = K[j]
+                if tek(b, 'N', 'ADJ') and eksiz(b) and 'Al+' not in b[1] and hal(b) == 'NOM' and 'INDEF' in b[2][0]['feat']:
+                    ekle(i, 'isimcumle', n=j - i + 1); break
+                if not (tek(b, 'P') or b[1] & {'bi+', 'l:P+'} or hal(b) == 'GEN'): break   # arada yalniz harf-i cerli kisim olabilir
+            if 'isimcumle' in var: break
+            nx = K[i + 1] if i + 1 < len(K) else None
+            on = (tek(k, 'P') and k[3]) or (k[1] & {'l:P+', 'bi+'} and tek(k, 'PRON'))   # لَهُمْ، فِيهِ، عَلَيْهِمْ
+            if on and nx and tek(nx, 'N') and eksiz(nx) and 'Al+' not in nx[1] and hal(nx) == 'NOM' and 'INDEF' in nx[2][0]['feat']:
+                ekle(i, 'isimcumle', 'v', 2); break
+    return out
+
 def okuma(words, top, cnt):
     idx = {k: i for i, k in enumerate(top)}
     ayet = collections.defaultdict(list)
@@ -184,6 +313,7 @@ def okuma(words, top, cnt):
     npm = {(c, a): npm_belirtec(u) for c, a, u in load_npm()}
     meal, sure = load_meal()
     segtab, segno, ayetler, need = [], {}, [], {}
+    sifatlar = frozenset(s['lem'] for _, _, _, m, _ in words if m for s in parse(m)[1] if s['pos'] == 'ADJ')
     st = collections.Counter()
     for key in sorted(ayet):
         ws = ayet[key]
@@ -197,7 +327,7 @@ def okuma(words, top, cnt):
             if m is not None:
                 P, G, S = units(t, m); ks = P + G + S
             if not ks or any(k not in idx for k in ks): kayit.append(None); continue
-            kayit.append(((goster(t) if patched else t), tuple(idx[k] for k in ks), fiil_kodu(m)))
+            kayit.append(((goster(t) if patched else t), tuple(idx[k] for k in ks), fiil_kodu(m), m, ks))
         parca, cur = [], []
         for kw, f in zip(kayit, flags):
             cur.append(kw)
@@ -211,10 +341,13 @@ def okuma(words, top, cnt):
         if en < 2: continue
         ref = []
         for i, p in ok:
-            sk = tuple((t, u, v) for t, u, v in p)
+            ip = [','.join(x) for x in ipuclari([(t, m, ks) for t, _, _, m, ks in p], sifatlar)]
+            sk = tuple((t, u, v, x) for (t, u, v, _, _), x in zip(p, ip))
             if sk not in segno:
-                segno[sk] = len(segtab); segtab.append([[t, list(u)] + ([v] if v else []) for t, u, v in p])
-                if len(p) >= 2: need[segno[sk]] = {top[x] for _, u, _ in p for x in u}
+                segno[sk] = len(segtab); segtab.append([[t, list(u)] + ([v] if v or x else []) + ([x] if x else []) for t, u, v, x in sk])
+                if len(p) >= 2: need[segno[sk]] = {top[x] for _, u, _, _ in sk for x in u}
+                for x in ip:
+                    for tk in filter(None, x.split(',')): st['ip:' + re.split('[.:]', tk)[0]] += 1
             ref.append([i, segno[sk]])
         c, a = key
         ayetler.append([c, a, len(parca), 1 if key in TANIDIK_AYET or c in TANIDIK_SURE else 0, meal[key], ref])
@@ -231,6 +364,8 @@ def okuma(words, top, cnt):
         k = best[1] if best else rem[0]
         sira.append(k); rem.remove(k); known.add(k)
     st['ayet'] = len(ayetler); st['parca'] = len(segtab)
+    print('ipucu (parca sayisi):', ' '.join('%s=%d' % (k[3:], v) for k, v in sorted(st.items(), key=lambda x: -x[1]) if k.startswith('ip:')))
+    for k in [k for k in st if k.startswith('ip:')]: del st[k]
     return {'sure': sure, 'parca': segtab, 'ayet': ayetler}, {k: i + 1 for i, k in enumerate(sira)}, st
 
 def okuma_ozet(ok, items, denom):
