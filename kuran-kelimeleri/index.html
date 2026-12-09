@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kur’an Kelimeleri</title>
+<meta name="claude:search" content="Kur’an’da en sık geçen 250 kelimeyi Arapça yazılışı, okunuşu ve Türkçe anlamıyla öğreten kelime kartı uygulaması. Yeni kelimeyi tanıyıp çoktan seçmeli ve hatırlama sorularını cevaplarsın; aralıklı tekrar bilemediğin kelimeyi daha sık getirir. Öğrendikçe dolan lacivert ve turkuaz bir İznik çinisi duvarı ilerlemeyi gösterir. Kur’an kelime ezberi, Quran vocabulary flashcards, Anki benzeri tekrar programı.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday learning: calm, focused, a little celebratory when a tile fills
+   IDEA an Iznik tile panel: every word you learn glazes one tile of the wall
+   PICTURE the 250-tile wall on a cobalt band; in study, one large word card
+   COLOUR white ground, cobalt field #1d3f9b, turquoise #08777b support, coral #cc4326 accent
+   TYPE Amiri for Arabic, Figtree for Turkish
+   LAYOUT one column on phones: band (title, coverage, wall), today panel, tab bar; from 900px the today panel sits beside the band */
+:root{--bg:#fff;--ink:#0e1a3c;--mute:#56617d;--line:#d8def0;--panel:#f3f6fd;--band:#1d3f9b;--bandInk:#fff;--bandMute:#c9d5fb;--pri:#1d3f9b;--priInk:#fff;--arInk:#16337f;--tq:#08777b;--tqbg:#e1f5f4;--co:#cc4326;--cobg:#fce9e4;--t0:rgba(255,255,255,.15);--t1:#43c6c3;--t2:#fff;--t3:#ff8a66;--ar:'Amiri','Scheherazade New','Noto Naskh Arabic','Geeza Pro','Traditional Arabic',serif;--ui:'Figtree',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0a1330;--ink:#e8edfb;--mute:#9ba7c7;--line:#243260;--panel:#101c42;--band:#142d72;--bandMute:#a9b9ec;--pri:#7d97ff;--priInk:#0a1330;--arInk:#bccbff;--tq:#3cc8c5;--tqbg:#0f3a42;--co:#ff8a6b;--cobg:#3e1f1b;--t0:rgba(255,255,255,.1);color-scheme:dark}}
+:root[data-theme=dark]{--bg:#0a1330;--ink:#e8edfb;--mute:#9ba7c7;--line:#243260;--panel:#101c42;--band:#142d72;--bandMute:#a9b9ec;--pri:#7d97ff;--priInk:#0a1330;--arInk:#bccbff;--tq:#3cc8c5;--tqbg:#0f3a42;--co:#ff8a6b;--cobg:#3e1f1b;--t0:rgba(255,255,255,.1);color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 var(--ui);-webkit-text-size-adjust:100%}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--tq);outline-offset:2px}
+[hidden]{display:none!important}
+.ari,[lang=ar]{font-family:var(--ar);font-weight:400}
+#app{height:100%;display:flex;flex-direction:column}
+#main{flex:1;overflow-y:auto}
+.wrap{max-width:760px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right))}
+.band{background:var(--band);color:var(--bandInk);padding:max(20px,env(safe-area-inset-top)) 0 22px}
+h1{font-size:clamp(28px,7vw,36px);line-height:1.05;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h2{font-size:clamp(26px,6vw,32px);line-height:1.1;letter-spacing:-.02em;margin:0 0 12px}
+.sub{margin:6px 0 0;color:var(--bandMute)}
+.levels{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 20px}
+.lv{min-height:36px;border:1px solid rgba(255,255,255,.4);border-radius:99px;padding:0 14px;font-size:14px;background:none;color:var(--bandInk)}
+.lv.on{background:#fff;color:#1d3f9b;border-color:#fff;font-weight:700}
+.lv[aria-disabled=true]{opacity:.65}
+.cov{font-size:clamp(48px,13vw,72px);font-weight:700;line-height:1;letter-spacing:-.03em;margin:0}
+.covl{margin:6px 0 0;color:var(--bandMute)}
+.meter{height:8px;border-radius:99px;background:rgba(255,255,255,.18);margin:14px 0 18px;overflow:hidden}
+.meter i{display:block;height:100%;width:0;background:var(--t1);border-radius:99px;transition:width .5s}
+.wall{display:grid;grid-template-columns:repeat(25,minmax(0,1fr));gap:3px}
+.wall i{aspect-ratio:1;border-radius:2px;background:var(--t0);cursor:pointer}
+.wall i.s1{background:var(--t1)}.wall i.s2{background:var(--t2)}.wall i.s3{background:var(--t3)}
+.meter,.wall,.legend{max-width:520px}
+.legend{display:flex;flex-wrap:wrap;gap:4px 16px;margin:12px 0 0;font-size:13px;color:var(--bandMute)}
+.legend span::before{content:'';display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:-1px;background:var(--c)}
+.today{margin:20px 0 14px;padding:18px;border:1px solid var(--line);border-radius:18px;background:var(--panel);display:grid;gap:12px}
+.tl{margin:0;font-size:14px;font-weight:600;color:var(--mute)}
+.tbig{margin:0;font-size:22px;font-weight:700;line-height:1.25}
+.btn{min-height:52px;border-radius:14px;border:0;padding:0 20px;font-weight:700;font-size:17px}
+.btn.pri{background:var(--pri);color:var(--priInk)}
+.btn.ghost{background:var(--bg);color:var(--ink);border:1.5px solid var(--line)}
+.btn.link{background:none;color:var(--mute);min-height:44px;font-weight:600;font-size:15px}
+.duo{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:0 0 8px}
+.stat{padding:12px 14px;border:1px solid var(--line);border-radius:14px}
+.stat b{display:block;font-size:24px;line-height:1.2}
+.stat span{font-size:13px;color:var(--mute)}
+.sync{font-size:13px;color:var(--mute);margin:10px 0 24px}
+.tabs{border-top:1px solid var(--line);background:var(--bg);padding-bottom:env(safe-area-inset-bottom)}
+.tabs .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.tab{min-height:56px;border:0;background:none;font-weight:600;color:var(--mute);font-size:15px}
+.tab[aria-current=page]{color:var(--pri);box-shadow:inset 0 3px 0 var(--pri)}
+.page{padding-top:max(20px,env(safe-area-inset-top));padding-bottom:24px}
+.search{width:100%;height:48px;border:1.5px solid var(--line);border-radius:12px;padding:0 14px;font-size:16px;background:var(--bg);color:var(--ink)}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0 6px}
+.chip{min-height:40px;padding:0 14px;border-radius:99px;border:1px solid var(--line);background:var(--bg);font-size:14px;font-weight:600}
+.chip[aria-pressed=true],.seg button[aria-pressed=true]{background:var(--pri);color:var(--priInk);border-color:var(--pri)}
+.row{display:grid;grid-template-columns:2.2em 72px minmax(0,1fr) 12px;align-items:center;gap:12px;width:100%;min-height:62px;padding:8px 2px;border:0;border-bottom:1px solid var(--line);background:none;text-align:start}
+.rk{color:var(--mute);font-size:13px;font-variant-numeric:tabular-nums;text-align:end}
+.ra{font-size:26px;color:var(--arInk);line-height:1.5;text-align:center;white-space:nowrap}
+.rm b{display:block;font-weight:600;font-size:15px;line-height:1.3}
+.rm small{color:var(--mute);font-size:13px}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--line)}
+.dot.s1{background:var(--tq)}.dot.s2{background:var(--pri)}.dot.s3{background:var(--co)}
+.empty{color:var(--mute);padding:24px 0}
+.set{display:grid;gap:10px;margin:16px 0;padding:16px;border:1px solid var(--line);border-radius:16px}
+.set h3{margin:0;font-size:16px}
+.set p{margin:0;font-size:14px;color:var(--mute)}
+.seg{display:grid;grid-template-columns:repeat(var(--n,3),minmax(0,1fr));gap:6px}
+.seg button{min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--bg);font-weight:600;font-size:15px;line-height:1.2;padding:4px}
+.sw{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px;font-weight:600}
+.sw input{width:24px;height:24px;accent-color:var(--pri)}
+.danger{color:var(--co)!important;border-color:var(--co)!important}
+.prose{max-width:62ch}
+.prose h3{font-size:18px;margin:24px 0 4px}
+.prose p{margin:0 0 10px}
+.prose a{color:var(--pri)}
+#v-study{position:fixed;inset:0;z-index:5;background:var(--bg);display:flex;flex-direction:column}
+.stop{display:flex;align-items:center;gap:12px;width:100%;max-width:760px;margin:0 auto;padding:max(10px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) 8px max(16px,env(safe-area-inset-left))}
+.x{flex:none;width:44px;height:44px;border:0;border-radius:12px;background:var(--panel);font-size:26px;line-height:1}
+.prog{flex:1;height:8px;border-radius:99px;background:var(--panel);overflow:hidden}
+.prog i{display:block;height:100%;width:0;background:var(--tq);transition:width .3s}
+.cnt{font-size:14px;color:var(--mute);font-variant-numeric:tabular-nums;white-space:nowrap}
+.card{flex:1;overflow-y:auto;width:100%;max-width:760px;margin:0 auto;padding:4px max(16px,env(safe-area-inset-left)) 12px;text-align:center;display:flex;flex-direction:column}
+.cin{margin:auto 0;width:100%}
+.acts{width:100%;max-width:760px;margin:0 auto;display:grid;gap:10px;padding:10px max(16px,env(safe-area-inset-right)) max(16px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left))}
+.tag{display:inline-block;margin:6px 0 0;font-size:13px;font-weight:600;color:var(--tq);background:var(--tqbg);padding:4px 12px;border-radius:99px}
+.word{font-size:clamp(56px,16vw,88px);line-height:1.55;color:var(--arInk);margin:6px 0 0}
+.tr{color:var(--mute);font-size:17px;margin:0 0 4px}
+.ask{color:var(--mute);margin:10px 0 0}
+.mean{font-size:22px;font-weight:700;line-height:1.3;margin:12px 0 4px}
+.mean.big{font-size:clamp(26px,7vw,34px);margin:34px 0 6px}
+.note{margin:8px auto;max-width:34em;text-align:start;font-size:15px}
+.note .ari,.meta .ari{font-size:1.3em;line-height:1.4}
+.meta{font-size:14px;color:var(--mute);margin:6px 0}
+.forms{display:grid;gap:0;margin:10px 0}
+.forms span:first-child{font-size:13px;color:var(--mute)}
+.forms .ari{font-size:25px;line-height:1.7}
+.fb{font-weight:700;font-size:18px;margin:12px 0 0}
+.fb.ok{color:var(--tq)}.fb.bad{color:var(--co)}
+.opts{display:grid;gap:10px}
+.opt{display:flex;align-items:center;gap:12px;min-height:56px;padding:10px 14px;border:1.5px solid var(--line);border-radius:14px;background:var(--bg);text-align:start;font-size:17px;line-height:1.3}
+.opt .k{flex:none;width:26px;height:26px;border-radius:8px;background:var(--panel);font-size:13px;font-weight:700;display:grid;place-items:center;color:var(--mute)}
+.opts.ar .ari{font-size:30px;line-height:1.5;flex:1;text-align:center;padding-right:38px}
+.opt.ok{border-color:var(--tq);background:var(--tqbg)}
+.opt.bad{border-color:var(--co);background:var(--cobg)}
+.opt:disabled{cursor:default;color:inherit}
+.grades{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.gr{min-height:64px;border-radius:14px;border:1.5px solid var(--line);background:var(--bg);display:grid;place-content:center;gap:2px;font-weight:700;font-size:15px}
+.gr small{color:var(--mute);font-size:13px;font-weight:600}
+.gr.g1{border-color:var(--co)}.gr.g3{border-color:var(--tq)}
+@media (max-width:359px){.grades{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.sum{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:20px 0}
+.sum div{padding:14px 8px;border:1px solid var(--line);border-radius:14px}
+.sum b{display:block;font-size:28px}
+.sum span{font-size:13px;color:var(--mute)}
+#sheet{position:fixed;inset:0;z-index:9;background:rgba(5,10,30,.5);display:flex;align-items:flex-end;justify-content:center}
+.sheetbox{position:relative;background:var(--bg);width:100%;max-width:640px;max-height:88%;overflow-y:auto;border-radius:20px 20px 0 0;padding:14px 18px max(20px,env(safe-area-inset-bottom));text-align:center}
+.sheetbox .x{position:absolute;top:12px;right:12px}
+.state{font-size:14px;font-weight:600;margin:10px 0}
+#toast{position:fixed;left:50%;bottom:calc(84px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:20;background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:12px;font-size:15px;max-width:90vw}
+@media (min-width:700px){#sheet{align-items:center}.sheetbox{border-radius:20px}}
+@media (min-width:900px){#v-home{display:grid;grid-template-columns:minmax(0,1fr) 380px;min-height:100%}#v-home>.wrap{width:100%;padding-top:20px}#v-home .today{margin-top:0}}
+@keyframes up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.cin>*{animation:up .22s ease-out both}
+.card.still .cin>*{animation:none}
+@media (prefers-reduced-motion:reduce){.cin>*{animation:none}.meter i,.prog i{transition:none}}
+</style>
+</head>
+<body>
+<div id="app">
+<main id="main">
+<section id="v-home">
+  <header class="band"><div class="wrap">
+    <h1>Kur’an Kelimeleri</h1>
+    <p class="sub">Kur’an’da en sık geçen kelimeler, en sıktan başlayarak.</p>
+    <div class="levels" id="levels">
+      <button class="lv on" aria-pressed="true">Kolay · 1–250</button>
+      <button class="lv" aria-disabled="true" data-a="soon">Orta · 251–500 · yakında</button>
+      <button class="lv" aria-disabled="true" data-a="soon">Zor · 501–750 · yakında</button>
+    </div>
+    <p class="cov" id="cov">%0,0</p>
+    <p class="covl" id="covl">Kur’an metninde tanıdığın kısım</p>
+    <div class="meter" aria-hidden="true"><i id="covbar"></i></div>
+    <div class="wall" id="wall" aria-hidden="true"></div>
+    <div class="legend" id="legend"></div>
+  </div></header>
+  <div class="wrap">
+    <div class="today" id="today"></div>
+    <div class="stats" id="stats"></div>
+    <p class="sync" id="sync"></p>
+  </div>
+</section>
+<section id="v-list" class="page" hidden><div class="wrap">
+  <h2>Kelimeler</h2>
+  <input class="search" id="q" type="search" placeholder="Türkçe ya da Arapça ara" autocomplete="off">
+  <div class="chips" id="filters">
+    <button class="chip" data-f="all" aria-pressed="true">Tümü</button>
+    <button class="chip" data-f="new" aria-pressed="false">Yeni</button>
+    <button class="chip" data-f="learn" aria-pressed="false">Öğreniliyor</button>
+    <button class="chip" data-f="known" aria-pressed="false">Öğrenildi</button>
+  </div>
+  <div id="rows"></div>
+</div></section>
+<section id="v-info" class="page" hidden><div class="wrap">
+  <h2>Ayarlar</h2>
+  <div class="set"><h3>Günde kaç yeni kelime?</h3><div class="seg" id="s-new" style="--n:4"></div><p>Az ama her gün çalışmak, seyrek uzun oturumlardan daha kalıcıdır.</p></div>
+  <div class="set"><h3>Soru tipi</h3><div class="seg" id="s-mode"></div><p id="s-mode-p"></p></div>
+  <div class="set"><label class="sw" for="s-tr">Okunuşu göster (Latin harfleriyle)<input type="checkbox" id="s-tr"></label><p>Yeni kelimede ve cevaptan sonra gösterilir. Soruda gösterilmez; böylece Arapça yazıyı okumaya alışırsın.</p></div>
+  <div class="set"><h3>İlerleme</h3><p id="sync2"></p><button class="btn ghost danger" id="reset" data-a="reset">İlerlemeyi sıfırla</button>
+    <div id="resetq" hidden><p>Bütün kelimelerdeki ilerlemen silinir. Emin misin?</p><div class="duo"><button class="btn ghost" data-a="reset-no">Vazgeç</button><button class="btn pri" data-a="reset-yes">Evet, sıfırla</button></div></div></div>
+  <div class="prose" id="about"></div>
+</div></section>
+</main>
+<nav class="tabs" id="tabs"><div class="wrap">
+  <button class="tab" data-v="home" aria-current="page">Bugün</button>
+  <button class="tab" data-v="list">Kelimeler</button>
+  <button class="tab" data-v="info">Ayarlar</button>
+</div></nav>
+</div>
+<section id="v-study" hidden>
+  <div class="stop"><button class="x" data-a="quit" aria-label="Çalışmayı bitir">×</button><div class="prog"><i id="sbar"></i></div><span class="cnt" id="scount"></span></div>
+  <div class="card" id="card" aria-live="polite"></div>
+  <div class="acts" id="acts"></div>
+</section>
+<div id="sheet" hidden></div>
+<div id="toast" hidden></div>
+<script type="application/json" id="kelimeler">{"meta":{"kelime":77430,"birim":110166,"k250":79.2,"k500":86.4,"k750":89.9,"kelimeKapsam250":70.4,"tamamlama":{"cozulemedi":193,"tam":1247,"onek":17}},"kelimeler":[{"id":"P_3awa","r":1,"ar":"وَ","tr":"ve","m":"ve","x":"Kelimenin başına bitişik yazılır: وَقَالَ ve dedi. Yeminde: andolsun (وَاللَّيْلِ). Bazen “-iken”.","n":9566,"k":"ek","kok":"","f":["وَلَا","وَمَا","وَاللَّهُ"]},{"id":"S_3a3MP","r":2,"ar":"ـهُمْ","tr":"-hüm / -him","m":"onları, onların, onlara","x":"Zamir eki (eril çoğul). لَهُمْ onlar için · عَلَيْهِمْ onların üzerine · قُلُوبُهُمْ kalpleri","n":3444,"k":"ek","kok":"","f":["لَهُمْ","عَلَيْهِمْ","مِنْهُمْ"]},{"id":"S_3a3MS","r":3,"ar":"ـهُ","tr":"-hû / -hî","m":"onu, onun, ona (eril / o şey)","x":"Zamir eki (eril tekil). بِهِ onunla · لَهُ onun · رَسُولَهُ O’nun elçisi","n":3373,"k":"ek","kok":"","f":["بِهِۦ","لَهُۥ","عَلَيْهِ"]},{"id":"L_3amin","r":4,"ar":"مِنْ","tr":"min","m":"-den, -dan; -den bir kısmı","x":"مِنْ قَبْلُ daha önce · مِمَّا = مِنْ + مَا. Dikkat: مَنْ (kim) ile karıştırma.","n":3226,"k":"harf","kok":"","f":["مِن","مِنْهُمْ","مِنْهَا"]},{"id":"P_3afa","r":5,"ar":"فَ","tr":"fe","m":"o halde, böylece, hemen sonra","x":"Bitişik yazılır, sıra ve sonuç bildirir: فَلَمَّا …ınca da · فَإِنَّ çünkü, elbette","n":2990,"k":"ek","kok":"","f":["فَلَا","فَلَمَّا","فَإِذَا"]},{"id":"P_3ali","r":6,"ar":"لِ","tr":"li","m":"için, -e; -in (aitlik)","x":"Bitişik yazılır, zamirle لَـ olur: لَهُ onun · لِلَّهِ Allah’a, Allah için. Fiille: -sın diye, -sın","n":2817,"k":"ek","kok":"","f":["لَهُمْ","لَهُۥ","لَكُمْ"]},{"id":"L_3a_7bll_7eah","r":7,"ar":"اللّٰه","tr":"Allah","m":"Allah","x":"Kur’an’da en sık geçen isim. لِلَّهِ Allah’a ait · بِاللَّهِ Allah’a (iman)","n":2704,"k":"ozel","kok":"","f":["اللَّهِ","بِاللَّهِ","لِلَّهِ"]},{"id":"P_3abi","r":8,"ar":"بِ","tr":"bi","m":"ile, -de, -e (vasıtasıyla)","x":"Bitişik yazılır. بِالْحَقِّ hak ile · بِمَا -dığı şey sebebiyle · Yeminde: andolsun","n":2538,"k":"ek","kok":"","f":["بِهِۦ","بِمَا","بِاللَّهِ"]},{"id":"L_3amaA","r":9,"ar":"مَا","tr":"mâ","m":"şey (ki), -dığı şey; değil; ne?","x":"Üç kullanım: -dığı şey (ilgi), değil (olumsuz), ne? (soru). مَا كَانُوا olmadılar","n":2532,"k":"harf","kok":"","f":["مَا","بِمَا","إِنَّمَا"]},{"id":"S_3a2MP","r":10,"ar":"ـكُمْ","tr":"-küm","m":"sizi, sizin, size","x":"Zamir eki (2. çoğul). لَكُمْ sizin için · عَلَيْكُمْ üzerinize · رَبُّكُمْ Rabbiniz","n":2323,"k":"ek","kok":"","f":["لَكُمْ","عَلَيْكُمْ","مِنكُمْ"]},{"id":"L_3alaA","r":11,"ar":"لَا","tr":"lâ","m":"hayır, yok, değil; -me! (yasak)","x":"لَا رَيْبَ hiç şüphe yok · لَا يَعْلَمُونَ bilmezler · لَا تَفْعَلُوا yapmayın","n":1736,"k":"harf","kok":"","f":["لَا","أَفَلَا","أَلَّا"]},{"id":"L_3afiY","r":12,"ar":"فِي","tr":"fî","m":"-de, -da, içinde; hakkında","x":"فِيهِ onda · فِيهَا orada, onda · فِي سَبِيلِ اللَّهِ Allah yolunda","n":1701,"k":"harf","kok":"","f":["فِى","فِيهَا","فِيهِ"]},{"id":"L_3a_3cin_7e","r":13,"ar":"إِنَّ","tr":"inne","m":"şüphesiz, muhakkak","x":"Cümleyi pekiştirir. إِنَّا şüphesiz biz · إِنَّهُ şüphesiz o · إِنَّمَا ancak, sadece","n":1682,"k":"harf","kok":"","f":["إِنَّ","إِنَّهُۥ","إِنَّا"]},{"id":"V_3aqwl_3aI","r":14,"ar":"قَالَ","tr":"kâle","m":"demek, söylemek","x":"قَالَ dedi · يَقُولُ der, diyor · قُلْ de! · قَالُوا dediler","n":1618,"k":"fiil","kok":"ق و ل","f":["قَالَ","قُلْ","قَالُوا۟"]},{"id":"L_3a_7bl_7ea_2aiY","r":15,"ar":"الَّذِي","tr":"ellezî","m":"o kimse ki, -an/-en","x":"İlgi zamiri. الَّذِينَ آمَنُوا iman edenler · الَّتِي (dişil)","n":1461,"k":"harf","kok":"","f":["الَّذِينَ","الَّذِى","لِلَّذِينَ"]},{"id":"L_3aEalaY_60","r":16,"ar":"عَلَى","tr":"alâ","m":"üzerine, üstünde; -e karşı","x":"عَلَيْهِ onun üzerine · عَلَى كُلِّ شَيْءٍ قَدِيرٌ her şeye gücü yeter","n":1445,"k":"harf","kok":"","f":["عَلَىٰ","عَلَيْهِ","عَلَيْهِمْ"]},{"id":"V_3akwn_3aI","r":17,"ar":"كَانَ","tr":"kâne","m":"olmak; idi","x":"كَانَ idi, oldu · يَكُونُ olur · كُنْتُمْ idiniz · كُنْ ol!","n":1357,"k":"fiil","kok":"ك و ن","f":["كَانَ","كَانُوا۟","كُنتُمْ"]},{"id":"S_3a3FS","r":18,"ar":"ـهَا","tr":"-hâ","m":"onu, onun, ona (dişil / o şey)","x":"Zamir eki. فِيهَا orada · مِنْهَا ondan · Cansız çoğulları da gösterir.","n":1195,"k":"ek","kok":"","f":["فِيهَا","بِهَا","مِنْهَا"]},{"id":"S_3a1P","r":19,"ar":"ـنَا","tr":"-nâ","m":"bizi, bizim, bize; (fiilde) biz","x":"رَبَّنَا Rabbimiz · إِنَّا şüphesiz biz · جَعَلْنَا kıldık","n":1176,"k":"ek","kok":"","f":["إِنَّا","لَنَا","بِـَٔايَٰتِنَا"]},{"id":"S_3a2MS","r":20,"ar":"ـكَ","tr":"-ke","m":"seni, senin, sana","x":"رَبُّكَ Rabbin · إِلَيْكَ sana · لَكَ senin için","n":1147,"k":"ek","kok":"","f":["رَبِّكَ","إِلَيْكَ","لَكَ"]},{"id":"S_3a1S","r":21,"ar":"ـِي / ـنِي","tr":"-î / -nî","m":"beni, benim, bana","x":"رَبِّي Rabbim · إِنِّي şüphesiz ben · اغْفِرْ لِي beni bağışla","n":1097,"k":"ek","kok":"","f":["إِنِّى","رَبِّى","لِى"]},{"id":"P_3ala","r":22,"ar":"لَ","tr":"le","m":"elbette, mutlaka","x":"Pekiştirme harfi, bitişik yazılır. لَقَدْ andolsun ki · لَآيَاتٍ elbette ayetler","n":997,"k":"ek","kok":"","f":["لَقَدْ","لَءَايَٰتٍ","لَفِى"]},{"id":"L_3arab_7e","r":23,"ar":"رَبّ","tr":"Rab","m":"Rab; terbiye eden, sahip","x":"رَبِّ Rabbim! · رَبُّكَ Rabbin · رَبُّ الْعَالَمِينَ âlemlerin Rabbi","n":975,"k":"isim","kok":"ر ب ب","f":["رَبِّ","رَبِّكَ","رَبِّى"]},{"id":"L_3aman","r":24,"ar":"مَنْ","tr":"men","m":"kim; kim ki, o kimse","x":"Soru (kim?) ya da ilgi (kim ki). مَنْ يَشَاءُ dilediği kimse · Dikkat: مِنْ (-den) değil.","n":871,"k":"harf","kok":"","f":["مَن","لِمَن","أَفَمَن"]},{"id":"L_3a_3cilaY_60","r":25,"ar":"إِلَى","tr":"ilâ","m":"-e, -a; -e doğru, -e kadar","x":"إِلَيْهِ ona · إِلَى اللَّهِ Allah’a","n":742,"k":"harf","kok":"","f":["إِلَىٰ","إِلَيْهِ","إِلَيْكَ"]},{"id":"L_3a_3cin","r":26,"ar":"إِنْ","tr":"in","m":"eğer; değil (olumsuz)","x":"Çoğunlukla şart: إِنْ كُنْتُمْ eğer … iseniz. Bazen: إِنْ هُوَ إِلَّا o … başkası değil","n":690,"k":"harf","kok":"","f":["إِن","لَئِن"]},{"id":"L_3a_3cil_7eaA","r":27,"ar":"إِلَّا","tr":"illâ","m":"ancak, -den başka, hariç","x":"لَا إِلٰهَ إِلَّا اللَّهُ Allah’tan başka ilah yoktur","n":664,"k":"harf","kok":"","f":["إِلَّا"]},{"id":"L_3a_3ean","r":28,"ar":"أَنْ","tr":"en","m":"-mek, -mesi; -sın diye","x":"Fiili mastara çevirir: أَنْ تَقُولُوا demeniz · أَلَّا = أَنْ + لَا -memek","n":626,"k":"harf","kok":"","f":["أَن","أَلَّا","كَأَن"]},{"id":"V_3aAmn_3aIV","r":29,"ar":"آمَنَ","tr":"âmene","m":"iman etmek, inanmak","x":"آمَنُوا iman ettiler · يُؤْمِنُونَ iman ederler · الَّذِينَ آمَنُوا iman edenler","n":533,"k":"fiil","kok":"أ م ن","f":["ءَامَنُوا۟","يُؤْمِنُونَ","ءَامَنَّا"]},{"id":"L_3a_2aa_60lik","r":30,"ar":"ذٰلِكَ","tr":"zâlike","m":"şu, o (uzak işaret)","x":"كَذٰلِكَ işte böyle · تِلْكَ şu (dişil) · ذٰلِكُمْ işte bu (size)","n":520,"k":"harf","kok":"","f":["ذَٰلِكَ","كَذَٰلِكَ","تِلْكَ"]},{"id":"P_3aa","r":31,"ar":"أَ","tr":"e","m":"…mı? (soru eki)","x":"Kelimenin başına gelir: أَلَمْ تَرَ görmedin mi? · أَفَلَا …mez misiniz?","n":513,"k":"ek","kok":"","f":["أَلَمْ","أَفَلَا","أَوَلَمْ"]},{"id":"L_3aEan","r":32,"ar":"عَنْ","tr":"an","m":"-den, -dan; hakkında","x":"عَنْهُ ondan · عَمَّا = عَنْ + مَا · رَضِيَ اللَّهُ عَنْهُمْ Allah onlardan razı oldu","n":465,"k":"harf","kok":"","f":["عَن","عَنْهُمْ","عَمَّا"]},{"id":"R_3a3MS","r":33,"ar":"هُوَ","tr":"hüve","m":"o (eril)","x":"وَهُوَ ve o · هُوَ اللَّهُ O, Allah’tır","n":464,"k":"zamir","kok":"","f":["هُوَ"]},{"id":"L_3a_3earoD","r":34,"ar":"أَرْض","tr":"arz","m":"yer, yeryüzü, toprak","x":"السَّمَاوَاتِ وَالْأَرْضِ gökler ve yer · فِي الْأَرْضِ yeryüzünde","n":460,"k":"isim","kok":"أ ر ض","f":["الْأَرْضِ"]},{"id":"R_3a3MP","r":35,"ar":"هُمْ","tr":"hüm","m":"onlar","x":"وَهُمْ ve onlar · هُمُ الْمُفْلِحُونَ kurtuluşa erenler onlardır","n":437,"k":"zamir","kok":"","f":["هُمْ"]},{"id":"L_3a_3ci_2aaA","r":36,"ar":"إِذَا","tr":"izâ","m":"-dığı zaman, -ınca","x":"وَإِذَا قِيلَ لَهُمْ onlara denildiği zaman · فَإِذَا …ınca (hemen)","n":423,"k":"harf","kok":"","f":["إِذَا","أَءِذَا"]},{"id":"L_3aqad","r":37,"ar":"قَدْ","tr":"kad","m":"gerçekten, muhakkak (olmuştur)","x":"Geçmişle kesinlik: قَدْ أَفْلَحَ kurtuluşa ermiştir · لَقَدْ andolsun ki","n":406,"k":"harf","kok":"","f":["لَقَدْ","قَدْ"]},{"id":"L_3ayawom","r":38,"ar":"يَوْم","tr":"yevm","m":"gün","x":"يَوْمَ الْقِيَامَةِ kıyamet günü · الْيَوْمَ bugün","n":404,"k":"isim","kok":"ي و م","f":["يَوْمَ","الْيَوْمَ","أَيَّامٍ"]},{"id":"L_3aqawom","r":39,"ar":"قَوْم","tr":"kavm","m":"kavim, topluluk, halk","x":"يَا قَوْمِ ey kavmim! · لِقَوْمٍ يَعْلَمُونَ bilen bir topluluk için","n":383,"k":"isim","kok":"ق و م","f":["يَٰقَوْمِ","لِّقَوْمٍ","قَوْمًا"]},{"id":"L_3a_27aAya_60t","r":40,"ar":"آيَة","tr":"âyet","m":"ayet; işaret, delil, mucize","x":"Çoğulu آيَات (âyât) · بِآيَاتِنَا ayetlerimizi","n":382,"k":"isim","kok":"أ ي ي","f":["بِـَٔايَٰتِنَا","بِـَٔايَٰتِ","لَءَايَٰتٍ"]},{"id":"V_3aElm_3aI","r":41,"ar":"عَلِمَ","tr":"alime","m":"bilmek","x":"يَعْلَمُ bilir · يَعْلَمُونَ bilirler · اعْلَمُوا bilin!","n":381,"k":"fiil","kok":"ع ل م","f":["يَعْلَمُونَ","يَعْلَمُ","تَعْلَمُونَ"]},{"id":"L_3ayaA","r":42,"ar":"يَا","tr":"yâ","m":"ey!","x":"Seslenme: يَا قَوْمِ ey kavmim! · يَا أَيُّهَا الَّذِينَ آمَنُوا ey iman edenler!","n":361,"k":"harf","kok":"","f":["يَٰٓأَيُّهَا","يَٰقَوْمِ","يَٰٓأَهْلَ"]},{"id":"L_3akul_7e","r":43,"ar":"كُلّ","tr":"küll","m":"her, hep, bütün","x":"كُلِّ شَيْءٍ her şey · كُلُّهُمْ onların hepsi","n":359,"k":"harf","kok":"ك ل ل","f":["كُلِّ","بِكُلِّ","لِّكُلِّ"]},{"id":"L_3alam","r":44,"ar":"لَمْ","tr":"lem","m":"-medi, -madı (geçmiş olumsuz)","x":"لَمْ يَعْلَمْ bilmedi · أَلَمْ تَرَ görmedin mi?","n":353,"k":"harf","kok":"","f":["لَمْ","أَلَمْ","أَوَلَمْ"]},{"id":"L_3a_3ean_7e","r":45,"ar":"أَنَّ","tr":"enne","m":"-dığı, -diğini (ki)","x":"اعْلَمُوا أَنَّ اللَّهَ … bilin ki Allah … · بِأَنَّهُمْ onların … olmaları sebebiyle","n":343,"k":"harf","kok":"","f":["أَنَّ","أَنَّهُمْ","بِأَنَّهُمْ"]},{"id":"V_3ajEl_3aI","r":46,"ar":"جَعَلَ","tr":"ceale","m":"kılmak, yapmak, koymak","x":"جَعَلْنَا kıldık · جَعَلَ لَكُمُ sizin için kıldı","n":340,"k":"fiil","kok":"ج ع ل","f":["جَعَلَ","جَعَلْنَا","جَعَلْنَٰهُ"]},{"id":"L_3avum_7e","r":47,"ar":"ثُمَّ","tr":"sümme","m":"sonra, sonra da","x":"ثُمَّ إِلَيْهِ تُرْجَعُونَ sonra O’na döndürüleceksiniz","n":338,"k":"harf","kok":"","f":["ثُمَّ"]},{"id":"L_3arasuwl","r":48,"ar":"رَسُول","tr":"resûl","m":"elçi, peygamber","x":"Çoğulu رُسُل elçiler · رَسُولُ اللَّهِ Allah’ın elçisi","n":331,"k":"isim","kok":"ر س ل","f":["رَسُولَهُۥ","رَسُولٌ","رَسُولًا"]},{"id":"L_3aEa_2aaAb","r":49,"ar":"عَذَاب","tr":"azâb","m":"azap, ceza","x":"عَذَابٌ أَلِيمٌ acı bir azap","n":322,"k":"isim","kok":"ع ذ ب","f":["عَذَابٌ","عَذَابًا","الْعَذَابِ"]},{"id":"L_3aha_60_2aaA","r":50,"ar":"هٰذَا","tr":"hâzâ","m":"bu","x":"هٰذِهِ bu (dişil) · هٰؤُلَاءِ bunlar","n":318,"k":"harf","kok":"","f":["هَٰذَا","هَٰٓؤُلَآءِ","هَٰذِهِ"]},{"id":"L_3asamaA_5e_27","r":51,"ar":"سَمَاء","tr":"semâ","m":"gök, sema","x":"Çoğulu سَمَاوَات gökler · السَّمَاوَاتِ وَالْأَرْضِ gökler ve yer","n":310,"k":"isim","kok":"س م و","f":["السَّمَٰوَٰتِ","السَّمَآءِ","سَمَٰوَٰتٍ"]},{"id":"P_3aka","r":52,"ar":"كَ","tr":"ke","m":"gibi","x":"Bitişik yazılır. كَذٰلِكَ işte böyle · كَمَا -dığı gibi","n":306,"k":"ek","kok":"","f":["كَذَٰلِكَ","كَمَا","كَمَثَلِ"]},{"id":"V_3aAty_3aI","r":53,"ar":"أَتَى","tr":"etâ","m":"gelmek; (بِ ile) getirmek","x":"يَأْتِي gelir · فَأْتُوا بِـ getirin! · أَتَى أَمْرُ اللَّهِ Allah’ın emri geldi","n":302,"k":"fiil","kok":"أ ت ي","f":["يَأْتِىَ","يَأْتِ","فَأْتُوا۟"]},{"id":"L_3anafos","r":54,"ar":"نَفْس","tr":"nefs","m":"nefis, can, kişi; kendi","x":"Çoğulu أَنْفُس · أَنْفُسَهُمْ kendilerini · كُلُّ نَفْسٍ her can","n":294,"k":"isim","kok":"ن ف س","f":["أَنفُسَهُمْ","نَفْسٍ","أَنفُسَكُمْ"]},{"id":"V_3akfr_3aI","r":55,"ar":"كَفَرَ","tr":"kefera","m":"inkâr etmek, nankörlük etmek","x":"الَّذِينَ كَفَرُوا inkâr edenler · يَكْفُرُونَ inkâr ederler","n":287,"k":"fiil","kok":"ك ف ر","f":["كَفَرُوا۟","كَفَرَ","يَكْفُرُونَ"]},{"id":"L_3a_24aYo_27","r":56,"ar":"شَيْء","tr":"şey’","m":"şey","x":"كُلِّ شَيْءٍ her şey · شَيْئًا bir şey (olumsuzda: hiçbir şey)","n":282,"k":"isim","kok":"ش ي أ","f":["شَىْءٍ","شَيْـًٔا","بِشَىْءٍ"]},{"id":"L_3a_3eaw","r":57,"ar":"أَوْ","tr":"ev","m":"veya, yahut","x":"Seçenek bildirir: أَوْ أَشَدُّ ya da daha şiddetli","n":280,"k":"harf","kok":"","f":["أَوْ"]},{"id":"V_3ajyA_3aI","r":58,"ar":"جَاءَ","tr":"câe","m":"gelmek","x":"جَاءَهُمْ onlara geldi · جَاءَ بِـ getirdi","n":278,"k":"fiil","kok":"ج ي أ","f":["جَآءَ","جَآءَهُمْ","جَآءَكُمْ"]},{"id":"V_3aEml_3aI","r":59,"ar":"عَمِلَ","tr":"amile","m":"yapmak, işlemek (amel)","x":"تَعْمَلُونَ yapıyorsunuz · عَمِلُوا الصَّالِحَاتِ salih ameller işlediler","n":275,"k":"fiil","kok":"ع م ل","f":["تَعْمَلُونَ","يَعْمَلُونَ","عَمِلُوا۟"]},{"id":"L_3a_3ci_2a","r":60,"ar":"إِذْ","tr":"iz","m":"hani, o zaman ki; çünkü","x":"وَإِذْ قَالَ hani … demişti · إِذًا o halde, o takdirde","n":270,"k":"harf","kok":"","f":["إِذْ","إِذًا"]},{"id":"V_3arAy_3aI","r":61,"ar":"رَأَى","tr":"raâ","m":"görmek","x":"أَلَمْ تَرَ görmedin mi? · يَرَوْا görürler · أَرَأَيْتُمْ ne dersiniz?","n":266,"k":"fiil","kok":"ر أ ي","f":["تَرَ","يَرَوْا۟","أَرَءَيْتُمْ"]},{"id":"L_3abayon","r":62,"ar":"بَيْنَ","tr":"beyne","m":"arası, arasında","x":"بَيْنَهُمْ aralarında · بَيْنَ يَدَيْهِ önünde, ondan önce","n":265,"k":"harf","kok":"ب ي ن","f":["بَيْنَ","بَيْنَهُمْ","بَيْنَهُمَا"]},{"id":"L_3akita_60b","r":63,"ar":"كِتَاب","tr":"kitâb","m":"kitap, yazı","x":"أَهْلُ الْكِتَابِ Kitap ehli · Kur’an yazımında الْكِتَٰب","n":260,"k":"isim","kok":"ك ت ب","f":["الْكِتَٰبَ","كِتَٰبٌ","كِتَٰبًا"]},{"id":"X_3anaas","r":64,"ar":"النَّاس","tr":"en-nâs","m":"insanlar","x":"لِلنَّاسِ insanlara · يَا أَيُّهَا النَّاسُ ey insanlar!","n":247,"k":"isim","kok":"أ ن س","f":["النَّاسِ","لِلنَّاسِ","بِالنَّاسِ"]},{"id":"L_3aHaq_7e","r":65,"ar":"حَقّ","tr":"hakk","m":"hak, gerçek, doğru","x":"بِالْحَقِّ hak ile, gerçekle · الْحَقُّ gerçek olan","n":246,"k":"isim","kok":"ح ق ق","f":["بِالْحَقِّ","الْحَقُّ","حَقًّا"]},{"id":"V_3anzl_3aIV","r":66,"ar":"أَنْزَلَ","tr":"enzele","m":"indirmek","x":"أُنْزِلَ indirildi · أَنْزَلْنَا indirdik · نَزَّلَ (parça parça) indirdi","n":243,"k":"fiil","kok":"ن ز ل","f":["أُنزِلَ","أَنزَلْنَا","أَنزَلْنَٰهُ"]},{"id":"L_3aqabol","r":67,"ar":"قَبْلَ","tr":"kable","m":"önce","x":"مِنْ قَبْلُ daha önce · قَبْلِهِمْ onlardan önce","n":242,"k":"harf","kok":"ق ب ل","f":["قَبْلُ","قَبْلِهِمْ","قَبْلِكَ"]},{"id":"V_3a_24yA_3aI","r":68,"ar":"شَاءَ","tr":"şâe","m":"dilemek, istemek","x":"يَشَاءُ diler · مَنْ يَشَاءُ dilediği kimse · إِنْ شَاءَ اللَّهُ Allah dilerse","n":236,"k":"fiil","kok":"ش ي أ","f":["يَشَآءُ","شَآءَ","نَشَآءُ"]},{"id":"V_3aAty_3aIV","r":69,"ar":"آتَى","tr":"âtâ","m":"vermek","x":"آتَيْنَا verdik · أُوتُوا kendilerine verildi · آتُوا الزَّكَاةَ zekâtı verin","n":235,"k":"fiil","kok":"أ ت ي","f":["أُوتُوا۟","ءَاتَيْنَا","أُوتِىَ"]},{"id":"L_3a_3euwla_60_5e_7dik","r":70,"ar":"أُولٰئِكَ","tr":"ülâike","m":"onlar, işte onlar (uzak işaret)","x":"أُولٰئِكَ هُمُ işte onlar …dır","n":204,"k":"harf","kok":"","f":["أُو۟لَٰٓئِكَ"]},{"id":"L_3amu_26omin","r":71,"ar":"مُؤْمِن","tr":"mü’min","m":"mümin, inanan","x":"Çoğulu الْمُؤْمِنُونَ / الْمُؤْمِنِينَ müminler","n":202,"k":"isim","kok":"أ م ن","f":["الْمُؤْمِنِينَ","مُّؤْمِنِينَ","الْمُؤْمِنُونَ"]},{"id":"L_3alaw","r":72,"ar":"لَوْ","tr":"lev","m":"eğer … olsaydı, keşke","x":"لَوْ شَاءَ اللَّهُ Allah dileseydi · وَلَوْ … olsa bile","n":201,"k":"harf","kok":"","f":["لَوْ","أَوَلَوْ"]},{"id":"S_3a3FP","r":73,"ar":"ـهُنَّ","tr":"-hünne","m":"onları, onların (kadınlar)","x":"Zamir eki (dişil çoğul). عَلَيْهِنَّ onların üzerine · لَهُنَّ onlar için","n":198,"k":"ek","kok":"","f":["عَلَيْهِنَّ","لَهُنَّ","فِيهِنَّ"]},{"id":"L_3aEind","r":74,"ar":"عِنْدَ","tr":"inde","m":"yanında, katında","x":"عِنْدَ اللَّهِ Allah katında · عِنْدَهُ onun yanında","n":197,"k":"harf","kok":"ع ن د","f":["عِندَ","عِندَهُۥ","عِندَنَا"]},{"id":"L_3abaEod","r":75,"ar":"بَعْدَ","tr":"ba’de","m":"sonra","x":"مِنْ بَعْدِ -den sonra · بَعْدَهُمْ onlardan sonra","n":196,"k":"harf","kok":"ب ع د","f":["بَعْدِ","بَعْدِهِۦ","بَعْدِهِمْ"]},{"id":"V_3axlq_3aI","r":76,"ar":"خَلَقَ","tr":"halaka","m":"yaratmak","x":"خَلَقَكُمْ sizi yarattı · خَلَقْنَا yarattık","n":184,"k":"fiil","kok":"خ ل ق","f":["خَلَقَ","خَلَقْنَا","يَخْلُقُ"]},{"id":"L_3axayor","r":77,"ar":"خَيْر","tr":"hayr","m":"hayır, iyilik; daha hayırlı","x":"خَيْرٌ لَكُمْ sizin için daha hayırlı","n":178,"k":"isim","kok":"خ ي ر","f":["خَيْرٌ","خَيْرًا","بِخَيْرٍ"]},{"id":"L_3asabiyl","r":78,"ar":"سَبِيل","tr":"sebîl","m":"yol","x":"فِي سَبِيلِ اللَّهِ Allah yolunda","n":176,"k":"isim","kok":"س ب ل","f":["سَبِيلِ","سَبِيلًا","السَّبِيلِ"]},{"id":"V_3adEw_3aI","r":79,"ar":"دَعَا","tr":"deâ","m":"çağırmak, dua etmek","x":"يَدْعُونَ çağırırlar, yalvarırlar · ادْعُ çağır, dua et!","n":170,"k":"fiil","kok":"د ع و","f":["يَدْعُونَ","تَدْعُونَ","ادْعُوا۟"]},{"id":"V_3awqy_3aVIII","r":80,"ar":"اتَّقَى","tr":"ittekâ","m":"sakınmak, takva sahibi olmak","x":"اتَّقُوا اللَّهَ Allah’tan sakının · لَعَلَّكُمْ تَتَّقُونَ umulur ki sakınırsınız","n":166,"k":"fiil","kok":"و ق ي","f":["اتَّقُوا۟","تَتَّقُونَ","يَتَّقُونَ"]},{"id":"L_3a_3eamor","r":81,"ar":"أَمْر","tr":"emr","m":"emir, iş","x":"أَمْرُ اللَّهِ Allah’ın emri · الْأَمْرُ iş, buyruk","n":166,"k":"isim","kok":"أ م ر","f":["أَمْرًا","الْأَمْرِ","أَمْرُ"]},{"id":"L_3amaE","r":82,"ar":"مَعَ","tr":"mea","m":"ile, beraber","x":"مَعَهُ onunla beraber · إِنَّ اللَّهَ مَعَ الصَّابِرِينَ","n":163,"k":"harf","kok":"م ع","f":["مَعَ","مَعَهُۥ","مَعَكُمْ"]},{"id":"L_3aEaliym","r":83,"ar":"عَلِيم","tr":"alîm","m":"her şeyi bilen","x":"Allah’ın sıfatı: إِنَّ اللَّهَ عَلِيمٌ Allah her şeyi bilendir","n":163,"k":"isim","kok":"ع ل م","f":["عَلِيمٌ","الْعَلِيمُ","عَلِيمًا"]},{"id":"L_3alam_7eaA","r":84,"ar":"لَمَّا","tr":"lemmâ","m":"-ınca, -dığı zaman","x":"فَلَمَّا جَاءَهُمْ onlara gelince · Geniş zamanla: henüz …-medi","n":159,"k":"harf","kok":"","f":["لَمَّا"]},{"id":"S_3a3D","r":85,"ar":"ـهُمَا","tr":"-hümâ","m":"o ikisini, o ikisinin","x":"Zamir eki (ikil). بَيْنَهُمَا ikisinin arası · لَهُمَا o ikisi için","n":157,"k":"ek","kok":"","f":["بَيْنَهُمَا","عَلَيْهِمَا","لَهُمَا"]},{"id":"L_3abaEoD","r":86,"ar":"بَعْض","tr":"ba’z","m":"bazı, bir kısım","x":"بَعْضُهُمْ onların bir kısmı · بَعْضُكُمْ لِبَعْضٍ birbirinize","n":157,"k":"harf","kok":"ب ع ض","f":["بَعْضٍ","بَعْضُهُمْ","بِبَعْضٍ"]},{"id":"L_3akaAfir","r":87,"ar":"كَافِر","tr":"kâfir","m":"kâfir, inkârcı","x":"Çoğulu الْكَافِرُونَ / الْكَافِرِينَ inkârcılar","n":153,"k":"isim","kok":"ك ف ر","f":["الْكَٰفِرِينَ","لِلْكَٰفِرِينَ","الْكَٰفِرُونَ"]},{"id":"L_3agayor","r":88,"ar":"غَيْر","tr":"gayr","m":"başka, -den başka; -siz","x":"بِغَيْرِ حَقٍّ haksız yere · غَيْرَ اللَّهِ Allah’tan başkası","n":147,"k":"harf","kok":"غ ي ر","f":["بِغَيْرِ","غَيْرَ","غَيْرُهُۥٓ"]},{"id":"L_3a_3cila_60h","r":89,"ar":"إِلٰه","tr":"ilâh","m":"ilah, tanrı","x":"لَا إِلٰهَ إِلَّا هُوَ O’ndan başka ilah yoktur","n":147,"k":"isim","kok":"أ ل ه","f":["إِلَٰهَ","إِلَٰهًا","ءَالِهَةً"]},{"id":"L_3ajan_7eap","r":90,"ar":"جَنَّة","tr":"cennet","m":"cennet, bahçe","x":"Çoğulu جَنَّات cennetler, bahçeler · جَنَّاتٍ تَجْرِي … akan cennetler","n":146,"k":"isim","kok":"ج ن ن","f":["جَنَّٰتٍ","الْجَنَّةِ","جَنَّةٌ"]},{"id":"L_3anaAr","r":91,"ar":"نَار","tr":"nâr","m":"ateş, cehennem ateşi","x":"أَصْحَابُ النَّارِ cehennemlikler","n":145,"k":"isim","kok":"ن و ر","f":["النَّارِ","نَارًا","نَّارٍ"]},{"id":"V_3ak_2ab_3aII","r":92,"ar":"كَذَّبَ","tr":"kezzebe","m":"yalanlamak","x":"كَذَّبُوا بِآيَاتِنَا ayetlerimizi yalanladılar","n":145,"k":"fiil","kok":"ك ذ ب","f":["كَذَّبُوا۟","كَذَّبَ","كَذَّبَتْ"]},{"id":"L_3aduwn","r":93,"ar":"دُونَ","tr":"dûne","m":"başka, -den başka; beri","x":"مِنْ دُونِ اللَّهِ Allah’tan başka · مِنْ دُونِهِ O’ndan başka","n":144,"k":"harf","kok":"د و ن","f":["دُونِ","دُونِهِۦ"]},{"id":"V_3ahdy_3aI","r":94,"ar":"هَدَى","tr":"hedâ","m":"doğru yola iletmek","x":"يَهْدِي مَنْ يَشَاءُ dilediğini doğru yola iletir · اهْدِنَا bizi ilet","n":143,"k":"fiil","kok":"ه د ي","f":["يَهْدِى","يَهْدِ","هَدَىٰنَا"]},{"id":"L_3a_7bbon","r":95,"ar":"ابْن","tr":"ibn","m":"oğul; (çoğul) oğullar","x":"بَنِي إِسْرَائِيلَ İsrailoğulları · يَا بُنَيَّ yavrucuğum · Çoğulu أَبْنَاء / بَنُون","n":142,"k":"isim","kok":"ب ن و","f":["بَنِىٓ","يَٰبَنِىٓ","ابْنُ"]},{"id":"L_3aHat_7eaY_60","r":96,"ar":"حَتَّى","tr":"hattâ","m":"-e kadar, ta ki","x":"حَتَّى يَأْتِيَ … gelinceye kadar","n":142,"k":"harf","kok":"","f":["حَتَّىٰ"]},{"id":"L_3a_3eam","r":97,"ar":"أَمْ","tr":"em","m":"yoksa, veya (soruda)","x":"أَمْ يَقُولُونَ yoksa … mı diyorlar?","n":137,"k":"harf","kok":"","f":["أَمْ","أَمَّن","أَمَّا"]},{"id":"V_3arwd_3aIV","r":98,"ar":"أَرَادَ","tr":"erâde","m":"istemek, irade etmek","x":"يُرِيدُ ister · أَرَادَ اللَّهُ Allah istedi","n":137,"k":"fiil","kok":"ر و د","f":["يُرِيدُ","أَرَادَ","يُرِيدُونَ"]},{"id":"L_3aSa_60liH","r":99,"ar":"صَالِح","tr":"sâlih","m":"iyi, salih; (çoğul) salih ameller","x":"عَمِلُوا الصَّالِحَاتِ salih ameller işlediler · الصَّالِحِينَ salihler","n":136,"k":"isim","kok":"ص ل ح","f":["الصَّٰلِحَٰتِ","صَٰلِحًا","الصَّٰلِحِينَ"]},{"id":"L_3amuwsaY_60","r":100,"ar":"مُوسَى","tr":"Mûsâ","m":"Hz. Mûsâ","x":"Kur’an’da adı en çok geçen peygamber.","n":136,"k":"ozel","kok":"","f":["مُوسَىٰ","يَٰمُوسَىٰ"]},{"id":"V_3atbE_3aVIII","r":101,"ar":"اتَّبَعَ","tr":"ittebea","m":"uymak, tabi olmak","x":"اتَّبِعُوا uyun · يَتَّبِعُونَ uyarlar","n":135,"k":"fiil","kok":"ت ب ع","f":["اتَّبَعَ","يَتَّبِعُونَ","تَتَّبِعُوا۟"]},{"id":"L_3aqalob","r":102,"ar":"قَلْب","tr":"kalb","m":"kalp, gönül","x":"Çoğulu قُلُوب · قُلُوبُهُمْ kalpleri","n":132,"k":"isim","kok":"ق ل ب","f":["قُلُوبِهِمْ","قُلُوبِ","قُلُوبِكُمْ"]},{"id":"L_3ala_60kin","r":103,"ar":"لٰكِنْ","tr":"lâkin","m":"fakat, ama","x":"Şeddeli hali لٰكِنَّ (lâkinne) · وَلٰكِنَّ أَكْثَرَهُمْ fakat çoğu …","n":130,"k":"harf","kok":"","f":["لَٰكِنِ"]},{"id":"L_3aEabod","r":104,"ar":"عَبْد","tr":"abd","m":"kul","x":"Çoğulu عِبَاد · عِبَادِي kullarım · عَبْدُهُ O’nun kulu","n":130,"k":"isim","kok":"ع ب د","f":["عِبَادِهِۦ","عِبَادِنَا","عِبَادِى"]},{"id":"V_3arsl_3aIV","r":105,"ar":"أَرْسَلَ","tr":"ersele","m":"göndermek","x":"أَرْسَلْنَا gönderdik · أَرْسَلْنَاكَ seni gönderdik","n":130,"k":"fiil","kok":"ر س ل","f":["أَرْسَلْنَا","أَرْسَلْنَٰكَ","أَرْسَلَ"]},{"id":"L_3aZaAlim","r":106,"ar":"ظَالِم","tr":"zâlim","m":"zalim, haksızlık eden","x":"Çoğulu الظَّالِمُونَ / الظَّالِمِينَ zalimler","n":129,"k":"isim","kok":"ظ ل م","f":["الظَّٰلِمِينَ","الظَّٰلِمُونَ","لِلظَّٰلِمِينَ"]},{"id":"V_3aAx_2a_3aI","r":107,"ar":"أَخَذَ","tr":"ehaze","m":"almak, tutmak, yakalamak","x":"فَأَخَذَهُمُ onları yakaladı · خُذُوا alın, tutun","n":127,"k":"fiil","kok":"أ خ ذ","f":["أَخَذْنَا","أَخَذَ","فَأَخَذَتْهُمُ"]},{"id":"L_3abal","r":108,"ar":"بَلْ","tr":"bel","m":"hayır, bilakis, aksine","x":"بَلْ هُمْ bilakis onlar …","n":127,"k":"harf","kok":"","f":["بَلْ"]},{"id":"L_3a_3eahol","r":109,"ar":"أَهْل","tr":"ehl","m":"halk, aile; sahip, ehil","x":"أَهْلُ الْكِتَابِ Kitap ehli · أَهْلَهُ ailesi","n":127,"k":"isim","kok":"أ ه ل","f":["أَهْلِ","يَٰٓأَهْلَ","أَهْلِهِۦ"]},{"id":"V_3aAx_2a_3aVIII","r":110,"ar":"اتَّخَذَ","tr":"ittehaze","m":"edinmek","x":"اتَّخَذُوا مِنْ دُونِهِ O’ndan başka … edindiler","n":124,"k":"fiil","kok":"أ خ ذ","f":["اتَّخَذُوا۟","اتَّخَذَ","تَتَّخِذُوا۟"]},{"id":"L_3alaEal_7e","r":111,"ar":"لَعَلَّ","tr":"lealle","m":"umulur ki, belki","x":"لَعَلَّكُمْ تَعْقِلُونَ umulur ki aklınızı kullanırsınız","n":123,"k":"harf","kok":"","f":["لَعَلَّكُمْ","لَعَلَّهُمْ","لَعَلَّ"]},{"id":"R_3a2MP","r":112,"ar":"أَنْتُمْ","tr":"entüm","m":"siz","x":"وَأَنْتُمْ تَعْلَمُونَ siz bildiğiniz halde","n":122,"k":"zamir","kok":"","f":["أَنتُمْ"]},{"id":"V_3aEbd_3aI","r":113,"ar":"عَبَدَ","tr":"abede","m":"ibadet etmek, kulluk etmek","x":"نَعْبُدُ kulluk ederiz · اعْبُدُوا اللَّهَ Allah’a kulluk edin","n":121,"k":"fiil","kok":"ع ب د","f":["تَعْبُدُونَ","اعْبُدُوا۟","يَعْبُدُ"]},{"id":"L_3aEaZiym","r":114,"ar":"عَظِيم","tr":"azîm","m":"büyük, yüce","x":"عَذَابٌ عَظِيمٌ büyük bir azap","n":120,"k":"isim","kok":"ع ظ م","f":["عَظِيمٌ","عَظِيمًا","الْعَظِيمُ"]},{"id":"L_3am_7eubiyn","r":115,"ar":"مُبِين","tr":"mübîn","m":"apaçık, açıklayan","x":"كِتَابٌ مُبِينٌ apaçık bir kitap · عَدُوٌّ مُبِينٌ apaçık bir düşman","n":119,"k":"isim","kok":"ب ي ن","f":["مُّبِينٌ","الْمُبِينُ","مُّبِينًا"]},{"id":"P_3asa","r":116,"ar":"سَ","tr":"se","m":"-ecek, -acak (yakın gelecek)","x":"Fiile bitişir: سَيَقُولُونَ diyecekler · Uzak gelecek: سَوْفَ","n":117,"k":"ek","kok":"","f":["سَيَقُولُ","سَيَقُولُونَ","سَتَجِدُنِىٓ"]},{"id":"L_3ar_7eaHiym","r":117,"ar":"رَحِيم","tr":"rahîm","m":"çok merhametli","x":"غَفُورٌ رَحِيمٌ çok bağışlayan, çok merhametli","n":115,"k":"isim","kok":"ر ح م","f":["رَّحِيمٌ","الرَّحِيمُ","رَّحِيمًا"]},{"id":"L_3a_27aAxirap","r":118,"ar":"آخِرَة","tr":"âhiret","m":"ahiret","x":"بِالْآخِرَةِ ahirete · الدُّنْيَا وَالْآخِرَةِ dünya ve ahiret","n":115,"k":"isim","kok":"أ خ ر","f":["الْءَاخِرَةِ","بِالْءَاخِرَةِ"]},{"id":"L_3ad_7eunoyaA","r":119,"ar":"دُنْيَا","tr":"dünyâ","m":"dünya; en yakın","x":"الْحَيَاةُ الدُّنْيَا dünya hayatı","n":115,"k":"isim","kok":"د ن و","f":["الدُّنْيَا"]},{"id":"L_3araHomap","r":120,"ar":"رَحْمَة","tr":"rahmet","m":"rahmet, merhamet","x":"بِرَحْمَتِهِ rahmetiyle","n":114,"k":"isim","kok":"ر ح م","f":["رَحْمَةً","رَحْمَتِهِۦ","بِرَحْمَةٍ"]},{"id":"V_3aZlm_3aI","r":121,"ar":"ظَلَمَ","tr":"zaleme","m":"zulmetmek, haksızlık etmek","x":"ظَلَمُوا أَنْفُسَهُمْ kendilerine zulmettiler · لَا يُظْلَمُونَ haksızlığa uğratılmazlar","n":110,"k":"fiil","kok":"ظ ل م","f":["ظَلَمُوا۟","يُظْلَمُونَ","ظَلَمَ"]},{"id":"L_3alan","r":122,"ar":"لَنْ","tr":"len","m":"asla …-meyecek","x":"Geleceği olumsuz yapar: لَنْ تَفْعَلُوا asla yapamayacaksınız","n":106,"k":"harf","kok":"","f":["لَن"]},{"id":"V_3awjd_3aI","r":123,"ar":"وَجَدَ","tr":"vecede","m":"bulmak","x":"لَا يَجِدُونَ bulamazlar · وَجَدْنَا bulduk","n":106,"k":"fiil","kok":"و ج د","f":["تَجِدَ","يَجِدُونَ","وَجَدْنَا"]},{"id":"L_3aEilom","r":124,"ar":"عِلْم","tr":"ilm","m":"ilim, bilgi","x":"بِغَيْرِ عِلْمٍ bilgisizce · أُوتُوا الْعِلْمَ kendilerine ilim verilenler","n":105,"k":"isim","kok":"ع ل م","f":["عِلْمٍ","الْعِلْمِ","عِلْمًا"]},{"id":"V_3asAl_3aI","r":125,"ar":"سَأَلَ","tr":"seele","m":"sormak; istemek","x":"يَسْأَلُونَكَ sana soruyorlar · لَا أَسْأَلُكُمْ sizden istemiyorum","n":105,"k":"fiil","kok":"س أ ل","f":["أَسْـَٔلُكُمْ","يَسْـَٔلُونَكَ","سَأَلْتَهُم"]},{"id":"L_3a_3eajor","r":126,"ar":"أَجْر","tr":"ecr","m":"ecir, mükâfat, ücret","x":"أَجْرٌ عَظِيمٌ büyük bir mükâfat","n":105,"k":"isim","kok":"أ ج ر","f":["أَجْرًا","أَجْرٌ","أَجْرِىَ"]},{"id":"L_3aEaziyz","r":127,"ar":"عَزِيز","tr":"azîz","m":"üstün, güçlü, yenilmez","x":"الْعَزِيزُ الْحَكِيمُ Azîz ve Hakîm","n":101,"k":"isim","kok":"ع ز ز","f":["الْعَزِيزُ","عَزِيزٌ","عَزِيزًا"]},{"id":"L_3a_3eabaA_5e","r":128,"ar":"أَب","tr":"eb","m":"baba; (çoğul) atalar","x":"Çoğulu آبَاء · آبَاؤُنَا atalarımız · يَا أَبَتِ babacığım","n":100,"k":"isim","kok":"أ ب و","f":["لِأَبِيهِ","يَٰٓأَبَتِ","ءَابَآءَنَا"]},{"id":"L_3aHakiym","r":129,"ar":"حَكِيم","tr":"hakîm","m":"hikmet sahibi","x":"عَلِيمٌ حَكِيمٌ bilen, hikmet sahibi","n":97,"k":"isim","kok":"ح ك م","f":["حَكِيمٌ","الْحَكِيمُ","حَكِيمًا"]},{"id":"V_3axrj_3aIV","r":130,"ar":"أَخْرَجَ","tr":"ahrace","m":"çıkarmak","x":"فَأَخْرَجْنَا çıkardık · يُخْرِجُهُمْ onları çıkarır","n":93,"k":"fiil","kok":"خ ر ج","f":["فَأَخْرَجْنَا","أَخْرَجَ","يُخْرِجُ"]},{"id":"V_3aAkl_3aI","r":131,"ar":"أَكَلَ","tr":"ekele","m":"yemek","x":"كُلُوا yiyin · تَأْكُلُونَ yiyorsunuz","n":93,"k":"fiil","kok":"أ ك ل","f":["كُلُوا۟","تَأْكُلُونَ","يَأْكُلُونَ"]},{"id":"L_3a_2auw","r":132,"ar":"ذُو","tr":"zû","m":"sahibi, -li","x":"ذُو فَضْلٍ lütuf sahibi · ذِي الْقُرْبَى akraba · ذَاتِ (dişil)","n":93,"k":"harf","kok":"ذ و","f":["ذُو","ذِى","بِذَاتِ"]},{"id":"L_3ahal","r":133,"ar":"هَلْ","tr":"hel","m":"…mı? (soru)","x":"هَلْ يَسْتَوِي hiç … eşit olur mu?","n":93,"k":"harf","kok":"","f":["هَلْ"]},{"id":"L_3aqawol","r":134,"ar":"قَوْل","tr":"kavl","m":"söz","x":"قَوْلًا söz · الْقَوْلُ söz, hüküm","n":92,"k":"isim","kok":"ق و ل","f":["قَوْلًا","الْقَوْلُ","قَوْلَ"]},{"id":"L_3adiyn","r":135,"ar":"دِين","tr":"dîn","m":"din; ceza, hesap","x":"يَوْمِ الدِّينِ hesap günü","n":91,"k":"isim","kok":"د ي ن","f":["الدِّينِ","دِينَهُمْ","دِينِكُمْ"]},{"id":"L_3agafuwr","r":136,"ar":"غَفُور","tr":"gafûr","m":"çok bağışlayan","x":"إِنَّ اللَّهَ غَفُورٌ رَحِيمٌ","n":91,"k":"isim","kok":"غ ف ر","f":["غَفُورٌ","غَفُورًا","الْغَفُورُ"]},{"id":"V_3alys_3aI","r":137,"ar":"لَيْسَ","tr":"leyse","m":"değildir, yoktur","x":"لَيْسَ لَهُمْ onların … yoktur · أَلَيْسَ … değil mi?","n":89,"k":"fiil","kok":"ل ي س","f":["لَيْسَ","أَلَيْسَ"]},{"id":"L_3a_24ayoTa_60n","r":138,"ar":"شَيْطَان","tr":"şeytân","m":"şeytan","x":"Çoğulu شَيَاطِين","n":88,"k":"isim","kok":"ش ط ن","f":["الشَّيْطَٰنُ","الشَّيَٰطِينَ","شَيْطَٰنٍ"]},{"id":"L_3amalak","r":139,"ar":"مَلَك","tr":"melek","m":"melek","x":"Çoğulu الْمَلَائِكَة melekler","n":88,"k":"isim","kok":"م ل ك","f":["الْمَلَٰٓئِكَةُ","لِلْمَلَٰٓئِكَةِ","مَلَكٌ"]},{"id":"L_3amaval","r":140,"ar":"مَثَل","tr":"mesel","m":"misal, örnek, benzetme","x":"كَمَثَلِ … misali gibi · ضَرَبَ مَثَلًا bir misal verdi","n":87,"k":"isim","kok":"م ث ل","f":["مَثَلًا","كَمَثَلِ","مَثَلُ"]},{"id":"V_3afEl_3aI","r":141,"ar":"فَعَلَ","tr":"feale","m":"yapmak","x":"يَفْعَلُونَ yaparlar · لَمْ تَفْعَلُوا yapmazsanız","n":87,"k":"fiil","kok":"ف ع ل","f":["يَفْعَلُونَ","تَفْعَلُوا۟","يَفْعَلُ"]},{"id":"V_3anZr_3aI","r":142,"ar":"نَظَرَ","tr":"nazara","m":"bakmak; beklemek","x":"انْظُرْ bak! · يَنْظُرُونَ bakarlar, beklerler","n":87,"k":"fiil","kok":"ن ظ ر","f":["يَنظُرُونَ","انظُرْ","فَيَنظُرُوا۟"]},{"id":"L_3awaliY_7e","r":143,"ar":"وَلِيّ","tr":"velî","m":"dost, koruyucu","x":"Çoğulu أَوْلِيَاء · اللَّهُ وَلِيُّ الَّذِينَ آمَنُوا","n":86,"k":"isim","kok":"و ل ي","f":["أَوْلِيَآءَ","وَلِيًّا","وَلِىٍّ"]},{"id":"L_3amaAl","r":144,"ar":"مَال","tr":"mâl","m":"mal, servet","x":"Çoğulu أَمْوَال · أَمْوَالَهُمْ mallarını","n":86,"k":"isim","kok":"م و ل","f":["أَمْوَٰلَهُمْ","بِأَمْوَٰلِهِمْ","مَالًا"]},{"id":"L_3ahudFY","r":145,"ar":"هُدًى","tr":"hüden","m":"hidayet, doğru yol, rehber","x":"هُدًى لِلْمُتَّقِينَ muttakiler için rehber · الْهُدَى hidayet","n":85,"k":"isim","kok":"ه د ي","f":["هُدًى","الْهُدَىٰ","بِالْهُدَىٰ"]},{"id":"V_3a_2akr_3aI","r":146,"ar":"ذَكَرَ","tr":"zekera","m":"anmak, hatırlamak","x":"اذْكُرُوا anın, hatırlayın · وَاذْكُرْ ve an","n":85,"k":"fiil","kok":"ذ ك ر","f":["وَاذْكُرْ","اذْكُرُوا۟","ذُكِرَ"]},{"id":"V_3aqtl_3aI","r":147,"ar":"قَتَلَ","tr":"katele","m":"öldürmek","x":"قُتِلَ öldürüldü · يَقْتُلُونَ öldürürler","n":84,"k":"fiil","kok":"ق ت ل","f":["قُتِلَ","وَيَقْتُلُونَ","تَقْتُلُونَ"]},{"id":"L_3afaDol","r":148,"ar":"فَضْل","tr":"fadl","m":"lütuf, ihsan","x":"مِنْ فَضْلِهِ lütfundan · ذُو الْفَضْلِ lütuf sahibi","n":84,"k":"isim","kok":"ف ض ل","f":["فَضْلِهِۦ","فَضْلُ","فَضْلًا"]},{"id":"L_3alayol","r":149,"ar":"لَيْل","tr":"leyl","m":"gece","x":"اللَّيْلِ وَالنَّهَارِ gece ve gündüz","n":84,"k":"isim","kok":"ل ي ل","f":["الَّيْلِ","بِالَّيْلِ","لَيْلًا"]},{"id":"L_3aSalaw_60p","r":150,"ar":"صَلَاة","tr":"salât","m":"namaz; dua","x":"أَقِيمُوا الصَّلَاةَ namazı dosdoğru kılın · Kur’an yazımında الصَّلَوٰة","n":83,"k":"isim","kok":"ص ل و","f":["الصَّلَوٰةَ","صَلَاتِهِمْ","بِالصَّلَوٰةِ"]},{"id":"L_3akayof","r":151,"ar":"كَيْفَ","tr":"keyfe","m":"nasıl","x":"فَكَيْفَ o halde nasıl · كَيْفَ كَانَ nasıl oldu","n":83,"k":"harf","kok":"","f":["كَيْفَ"]},{"id":"L_3a_3eaw_7eal","r":152,"ar":"أَوَّل","tr":"evvel","m":"ilk, önceki","x":"الْأَوَّلِينَ öncekiler · الْأُولَى ilk (dişil)","n":82,"k":"isim","kok":"أ و ل","f":["الْأَوَّلِينَ","أَوَّلَ","الْأُولَىٰ"]},{"id":"V_3axwf_3aI","r":153,"ar":"خَافَ","tr":"hâfe","m":"korkmak","x":"لَا تَخَفْ korkma! · أَخَافُ korkarım","n":82,"k":"fiil","kok":"خ و ف","f":["أَخَافُ","تَخَفْ","يَخَافُونَ"]},{"id":"R_3a1P","r":154,"ar":"نَحْنُ","tr":"nahnü","m":"biz","x":"نَحْنُ نَزَّلْنَا biz indirdik","n":80,"k":"zamir","kok":"","f":["نَحْنُ"]},{"id":"L_3a_3eakovar","r":155,"ar":"أَكْثَر","tr":"ekser","m":"çoğu, daha çok","x":"أَكْثَرُهُمْ onların çoğu · أَكْثَرَ النَّاسِ insanların çoğu","n":80,"k":"isim","kok":"ك ث ر","f":["أَكْثَرَ","أَكْثَرَهُمْ"]},{"id":"L_3ayad","r":156,"ar":"يَد","tr":"yed","m":"el; kudret","x":"Çoğulu أَيْدِي · بَيْنَ يَدَيْهِ önünde","n":79,"k":"isim","kok":"ي د ي","f":["يَدَيْهِ","أَيْدِيَهُمْ","يَدَىْ"]},{"id":"V_3arjE_3aI","r":157,"ar":"رَجَعَ","tr":"racea","m":"dönmek; döndürmek","x":"إِلَيْهِ تُرْجَعُونَ O’na döndürüleceksiniz","n":78,"k":"fiil","kok":"ر ج ع","f":["تُرْجَعُونَ","يَرْجِعُونَ","تُرْجَعُ"]},{"id":"L_3a_3eaSoHa_60b","r":158,"ar":"أَصْحَاب","tr":"ashâb","m":"arkadaşlar; ehli, halkı","x":"Tekili صَاحِب · أَصْحَابُ الْجَنَّةِ cennetlikler","n":78,"k":"isim","kok":"ص ح ب","f":["أَصْحَٰبُ"]},{"id":"V_3asmE_3aI","r":159,"ar":"سَمِعَ","tr":"semia","m":"işitmek, duymak","x":"سَمِعْنَا وَأَطَعْنَا işittik ve itaat ettik","n":78,"k":"fiil","kok":"س م ع","f":["يَسْمَعُونَ","سَمِعْنَا","سَمِعُوا۟"]},{"id":"V_3aAmr_3aI","r":160,"ar":"أَمَرَ","tr":"emera","m":"emretmek","x":"أُمِرْتُ emrolundum · يَأْمُرُ emreder","n":77,"k":"fiil","kok":"أ م ر","f":["أَمَرَ","أُمِرْتُ","يَأْمُرُ"]},{"id":"L_3ajahan_7eam","r":161,"ar":"جَهَنَّم","tr":"cehennem","m":"cehennem","x":"نَارُ جَهَنَّمَ cehennem ateşi","n":77,"k":"isim","kok":"","f":["جَهَنَّمَ","لِجَهَنَّمَ"]},{"id":"L_3azawoj","r":162,"ar":"زَوْج","tr":"zevc","m":"eş, çift","x":"Çoğulu أَزْوَاج eşler · زَوْجَيْنِ çift","n":76,"k":"isim","kok":"ز و ج","f":["أَزْوَٰجًا","زَوْجٍ","زَوْجَيْنِ"]},{"id":"V_3adxl_3aI","r":163,"ar":"دَخَلَ","tr":"dehale","m":"girmek","x":"ادْخُلُوا girin! · يَدْخُلُونَ الْجَنَّةَ cennete girerler","n":76,"k":"fiil","kok":"د خ ل","f":["ادْخُلُوا۟","دَخَلُوا۟","تَدْخُلُوا۟"]},{"id":"L_3aHayaw_60p","r":164,"ar":"حَيَاة","tr":"hayât","m":"hayat, yaşam","x":"الْحَيَاةِ الدُّنْيَا dünya hayatı · Kur’an yazımında الْحَيَوٰة","n":76,"k":"isim","kok":"ح ي ي","f":["الْحَيَوٰةِ","حَيَاتُنَا","بِالْحَيَوٰةِ"]},{"id":"L_3a_2aikor","r":165,"ar":"ذِكْر","tr":"zikr","m":"zikir, anma; öğüt","x":"ذِكْرِ اللَّهِ Allah’ı anma · الذِّكْرَ Zikir (Kur’an)","n":76,"k":"isim","kok":"ذ ك ر","f":["ذِكْرًا","ذِكْرِ","الذِّكْرَ"]},{"id":"L_3an_7eabiY_7e","r":166,"ar":"نَبِيّ","tr":"nebî","m":"nebi, peygamber","x":"Çoğulu النَّبِيُّونَ / أَنْبِيَاء · يَا أَيُّهَا النَّبِيُّ ey Peygamber!","n":75,"k":"isim","kok":"ن ب و","f":["النَّبِىُّ","النَّبِيِّۦنَ","نَّبِىٍّ"]},{"id":"L_3alawolaA_5e","r":167,"ar":"لَوْلَا","tr":"levlâ","m":"…olmasaydı; …meli değil miydi?","x":"لَوْلَا فَضْلُ اللَّهِ Allah’ın lütfu olmasaydı","n":75,"k":"harf","kok":"","f":["لَوْلَآ"]},{"id":"L_3amivol","r":168,"ar":"مِثْل","tr":"misl","m":"benzer, misli, gibi","x":"مِثْلُهُ onun benzeri · بِمِثْلِهِ onun benzerini","n":74,"k":"harf","kok":"م ث ل","f":["مِثْلَ","مِّثْلِهِۦ","بِمِثْلِ"]},{"id":"L_3axa_60lid","r":169,"ar":"خَالِد","tr":"hâlid","m":"ebedi kalan","x":"خَالِدِينَ فِيهَا orada ebedi kalacaklar","n":74,"k":"isim","kok":"خ ل د","f":["خَٰلِدِينَ","خَٰلِدُونَ","خَٰلِدًا"]},{"id":"L_3afiroEawon","r":170,"ar":"فِرْعَوْن","tr":"Fir’avn","m":"Firavun","x":"Mısır hükümdarı; Mûsâ kıssasında geçer.","n":74,"k":"ozel","kok":"","f":["فِرْعَوْنَ"]},{"id":"L_3a_3eaHad","r":171,"ar":"أَحَد","tr":"ehad","m":"bir, biri; (olumsuzda) hiç kimse","x":"قُلْ هُوَ اللَّهُ أَحَدٌ · لَا … أَحَدًا hiç kimseyi","n":74,"k":"harf","kok":"أ ح د","f":["أَحَدًا","أَحَدٍ","أَحَدَكُمُ"]},{"id":"L_3aEa_60lamiyn","r":172,"ar":"عَالَمِين","tr":"âlemîn","m":"âlemler","x":"رَبِّ الْعَالَمِينَ âlemlerin Rabbi","n":73,"k":"isim","kok":"ع ل م","f":["الْعَٰلَمِينَ","لِّلْعَٰلَمِينَ"]},{"id":"V_3ajzy_3aI","r":173,"ar":"جَزَى","tr":"cezâ","m":"karşılık vermek","x":"نَجْزِي karşılık veririz · تُجْزَوْنَ karşılık görürsünüz","n":73,"k":"fiil","kok":"ج ز ي","f":["نَجْزِى","تُجْزَوْنَ","لِيَجْزِىَ"]},{"id":"L_3a_3ealiym","r":174,"ar":"أَلِيم","tr":"elîm","m":"acı, elem verici","x":"عَذَابٌ أَلِيمٌ acı bir azap","n":72,"k":"isim","kok":"أ ل م","f":["أَلِيمٌ","أَلِيمًا","الْأَلِيمَ"]},{"id":"V_3awHy_3aIV","r":175,"ar":"أَوْحَى","tr":"evhâ","m":"vahyetmek","x":"أَوْحَيْنَا إِلَيْكَ sana vahyettik · يُوحَى vahyolunur","n":72,"k":"fiil","kok":"و ح ي","f":["أَوْحَيْنَآ","يُوحَىٰٓ","أُوحِىَ"]},{"id":"R_3a2MS","r":176,"ar":"أَنْتَ","tr":"ente","m":"sen","x":"إِنَّكَ أَنْتَ şüphesiz sen …","n":71,"k":"zamir","kok":"","f":["أَنتَ"]},{"id":"L_3awajoh","r":177,"ar":"وَجْه","tr":"vech","m":"yüz; rıza","x":"Çoğulu وُجُوه · وَجْهَ اللَّهِ Allah’ın rızası","n":71,"k":"isim","kok":"و ج ه","f":["وَجْهَكَ","وُجُوهَكُمْ","وُجُوهٌ"]},{"id":"L_3aEamal","r":178,"ar":"عَمَل","tr":"amel","m":"amel, iş","x":"Çoğulu أَعْمَال · أَعْمَالُهُمْ amelleri","n":71,"k":"isim","kok":"ع م ل","f":["أَعْمَٰلَهُمْ","عَمَلًا","أَعْمَٰلُكُمْ"]},{"id":"V_3awEd_3aI","r":179,"ar":"وَعَدَ","tr":"vaade","m":"vaat etmek, söz vermek","x":"وَعَدَ اللَّهُ Allah vaat etti · تُوعَدُونَ size vaat edilen","n":71,"k":"fiil","kok":"و ع د","f":["تُوعَدُونَ","وَعَدَ","يُوعَدُونَ"]},{"id":"V_3aTwE_3aIV","r":180,"ar":"أَطَاعَ","tr":"etâa","m":"itaat etmek","x":"أَطِيعُوا اللَّهَ وَالرَّسُولَ Allah’a ve Resule itaat edin","n":71,"k":"fiil","kok":"ط و ع","f":["أَطِيعُوا۟","وَأَطِيعُونِ","وَأَطَعْنَا"]},{"id":"L_3aqaliyl","r":181,"ar":"قَلِيل","tr":"kalîl","m":"az","x":"قَلِيلًا مَا ne kadar az · ثَمَنًا قَلِيلًا az bir bedel","n":70,"k":"isim","kok":"ق ل ل","f":["قَلِيلًا","قَلِيلٌ"]},{"id":"L_3aqiya_60map","r":182,"ar":"قِيَامَة","tr":"kıyâmet","m":"kıyamet","x":"يَوْمَ الْقِيَامَةِ kıyamet günü","n":70,"k":"isim","kok":"ق و م","f":["الْقِيَٰمَةِ"]},{"id":"V_3a_24rk_3aIV","r":183,"ar":"أَشْرَكَ","tr":"eşreke","m":"ortak koşmak (şirk)","x":"لَا تُشْرِكُوا بِهِ شَيْئًا O’na hiçbir şeyi ortak koşmayın","n":70,"k":"fiil","kok":"ش ر ك","f":["يُشْرِكُونَ","أَشْرَكُوا۟","تُشْرِكُونَ"]},{"id":"L_3aquro_27aAn","r":184,"ar":"قُرْآن","tr":"Kur’ân","m":"Kur’an; okuma","x":"الْقُرْآنَ Kur’an’ı","n":70,"k":"isim","kok":"ق ر أ","f":["الْقُرْءَانَ","قُرْءَانًا"]},{"id":"L_3ayawoma_7di_2a","r":185,"ar":"يَوْمَئِذٍ","tr":"yevmeizin","m":"o gün","x":"Çoğunlukla kıyamet günü kastedilir.","n":70,"k":"harf","kok":"","f":["يَوْمَئِذٍ"]},{"id":"L_3a_3cibora_60hiym","r":186,"ar":"إِبْرَاهِيم","tr":"İbrâhîm","m":"Hz. İbrâhîm","x":"مِلَّةَ إِبْرَاهِيمَ İbrâhîm’in dini","n":69,"k":"ozel","kok":"","f":["إِبْرَٰهِيمَ","يَٰٓإِبْرَٰهِيمُ"]},{"id":"L_3a_3euxot","r":187,"ar":"أَخ","tr":"ah","m":"kardeş","x":"أَخِيهِ kardeşi · Çoğulu إِخْوَة / إِخْوَان · Dişili أُخْت kız kardeş","n":69,"k":"isim","kok":"أ خ و","f":["أَخِيهِ","أَخِى","إِخْوَٰنِهِنَّ"]},{"id":"R_3a1S","r":188,"ar":"أَنَا","tr":"ene","m":"ben","x":"إِنِّي أَنَا اللَّهُ şüphesiz ben, ben Allah’ım","n":68,"k":"zamir","kok":"","f":["أَنَا۠"]},{"id":"V_3anfq_3aIV","r":189,"ar":"أَنْفَقَ","tr":"enfaka","m":"harcamak, infak etmek","x":"يُنْفِقُونَ infak ederler · أَنْفِقُوا harcayın","n":67,"k":"fiil","kok":"ن ف ق","f":["يُنفِقُونَ","تُنفِقُوا۟","أَنفَقُوا۟"]},{"id":"V_3agfr_3aI","r":190,"ar":"غَفَرَ","tr":"gafera","m":"bağışlamak","x":"يَغْفِرُ لَكُمْ sizi bağışlar · اغْفِرْ لَنَا bizi bağışla","n":65,"k":"fiil","kok":"غ ف ر","f":["يَغْفِرُ","اغْفِرْ","لِيَغْفِرَ"]},{"id":"L_3abayot","r":191,"ar":"بَيْت","tr":"beyt","m":"ev","x":"Çoğulu بُيُوت evler · الْبَيْتِ Beyt (Kâbe)","n":65,"k":"isim","kok":"ب ي ت","f":["بُيُوتًا","الْبَيْتِ","بُيُوتِ"]},{"id":"L_3ayamiyn","r":192,"ar":"يَمِين","tr":"yemîn","m":"sağ (el, yan); yemin","x":"Çoğulu أَيْمَان yeminler · أَصْحَابُ الْيَمِينِ sağdakiler","n":65,"k":"isim","kok":"ي م ن","f":["الْيَمِينِ","أَيْمَٰنِهِمْ","أَيْمَٰنُكُمْ"]},{"id":"L_3a_3cinsa_60n","r":193,"ar":"إِنْسَان","tr":"insân","m":"insan","x":"الْإِنْسَانَ insanı · Topluca: النَّاس insanlar","n":65,"k":"isim","kok":"أ ن س","f":["الْإِنسَٰنُ","لِلْإِنسَٰنِ"]},{"id":"V_3aDll_3aIV","r":194,"ar":"أَضَلَّ","tr":"edalle","m":"saptırmak","x":"يُضِلُّ مَنْ يَشَاءُ dilediğini sapıklıkta bırakır","n":64,"k":"fiil","kok":"ض ل ل","f":["يُضِلُّ","يُضْلِلِ","أَضَلَّ"]},{"id":"L_3a_3eum_7eap","r":195,"ar":"أُمَّة","tr":"ümmet","m":"ümmet, topluluk","x":"Çoğulu أُمَم ümmetler","n":64,"k":"isim","kok":"أ م م","f":["أُمَّةٍ","أُمَمٍ"]},{"id":"V_3aHbb_3aIV","r":196,"ar":"أَحَبَّ","tr":"ehabbe","m":"sevmek","x":"إِنَّ اللَّهَ يُحِبُّ Allah … sever · لَا يُحِبُّ sevmez","n":64,"k":"fiil","kok":"ح ب ب","f":["يُحِبُّ","تُحِبُّونَ","يُحِبُّونَ"]},{"id":"L_3akaviyr","r":197,"ar":"كَثِير","tr":"kesîr","m":"çok","x":"كَثِيرًا çok · كَثِيرٌ مِنْهُمْ onlardan çoğu","n":63,"k":"isim","kok":"ك ث ر","f":["كَثِيرًا","كَثِيرٍ"]},{"id":"V_3atwb_3aI","r":198,"ar":"تَابَ","tr":"tâbe","m":"tövbe etmek; tövbeyi kabul etmek","x":"تَابُوا tövbe ettiler · فَتَابَ عَلَيْهِ tövbesini kabul etti","n":63,"k":"fiil","kok":"ت و ب","f":["تَابَ","تَابُوا۟","يَتُوبُ"]},{"id":"V_3aSwb_3aIV","r":199,"ar":"أَصَابَ","tr":"esâbe","m":"isabet etmek, başına gelmek","x":"أَصَابَتْهُمْ مُصِيبَةٌ başlarına bir musibet geldi","n":63,"k":"fiil","kok":"ص و ب","f":["تُصِبْهُمْ","أَصَابَ","أَصَابَهُمْ"]},{"id":"L_3amaA_5e_27","r":200,"ar":"مَاء","tr":"mâ’","m":"su","x":"مِنَ السَّمَاءِ مَاءً gökten su","n":62,"k":"isim","kok":"م و ه","f":["مَآءً","الْمَآءَ","بِمَآءٍ"]},{"id":"R_3a3FS","r":201,"ar":"هِيَ","tr":"hiye","m":"o (dişil)","x":"وَهِيَ ve o (dişil)","n":62,"k":"zamir","kok":"","f":["هِىَ"]},{"id":"V_3aksb_3aI","r":202,"ar":"كَسَبَ","tr":"kesebe","m":"kazanmak, elde etmek","x":"بِمَا كَسَبُوا kazandıkları (yaptıkları) yüzünden","n":62,"k":"fiil","kok":"ك س ب","f":["كَسَبَتْ","يَكْسِبُونَ","كَسَبُوا۟"]},{"id":"V_3arzq_3aI","r":203,"ar":"رَزَقَ","tr":"razaka","m":"rızık vermek","x":"وَمِمَّا رَزَقْنَاهُمْ يُنْفِقُونَ verdiğimiz rızıktan harcarlar","n":61,"k":"fiil","kok":"ر ز ق","f":["رَزَقْنَٰهُمْ","رَزَقْنَٰكُمْ","رَزَقَكُمُ"]},{"id":"V_3atlw_3aI","r":204,"ar":"تَلَا","tr":"telâ","m":"okumak; ardından gelmek","x":"تُتْلَى عَلَيْهِمْ onlara okunur · يَتْلُو okur","n":61,"k":"fiil","kok":"ت ل و","f":["تُتْلَىٰ","يَتْلُوا۟","يُتْلَىٰ"]},{"id":"L_3aSaAdiq","r":205,"ar":"صَادِق","tr":"sâdık","m":"doğru sözlü, doğru","x":"إِنْ كُنْتُمْ صَادِقِينَ eğer doğru söyleyenlerseniz","n":59,"k":"isim","kok":"ص د ق","f":["صَٰدِقِينَ","الصَّٰدِقِينَ","لَصَٰدِقُونَ"]},{"id":"V_3anSr_3aI","r":206,"ar":"نَصَرَ","tr":"nasara","m":"yardım etmek, zafer vermek","x":"لَا يُنْصَرُونَ yardım görmezler · انْصُرْنَا bize yardım et","n":59,"k":"fiil","kok":"ن ص ر","f":["يُنصَرُونَ","تُنصَرُونَ","انصُرْنِى"]},{"id":"L_3anisaA_5e_27","r":207,"ar":"نِسَاء","tr":"nisâ’","m":"kadınlar","x":"النِّسَاءِ kadınlar · نِسَاءَكُمْ kadınlarınız","n":59,"k":"isim","kok":"ن س و","f":["النِّسَآءِ","نِسَآءَكُمْ","نِسَآءَهُمْ"]},{"id":"V_3axrj_3aI","r":208,"ar":"خَرَجَ","tr":"harace","m":"çıkmak","x":"يَخْرُجُ çıkar · فَاخْرُجْ çık!","n":59,"k":"fiil","kok":"خ ر ج","f":["يَخْرُجُ","يَخْرُجُوا۟","خَرَجُوا۟"]},{"id":"V_3aqDy_3aI","r":209,"ar":"قَضَى","tr":"kadâ","m":"hükmetmek; bitirmek","x":"قُضِيَ الْأَمْرُ iş bitirildi · قَضَى hükmetti","n":59,"k":"fiil","kok":"ق ض ي","f":["لَقُضِىَ","قُضِىَ","يَقْضِى"]},{"id":"L_3ana_2aiyr","r":210,"ar":"نَذِير","tr":"nezîr","m":"uyarıcı","x":"بَشِيرًا وَنَذِيرًا müjdeleyici ve uyarıcı","n":58,"k":"isim","kok":"ن ذ ر","f":["نَذِيرٌ","نَذِيرًا","وَنُذُرِ"]},{"id":"S_3a2D","r":211,"ar":"ـكُمَا","tr":"-kümâ","m":"siz ikinizi, ikinizin","x":"Zamir eki (ikil). رَبِّكُمَا ikinizin Rabbi (Rahmân suresinde sık geçer)","n":58,"k":"ek","kok":"","f":["رَبِّكُمَا","لَكُمَا"]},{"id":"L_3ar_7eaHoma_60n","r":212,"ar":"الرَّحْمٰن","tr":"er-Rahmân","m":"Rahmân (çok merhametli Allah)","x":"بِسْمِ اللَّهِ الرَّحْمٰنِ الرَّحِيمِ","n":57,"k":"isim","kok":"ر ح م","f":["الرَّحْمَٰنِ","لِلرَّحْمَٰنِ","بِالرَّحْمَٰنِ"]},{"id":"V_3ajry_3aI","r":213,"ar":"جَرَى","tr":"cerâ","m":"akmak","x":"تَجْرِي مِنْ تَحْتِهَا الْأَنْهَارُ altlarından ırmaklar akar","n":57,"k":"fiil","kok":"ج ر ي","f":["تَجْرِى","يَجْرِى"]},{"id":"L_3aqaroyap","r":214,"ar":"قَرْيَة","tr":"karye","m":"şehir, kasaba","x":"Çoğulu قُرَى şehirler","n":57,"k":"isim","kok":"ق ر ي","f":["قَرْيَةٍ","الْقُرَىٰ","الْقَرْيَةِ"]},{"id":"L_3aEayon","r":215,"ar":"عَيْن","tr":"ayn","m":"göz; pınar","x":"Çoğulu أَعْيُن gözler · عُيُون pınarlar","n":57,"k":"isim","kok":"ع ي ن","f":["وَعُيُونٍ","عَيْنًا","بِأَعْيُنِنَا"]},{"id":"L_3a_24ahiyd","r":216,"ar":"شَهِيد","tr":"şehîd","m":"şahit; şehit","x":"Çoğulu شُهَدَاء · عَلَى كُلِّ شَيْءٍ شَهِيدٌ her şeye şahit","n":56,"k":"isim","kok":"ش ه د","f":["شَهِيدًا","شَهِيدٌ","شُهَدَآءَ"]},{"id":"V_3aSbr_3aI","r":217,"ar":"صَبَرَ","tr":"sabera","m":"sabretmek","x":"فَاصْبِرْ sabret! · الَّذِينَ صَبَرُوا sabredenler","n":56,"k":"fiil","kok":"ص ب ر","f":["صَبَرُوا۟","فَاصْبِرْ","وَاصْبِرْ"]},{"id":"V_3amss_3aI","r":218,"ar":"مَسَّ","tr":"messe","m":"dokunmak, (başa) gelmek","x":"مَسَّهُ الضُّرُّ ona bir sıkıntı dokundu","n":56,"k":"fiil","kok":"م س س","f":["مَسَّ","مَسَّهُ","تَمَسُّوهُنَّ"]},{"id":"L_3awalad","r":219,"ar":"وَلَد","tr":"veled","m":"çocuk, evlat","x":"Çoğulu أَوْلَاد çocuklar","n":56,"k":"isim","kok":"و ل د","f":["وَلَدًا","وَلَدٌ","أَوْلَٰدُهُم"]},{"id":"L_3anahaAr","r":220,"ar":"نَهَار","tr":"nehâr","m":"gündüz","x":"اللَّيْلِ وَالنَّهَارِ gece ve gündüz · Dikkat: نَهَر ırmak","n":56,"k":"isim","kok":"ن ه ر","f":["النَّهَارِ"]},{"id":"L_3arizoq","r":221,"ar":"رِزْق","tr":"rızk","m":"rızık","x":"رِزْقًا rızık olarak","n":55,"k":"isim","kok":"ر ز ق","f":["رِزْقًا","الرِّزْقَ","رِّزْقٍ"]},{"id":"V_3aDrb_3aI","r":222,"ar":"ضَرَبَ","tr":"darabe","m":"vurmak; (misal) vermek","x":"ضَرَبَ اللَّهُ مَثَلًا Allah bir misal verdi","n":55,"k":"fiil","kok":"ض ر ب","f":["ضَرَبَ","اضْرِب","ضَرَبُوا۟"]},{"id":"L_3a_3eam_7eaA","r":223,"ar":"أَمَّا","tr":"emmâ","m":"…e gelince, … ise","x":"فَأَمَّا الَّذِينَ آمَنُوا iman edenlere gelince","n":55,"k":"harf","kok":"","f":["أَمَّا"]},{"id":"L_3a_24adiyd","r":224,"ar":"شَدِيد","tr":"şedîd","m":"şiddetli, çetin","x":"شَدِيدُ الْعِقَابِ cezası çetin","n":55,"k":"isim","kok":"ش د د","f":["شَدِيدُ","شَدِيدًا","لَشَدِيدٌ"]},{"id":"V_3aqwm_3aIV","r":225,"ar":"أَقَامَ","tr":"ekâme","m":"dosdoğru kılmak, ayakta tutmak","x":"أَقِيمُوا الصَّلَاةَ namazı dosdoğru kılın","n":54,"k":"fiil","kok":"ق و م","f":["وَأَقِيمُوا۟","وَأَقَامُوا۟","يُقِيمُونَ"]},{"id":"L_3anahar","r":226,"ar":"نَهَر","tr":"nehr","m":"ırmak, nehir","x":"Çoğulu أَنْهَار ırmaklar · Dikkat: نَهَار gündüz","n":54,"k":"isim","kok":"ن ه ر","f":["الْأَنْهَٰرُ","وَأَنْهَٰرٌ"]},{"id":"L_3ajamiyE","r":227,"ar":"جَمِيع","tr":"cemî’","m":"hepsi, toplu","x":"جَمِيعًا hep birlikte","n":53,"k":"harf","kok":"ج م ع","f":["جَمِيعًا","جَمِيعٌ"]},{"id":"V_3aDll_3aI","r":228,"ar":"ضَلَّ","tr":"dalle","m":"sapmak, yolunu şaşırmak","x":"ضَلُّوا saptılar · ضَلَّ عَنْهُمْ onlardan kaybolup gitti","n":53,"k":"fiil","kok":"ض ل ل","f":["ضَلَّ","ضَلُّوا۟","يَضِلُّ"]},{"id":"V_3aqtl_3aIII","r":229,"ar":"قَاتَلَ","tr":"kâtele","m":"savaşmak","x":"قَاتِلُوا فِي سَبِيلِ اللَّهِ Allah yolunda savaşın","n":53,"k":"fiil","kok":"ق ت ل","f":["يُقَٰتِلُوكُمْ","يُقَٰتِلُونَكُمْ","يُقَٰتِلُونَ"]},{"id":"V_3alqy_3aIV","r":230,"ar":"أَلْقَى","tr":"elkâ","m":"atmak, bırakmak","x":"فَأَلْقَى عَصَاهُ asasını attı","n":53,"k":"fiil","kok":"ل ق ي","f":["وَأَلْقَيْنَا","أَلْقُوا۟","يُلْقِى"]},{"id":"V_3azyd_3aI","r":231,"ar":"زَادَ","tr":"zâde","m":"artırmak, artmak","x":"فَزَادَهُمُ اللَّهُ Allah onlarınkini artırdı","n":52,"k":"fiil","kok":"ز ي د","f":["يَزِيدُ","زَادَهُمْ"]},{"id":"V_3abEv_3aI","r":232,"ar":"بَعَثَ","tr":"bease","m":"göndermek; diriltmek","x":"يُبْعَثُونَ diriltilirler · بَعَثْنَا gönderdik","n":52,"k":"fiil","kok":"ب ع ث","f":["يُبْعَثُونَ","بَعَثْنَا","بَعَثَ"]},{"id":"L_3axaloq","r":233,"ar":"خَلْق","tr":"halk","m":"yaratma, yaratılış","x":"خَلْقِ السَّمَاوَاتِ göklerin yaratılışı","n":52,"k":"isim","kok":"خ ل ق","f":["الْخَلْقَ","خَلْقٍ","خَلْقًا"]},{"id":"L_3amujorim","r":234,"ar":"مُجْرِم","tr":"mücrim","m":"suçlu, günahkâr","x":"Çoğulu الْمُجْرِمُونَ / الْمُجْرِمِينَ","n":52,"k":"isim","kok":"ج ر م","f":["الْمُجْرِمِينَ","الْمُجْرِمُونَ","مُّجْرِمِينَ"]},{"id":"L_3ataHot","r":235,"ar":"تَحْتَ","tr":"tahte","m":"alt, altında","x":"مِنْ تَحْتِهَا altından","n":51,"k":"harf","kok":"ت ح ت","f":["تَحْتِهَا","تَحْتَ","تَحْتِهِمُ"]},{"id":"L_3abay_7eina_60t","r":236,"ar":"بَيِّنَات","tr":"beyyinât","m":"apaçık deliller","x":"بِالْبَيِّنَاتِ apaçık delillerle · Tekili بَيِّنَة","n":51,"k":"isim","kok":"ب ي ن","f":["بِالْبَيِّنَٰتِ","بَيِّنَٰتٍ","الْبَيِّنَٰتُ"]},{"id":"L_3abaSiyr","r":237,"ar":"بَصِير","tr":"basîr","m":"her şeyi gören","x":"وَاللَّهُ بَصِيرٌ بِمَا تَعْمَلُونَ","n":51,"k":"isim","kok":"ب ص ر","f":["بَصِيرٌ","بَصِيرًا","الْبَصِيرُ"]},{"id":"L_3amawot","r":238,"ar":"مَوْت","tr":"mevt","m":"ölüm","x":"بَعْدَ مَوْتِهَا ölümünden sonra","n":50,"k":"isim","kok":"م و ت","f":["الْمَوْتِ","مَوْتِهَا"]},{"id":"L_3aniEomap","r":239,"ar":"نِعْمَة","tr":"ni’met","m":"nimet","x":"نِعْمَةَ اللَّهِ Allah’ın nimeti","n":50,"k":"isim","kok":"ن ع م","f":["نِعْمَتَ","نِعْمَةَ","نِعْمَتَهُۥ"]},{"id":"L_3asuw_5e_27","r":240,"ar":"سُوء","tr":"sû’","m":"kötülük","x":"سُوءَ الْعَذَابِ azabın en kötüsü","n":50,"k":"isim","kok":"س و أ","f":["سُوٓءُ","السُّوٓءَ","سُوٓءًا"]},{"id":"L_3a_3eajal","r":241,"ar":"أَجَل","tr":"ecel","m":"süre, vade, ecel","x":"أَجَلٍ مُسَمًّى belirlenmiş bir süre","n":50,"k":"isim","kok":"أ ج ل","f":["أَجَلٍ","أَجَلُهُمْ","أَجَلَهُنَّ"]},{"id":"V_3afry_3aVIII","r":242,"ar":"افْتَرَى","tr":"ifterâ","m":"uydurmak, iftira etmek","x":"افْتَرَى عَلَى اللَّهِ كَذِبًا Allah’a karşı yalan uydurdu","n":50,"k":"fiil","kok":"ف ر ي","f":["يَفْتَرُونَ","افْتَرَىٰ","افْتَرَىٰهُ"]},{"id":"L_3amut_7eaqiyn","r":243,"ar":"مُتَّقِين","tr":"müttekîn","m":"muttakiler, sakınanlar","x":"هُدًى لِلْمُتَّقِينَ · Tekili مُتَّقِي","n":49,"k":"isim","kok":"و ق ي","f":["الْمُتَّقِينَ","لِلْمُتَّقِينَ","الْمُتَّقُونَ"]},{"id":"L_3agayob","r":244,"ar":"غَيْب","tr":"gayb","m":"gayb, görünmeyen","x":"يُؤْمِنُونَ بِالْغَيْبِ gayba iman ederler","n":49,"k":"isim","kok":"غ ي ب","f":["الْغَيْبِ","بِالْغَيْبِ"]},{"id":"L_3aEaduw_7e","r":245,"ar":"عَدُوّ","tr":"aduvv","m":"düşman","x":"عَدُوٌّ مُبِينٌ apaçık bir düşman · Çoğulu أَعْدَاء","n":49,"k":"isim","kok":"ع د و","f":["عَدُوٌّ","عَدُوًّا","أَعْدَآءً"]},{"id":"V_3aEql_3aI","r":246,"ar":"عَقَلَ","tr":"akale","m":"akletmek, düşünüp anlamak","x":"أَفَلَا تَعْقِلُونَ akletmez misiniz?","n":49,"k":"fiil","kok":"ع ق ل","f":["تَعْقِلُونَ","يَعْقِلُونَ"]},{"id":"V_3aktb_3aI","r":247,"ar":"كَتَبَ","tr":"ketebe","m":"yazmak; farz kılmak","x":"كُتِبَ عَلَيْكُمُ size farz kılındı","n":49,"k":"fiil","kok":"ك ت ب","f":["كُتِبَ","يَكْتُبُونَ","كَتَبْنَا"]},{"id":"L_3a_3eaEolam","r":248,"ar":"أَعْلَم","tr":"a’lem","m":"daha iyi bilen","x":"وَاللَّهُ أَعْلَمُ Allah daha iyi bilir","n":49,"k":"isim","kok":"ع ل م","f":["أَعْلَمُ"]},{"id":"V_3ahlk_3aIV","r":249,"ar":"أَهْلَكَ","tr":"ehleke","m":"helak etmek","x":"أَهْلَكْنَا helak ettik","n":49,"k":"fiil","kok":"ه ل ك","f":["أَهْلَكْنَا","أَهْلَكْنَٰهُمْ"]},{"id":"V_3a_2akr_3aV","r":250,"ar":"تَذَكَّرَ","tr":"tezekkera","m":"öğüt almak, düşünmek","x":"لَعَلَّكُمْ تَذَكَّرُونَ umulur ki öğüt alırsınız","n":49,"k":"fiil","kok":"ذ ك ر","f":["تَذَكَّرُونَ","يَتَذَكَّرُونَ","يَتَذَكَّرُ"]}]}</script>
+<script>
+{
+const D=JSON.parse(document.getElementById('kelimeler').textContent);
+const W=D.kelimeler,M=D.meta,BY={};W.forEach(w=>{BY[w.id]=w});
+const DAY=864e5,KEY='kuran-kelimeleri-v1',TUR=20;
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+const fmt=n=>n.toLocaleString('tr-TR');
+const pct=x=>'%'+x.toLocaleString('tr-TR',{minimumFractionDigits:1,maximumFractionDigits:1});
+const today=()=>{const d=new Date();return Math.floor((d.getTime()-d.getTimezoneOffset()*6e4)/DAY)};
+const grp=w=>w.id.startsWith('P_')?'pre':w.id.startsWith('S_')?'suf':w.k==='ozel'?'isim':w.k;
+const AR=/([؀-ۿࢠ-ࣿﭐ-﷿ﹰ-﻿](?:[؀-ۿࢠ-ࣿﭐ-﷿ﹰ-﻿\s]*[؀-ۿࢠ-ࣿﭐ-﷿ﹰ-﻿])?)/g;
+const mix=s=>esc(s).replace(AR,'<bdi lang="ar" class="ari">$1</bdi>');
+const shuffle=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const stripAr=s=>s.replace(/[ً-ٰٟۖ-ۭـ]/g,'').replace(/[أإآٱ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه');
+
+/* ---- FSRS-4.5 zamanlayıcı (varsayılan parametreler, hedef hatırlama %90) ---- */
+const F=[0.4872,1.4003,3.7145,13.8206,5.1618,1.2298,0.8975,0.031,1.6474,0.1367,1.0461,2.1072,0.0793,0.3246,1.587,0.2272,2.8755];
+const cl=d=>Math.min(10,Math.max(1,d));
+const S0=g=>F[g-1],D0=g=>cl(F[4]-(g-3)*F[5]);
+const Rt=(t,s)=>Math.pow(1+19/81*t/s,-0.5);
+const nD=(d,g)=>cl(F[7]*D0(3)+(1-F[7])*(d-F[6]*(g-3)));
+const sOk=(d,s,r,g)=>s*(Math.exp(F[8])*(11-d)*Math.pow(s,-F[9])*(Math.exp(F[10]*(1-r))-1)*(g===2?F[15]:1)*(g===4?F[16]:1)+1);
+const sFail=(d,s,r)=>Math.min(s,F[11]*Math.pow(d,-F[12])*(Math.pow(s+1,F[13])-1)*Math.exp(F[14]*(1-r)));
+const ivl=(s,fz)=>{let d=Math.max(1,Math.round(s));if(fz&&d>=3){const f=Math.max(1,Math.round(d*.05));d+=Math.round((Math.random()*2-1)*f)}return Math.min(365,Math.max(1,d))};
+function next(c0,g,now,td,fz){
+  const c=c0&&c0.st!=='new'?{...c0}:{st:'new'};
+  if(c.st==='new'){c.s=S0(g);c.d=D0(g);c.reps=1;c.lapses=0;
+    if(g===4){c.st='review';c.step=0;c.due=td+ivl(c.s,fz)}else{c.st='learn';c.step=g===1?0:1;c.due=td}}
+  else if(c.st!=='review'){c.reps=(c.reps||0)+1;
+    if(g===1){c.step=0;c.d=nD(c.d,1);if(c.st==='learn')c.s=Math.min(c.s,S0(1))}
+    else{c.step=(c.step||0)+1;if(c.step>=2||g===4){const first=c.st==='learn';c.st='review';c.step=0;c.due=td+(first&&g!==4?1:ivl(c.s,fz))}}}
+  else{const r=Rt(Math.max(0,(now-(c.last||now))/DAY),c.s);c.reps=(c.reps||0)+1;
+    if(g===1){c.lapses=(c.lapses||0)+1;c.s=Math.max(.1,sFail(c.d,c.s,r));c.d=nD(c.d,1);c.st='relearn';c.step=1;c.due=td}
+    else{c.s=sOk(c.d,c.s,r,g);c.d=nD(c.d,g);c.due=td+ivl(c.s,fz)}}
+  c.last=now;c.t=now;return c;
+}
+const stat=c=>!c||c.st==='new'?0:c.st!=='review'?1:c.s<21?2:3;
+const STXT=['Yeni','Öğreniliyor','Öğrenildi','Pekişti'];
+
+/* ---- durum ve kayıt ---- */
+const DEF={newPer:10,mode:'mix',tr:true,days:{},newDay:0,newCnt:0,extra:0,t:0};
+let S={cards:{},meta:{...DEF}};
+function mergeIn(o){if(!o)return;
+  if(o.cards)for(const id in o.cards){const v=o.cards[id],L=S.cards[id];if(BY[id]&&v&&(!L||(v.t||0)>(L.t||0)))S.cards[id]={...v}}
+  if(o.meta&&(o.meta.t||0)>(S.meta.t||0))S.meta={...DEF,...o.meta}}
+try{mergeIn(JSON.parse(localStorage.getItem(KEY)||'null'))}catch(e){}
+const saveLocal=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+let DB=null,UID=null,synced=false,busy=false;const pend=new Map();
+const SYNC={local:'İlerlemen bu cihazda saklanıyor.',wait:'Hesabındaki kayıt yükleniyor…',ok:'İlerlemen hesabına kaydediliyor; telefonda ve bilgisayarda aynı kalır.',err:'Hesaba kayıt şu an yapılamadı; ilerlemen bu cihazda tutuluyor, birazdan yeniden denenecek.',slow:'Hesap kaydı gecikti; ilerlemen şimdilik bu cihazda tutuluyor.'};
+let syncState='local';
+const setSync=s=>{syncState=s;['#sync','#sync2'].forEach(q=>{const el=$(q);if(el)el.textContent=SYNC[s]})};
+function persist(id){S.meta.t=Date.now();saveLocal();if(id)pend.set('c_'+id,{...S.cards[id],_k:'c_'+id});pend.set('meta',{...S.meta,_k:'meta'});flush()}
+async function flush(){
+  if(!DB||!synced||busy)return;busy=true;
+  try{while(pend.size){const [k,v]=pend.entries().next().value;pend.delete(k);
+    try{await DB.collection('data/users/'+UID).doc(k).set(v);setSync('ok')}
+    catch(e){if(!pend.has(k))pend.set(k,v);setSync('err');setTimeout(flush,15000);break}}}
+  finally{busy=false}
+}
+async function syncInit(){
+  const cl=window.claude;if(!cl||typeof cl.use!=='function'){setSync('local');return}
+  setSync('wait');const timer=setTimeout(()=>{if(!synced)setSync('slow')},10000);
+  try{
+    const [db,user]=await Promise.all([cl.use('db'),cl.use('user')]);
+    const uid=db&&user?await user.id():null;
+    if(!uid){clearTimeout(timer);setSync('local');return}
+    DB=db;UID=uid;
+    const snap=await db.collection('data/users/'+uid).get();
+    clearTimeout(timer);
+    const remote=new Map();
+    for(const d of snap.docs){const v=d.data();if(!v)continue;const k=d.id||v._k;remote.set(k,v.t||0);
+      if(k==='meta'){if((v.t||0)>(S.meta.t||0)){const {_k,...m}=v;S.meta={...DEF,...m}}}
+      else if(k&&k.startsWith('c_')){const id=k.slice(2),L=S.cards[id];if(BY[id]&&(!L||(v.t||0)>(L.t||0))){const {_k,...c}=v;S.cards[id]=c}}}
+    // okuma cevaplanmadan yapilan degisiklikler kuyruga girmez: hangisinin yeni oldugu simdi karsilastirilip yeniden eklenir
+    synced=true;saveLocal();pend.clear();
+    if(!(snap.metadata&&snap.metadata.fromCache)){
+      for(const id in S.cards)if((S.cards[id].t||0)>(remote.get('c_'+id)||0))pend.set('c_'+id,{...S.cards[id],_k:'c_'+id});
+      if((S.meta.t||0)>(remote.get('meta')||0))pend.set('meta',{...S.meta,_k:'meta'});
+    }
+    setSync('ok');render();flush();
+  }catch(e){clearTimeout(timer);setSync('err')}
+}
+
+/* ---- sayımlar ---- */
+const isNew=id=>{const c=S.cards[id];return !c||c.st==='new'};
+const dueIds=()=>{const td=today();return W.filter(w=>{const c=S.cards[w.id];return c&&c.st!=='new'&&(c.st!=='review'||c.due<=td)}).map(w=>w.id)};
+function newQuota(){const m=S.meta,td=today(),used=m.newDay===td?m.newCnt:0,extra=m.newDay===td?m.extra:0;
+  return Math.max(0,Math.min(m.newPer+extra-used,W.filter(w=>isNew(w.id)).length))}
+const coverage=()=>{let s=0;for(const w of W)if(stat(S.cards[w.id])>=2)s+=w.n;return s/M.birim*100};
+function streak(){const td=today(),d=S.meta.days||{};let i=d[td]?td:td-1,n=0;while(d[i]){n++;i--}return n}
+function touchDay(){const m=S.meta,td=today();if(m.newDay!==td){m.newDay=td;m.newCnt=0;m.extra=0}}
+function logDay(){const m=S.meta,td=today();m.days={...(m.days||{})};m.days[td]=(m.days[td]||0)+1;for(const k in m.days)if(+k<td-120)delete m.days[k]}
+const when=due=>{const d=due-today();return d<=0?'bugün':d===1?'yarın':d<45?d+' gün sonra':Math.round(d/30)+' ay sonra'};
+const span=c=>c.st==='review'?(()=>{const d=c.due-today();return d<45?d+' gün':Math.round(d/30)+' ay'})():'bu turda';
+
+/* ---- görünümler ---- */
+let VIEW='home';
+function show(v){VIEW=v;$('#v-home').hidden=v!=='home';$('#v-list').hidden=v!=='list';$('#v-info').hidden=v!=='info';
+  $('#v-study').hidden=v!=='study';$('#app').hidden=v==='study';
+  document.querySelectorAll('.tab').forEach(t=>t.setAttribute('aria-current',t.dataset.v===v?'page':'false'));
+  if(v!=='study'){render();$('#main').scrollTop=0}}
+function render(){if(VIEW==='home')renderHome();else if(VIEW==='list')renderList();else if(VIEW==='info')renderInfo()}
+function renderHome(){
+  const cov=coverage(),n=[0,0,0,0];W.forEach(w=>n[stat(S.cards[w.id])]++);
+  $('#cov').textContent=pct(cov);
+  $('#covl').textContent='Kur’an metninde tanıdığın kısım · 250 kelimenin hepsiyle '+pct(M.k250);
+  $('#covbar').style.width=Math.min(100,cov/M.k250*100)+'%';
+  $('#wall').innerHTML=W.map(w=>'<i class="s'+stat(S.cards[w.id])+'" data-id="'+w.id+'"></i>').join('');
+  const C=['var(--t0)','var(--t1)','var(--t2)','var(--t3)'];
+  $('#legend').innerHTML=STXT.map((t,i)=>'<span style="--c:'+C[i]+'">'+t+' '+n[i]+'</span>').join('');
+  const d=dueIds().length,nq=newQuota(),T=$('#today');
+  if(d||nq){const parts=[];if(d)parts.push(d+' tekrar');if(nq)parts.push(nq+' yeni kelime');
+    T.innerHTML='<p class="tl">Bugün</p><p class="tbig">'+parts.join(' · ')+'</p><button class="btn pri" data-a="start">'+(n[1]+n[2]+n[3]?'Çalışmaya devam et':'Çalışmaya başla')+'</button>';}
+  else{const tm=W.filter(w=>{const c=S.cards[w.id];return c&&c.st==='review'&&c.due===today()+1}).length;
+    const left=W.filter(w=>isNew(w.id)).length;
+    T.innerHTML='<p class="tl">Bugün</p><p class="tbig">Bugünlük tamam.'+(tm?' Yarın '+tm+' tekrar seni bekliyor.':'')+'</p><div class="duo">'+(left?'<button class="btn pri" data-a="more">+5 yeni kelime</button>':'')+(n[1]+n[2]+n[3]?'<button class="btn ghost" data-a="practice">Serbest tekrar</button>':'')+'</div>';}
+  const s=streak(),td=S.meta.days&&S.meta.days[today()]||0;
+  $('#stats').innerHTML='<div class="stat"><b>'+s+' gün</b><span>üst üste çalışma</span></div><div class="stat"><b>'+td+'</b><span>bugünkü cevap</span></div>';
+  setSync(syncState);
+}
+let LF={q:'',f:'all'};
+const fold=t=>t.toLocaleLowerCase('tr').replace(/â/g,'a').replace(/î/g,'i').replace(/û/g,'u');
+function renderList(){
+  const q=LF.q.trim(),isAr=/[\u0600-\u06FF]/.test(q),qa=stripAr(q),ql=fold(q);
+  const hit=w=>{if(!q)return 1;
+    if(isAr)return stripAr(w.ar).includes(qa)?2:stripAr(w.f.join(' ')+' '+w.x).includes(qa)?1:0;
+    if(String(w.r)===q)return 2;return fold(w.m+' '+w.tr).includes(ql)?2:fold(w.x).includes(ql)?1:0};
+  const rows=[];for(const w of W){const s=stat(S.cards[w.id]);
+    if(LF.f==='new'&&s!==0||LF.f==='learn'&&s!==1||LF.f==='known'&&s<2)continue;const h=hit(w);if(h)rows.push([h,w])}
+  rows.sort((a,b)=>b[0]-a[0]||a[1].r-b[1].r);
+  $('#rows').innerHTML=rows.map(([,w])=>'<button class="row" data-id="'+w.id+'"><span class="rk">'+w.r+'</span><span class="ra" lang="ar" dir="rtl">'+esc(w.ar)+'</span><span class="rm"><b>'+esc(w.m)+'</b><small>'+esc(w.tr)+' · '+fmt(w.n)+' kez</small></span><i class="dot s'+stat(S.cards[w.id])+'" title="'+STXT[stat(S.cards[w.id])]+'"></i></button>').join('')||'<p class="empty">Bu aramaya uyan kelime yok.</p>';
+}
+const MODES=[['mix','Karışık'],['mc','Çoktan seçmeli'],['flip','Kart çevir']];
+const MODEP={mix:'Yeni kelimeler çoktan seçmeli, bazen tersten sorulur; iyice oturanlarda kartı çevirip kendini değerlendirirsin. Önerilen budur.',mc:'Hep dört şıklı sorular: hızlı ve telefonda rahat.',flip:'Hep kartı çevirip ne kadar hatırladığını kendin işaretlersin: daha zor ama daha kalıcı.'};
+function renderInfo(){
+  $('#s-new').innerHTML=[5,10,15,20].map(v=>'<button data-new="'+v+'" aria-pressed="'+(S.meta.newPer===v)+'">'+v+'</button>').join('');
+  $('#s-mode').innerHTML=MODES.map(([k,l])=>'<button data-mode="'+k+'" aria-pressed="'+(S.meta.mode===k)+'">'+l+'</button>').join('');
+  $('#s-mode-p').textContent=MODEP[S.meta.mode];$('#s-tr').checked=!!S.meta.tr;setSync(syncState);
+  const k=M.kelimeKapsam250;
+  $('#about').innerHTML='<h3>Liste nasıl çıkarıldı?</h3><p>Kur’an’ın '+fmt(M.kelime)+' kelimesinin tek tek çözümlendiği Quranic Arabic Corpus verisi sayıldı ve kelimeler en sık geçenden başlayarak sıralandı. وَ، فَ، بِ، لِ gibi bitişik harfler ve ـهُمْ، ـكُمْ gibi zamir ekleri de ayrı kelime sayıldı, çünkü her ayette karşına çıkarlar.</p>'
+   +'<h3>Bu 250 kelime ne kadarını kapsıyor?</h3><p>Metin, bitişik harfler ve zamir ekleri ayrılarak '+fmt(M.birim)+' parçaya bölündü (“el-” takısı ayrıca sayılmadı). Bu 250 kelimenin bu parçalar içindeki payı '+pct(M.k250)+'. Kelime kelime bakınca oran '+pct(k)+': Kur’an’daki her 100 kelimeden yaklaşık '+Math.round(k)+' tanesi, bütün ekleriyle birlikte bu listedeki parçalardan oluşur. İlk 500 kelimeyle pay '+pct(M.k500)+', ilk 750 ile '+pct(M.k750)+' olur.</p><p>Bu oran kelimeleri tanıma oranıdır. Ayetin tam anlamı için dilbilgisi ve bağlam da gerekir.</p>'
+   +'<h3>Neden bu yöntem?</h3><p><b>Aralıklı tekrar.</b> Yeni kelime önce gösterilir, aynı turda iki kez sorulur, ertesi gün yeniden gelir. Sonra doğru bildikçe aralık uzar: birkaç gün, birkaç hafta, aylar. Bilemediğin kelime aynı turda birkaç kart sonra yeniden, sonraki günlerde de daha sık gelir. Aralıkları Anki’de de bulunan FSRS algoritması hesaplar; hedef, kelime sorulduğunda %90 ihtimalle hatırlamandır.</p><p><b>Aktif hatırlama.</b> Anlamı okumak yerine hatırlamaya çalışmak akılda daha kalıcıdır. Yeni kelimeler çoktan seçmeli sorulur. İyice oturan kelimelerde kartı kendin çevirip hatırlayıp hatırlamadığını işaretlersin; bu daha zordur ama daha kalıcıdır.</p><p><b>Sıklık sırası.</b> En sık geçen kelimeden başlamak, her yeni kelimeyle metnin en büyük parçasını kazandırır.</p><p><b>Kısa ve her gün.</b> Günde 10–15 dakika, haftada bir uzun oturumdan daha etkilidir.</p>'
+   +'<h3>Kaynaklar</h3><p>Kelime çözümlemesi: <a href="https://corpus.quran.com">Quranic Arabic Corpus</a> (GNU GPL). Kur’an metni: <a href="https://tanzil.net">Tanzil</a>. Türkçe karşılıklar kelime düzeyinde kısa anlamlardır, meal değildir. Sayılar yaklaşıktır; corpus’ta çözümlenemeyen 193 kelime (binde 2,5) hiçbir kelimeye sayılmadı.</p>';
+}
+function openSheet(id){
+  const w=BY[id],c=S.cards[id],s=stat(c);
+  $('#sheet').innerHTML='<div class="sheetbox" role="dialog" aria-modal="true" aria-label="Kelime"><button class="x" data-a="close" aria-label="Kapat">×</button><p class="tag">'+w.r+'. sırada</p>'+arBlock(w,true)+'<p class="mean">'+esc(w.m)+'</p>'+detail(w)
+   +'<p class="state">'+STXT[s]+(c&&c.st==='review'?' · sonraki tekrar '+when(c.due):'')+'</p>'+(s===0?'<button class="btn ghost" data-a="mark" data-id="'+id+'">Bunu biliyorum, öğrenilmiş say</button>':'')+'</div>';
+  $('#sheet').hidden=false;$('#sheet .x').focus();
+}
+const closeSheet=()=>{$('#sheet').hidden=true;$('#sheet').innerHTML=''};
+function toast(t){const el=$('#toast');el.textContent=t;el.hidden=false;clearTimeout(toast.h);toast.h=setTimeout(()=>{el.hidden=true},2200)}
+const arBlock=(w,tr)=>'<div class="word" lang="ar" dir="rtl">'+esc(w.ar)+'</div>'+(tr?'<p class="tr">'+esc(w.tr)+'</p>':'');
+const detail=w=>'<p class="note">'+mix(w.x)+'</p><p class="meta">'+(w.kok?'Kök: <bdi lang="ar" class="ari">'+esc(w.kok)+'</bdi> · ':'')+'Kur’an’da '+fmt(w.n)+' kez</p>'
+  +(w.f.length?'<p class="forms"><span>Kur’an’daki şekilleri</span><span lang="ar" dir="rtl" class="ari">'+w.f.map(esc).join(' · ')+'</span></p>':'');
+
+/* ---- çalışma turu ---- */
+let SES=null;
+const STOP=new Set(['bir','ile','için','daha','olan']);
+const toks=m=>new Set(m.toLocaleLowerCase('tr').replace(/\([^)]*\)/g,' ').split(/[^a-zçğıöşüâîû’'-]+/).map(t=>t.replace(/^[-’']+|[-’']+$/g,'')).filter(t=>t.length>=3&&!STOP.has(t)));
+function similar(a,b){if(a.m===b.m)return true;const g=grp(a);if(g==='pre'||g==='suf'||g==='zamir')return false;const A=toks(a.m);for(const t of toks(b.m))if(A.has(t))return true;return false}
+function opts(w){
+  const g=grp(w);let pool=W.filter(x=>x.id!==w.id&&grp(x)===g&&!similar(w,x));
+  pool.sort((a,b)=>Math.abs(a.r-w.r)-Math.abs(b.r-w.r));pool=shuffle(pool.slice(0,24));
+  const pick=[];for(const x of pool){if(pick.every(p=>!similar(p,x)&&p.ar!==x.ar))pick.push(x);if(pick.length===3)break}
+  if(pick.length<3)for(const x of shuffle(W.filter(x=>x.id!==w.id&&!pick.includes(x)&&!similar(w,x)))){pick.push(x);if(pick.length===3)break}
+  return shuffle([w,...pick]);
+}
+function start(practice){
+  let q=[];
+  if(practice){q=shuffle(W.filter(w=>stat(S.cards[w.id])>=1).map(w=>w.id)).slice(0,10).map(id=>({id,kind:'p'}))}
+  else{const d=dueIds().sort((a,b)=>{const A=S.cards[a],B=S.cards[b];return(A.st==='review')-(B.st==='review')||A.due-B.due||BY[a].r-BY[b].r}).slice(0,TUR);
+    const nw=W.filter(w=>isNew(w.id)).slice(0,Math.min(newQuota(),10)).map(w=>w.id);
+    let i=0,j=0;while(i<d.length||j<nw.length){if(j<nw.length&&(i>=d.length||q.length%3===2))q.push({id:nw[j++],kind:'intro'});else q.push({id:d[i++],kind:'q'})}}
+  if(!q.length){toast('Şu an sorulacak kelime yok.');return}
+  SES={q,done:0,ok:0,bad:0,nw:0,practice:!!practice,cov0:coverage()};show('study');nextCard();
+}
+function kindOf(it){
+  if(it.kind==='intro')return'intro';
+  const c=S.cards[it.id],m=S.meta.mode,r=Math.random();
+  if(it.kind==='p'||m==='mc')return c&&c.st==='review'&&r<.3?'rev':'mc';
+  if(m==='flip')return'flip';
+  if(!c||c.st!=='review')return'mc';
+  return c.s<7?(r<.35?'rev':'mc'):'flip';
+}
+function nextCard(){if(!SES.q.length){summary();return}SES.cur=SES.q.shift();SES.ans=null;SES.kind=kindOf(SES.cur);SES.opts=SES.kind==='mc'||SES.kind==='rev'?opts(BY[SES.cur.id]):null;drawCard()}
+function drawCard(){
+  const it=SES.cur,w=BY[it.id],k=SES.kind,a=SES.ans,tot=SES.done+SES.q.length+1,T=!!S.meta.tr;
+  $('#sbar').style.width=SES.done/tot*100+'%';$('#scount').textContent=(SES.done+1)+' / '+tot;
+  let h='',act='';
+  if(k==='intro'){h='<p class="tag">Yeni kelime · '+w.r+'. sırada</p>'+arBlock(w,T)+'<p class="mean">'+esc(w.m)+'</p>'+detail(w);
+    act='<button class="btn pri" data-a="learned">Öğrendim, sor</button><button class="btn link" data-a="known">Bunu zaten biliyorum</button>'}
+  else if(k==='flip'){h='<p class="tag">Hatırla</p>'+arBlock(w,a&&T);
+    if(!a){h+='<p class="ask">Anlamını aklından söyle, sonra kartı çevir.</p>';act='<button class="btn pri" data-a="show">Cevabı göster</button>'}
+    else{const now=Date.now(),td=today();h+='<p class="mean">'+esc(w.m)+'</p>'+detail(w);
+      act='<div class="grades">'+[[1,'Bilemedim'],[2,'Zor'],[3,'Bildim'],[4,'Kolay']].map(([g,l])=>'<button class="gr g'+g+'" data-g="'+g+'">'+l+'<small>'+span(next(S.cards[it.id],g,now,td,false))+'</small></button>').join('')+'</div>'}}
+  else{const rev=k==='rev';
+    h='<p class="tag">'+(it.kind==='p'?'Serbest tekrar':rev?'Tersten soru':'Soru')+'</p>'+(rev?'<p class="mean big">'+esc(w.m)+'</p>'+(a?'':'<p class="ask">Arapçası hangisi?</p>'):arBlock(w,a&&T)+(a?'':'<p class="ask">Anlamı hangisi?</p>'));
+    act='<div class="opts'+(rev?' ar':'')+'">'+SES.opts.map((o,i)=>{let c='opt';if(a){if(o.id===w.id)c+=' ok';else if(i===a.i)c+=' bad';else return''}
+      return '<button class="'+c+'" data-o="'+i+'"'+(a?' disabled':'')+'><span class="k">'+(i+1)+'</span>'+(rev?'<span lang="ar" dir="rtl" class="ari">'+esc(o.ar)+'</span>':'<span>'+esc(o.m)+'</span>')+'</button>'}).join('')+'</div>';
+    if(!a)act+='<button class="btn link" data-a="dunno">Bilmiyorum</button>';
+    else{h+=(a.ok?'<p class="fb ok">Doğru</p>':rev?'<p class="fb bad">Doğrusu:</p>':'<p class="fb bad">Doğrusu: '+esc(w.m)+'</p>')+(rev?arBlock(w,T):'')+detail(w);act+='<button class="btn pri" data-a="next">Devam</button>'}}
+  const C=$('#card');C.classList.toggle('still',!!a);C.innerHTML='<div class="cin">'+h+'</div>';$('#acts').innerHTML=act;if(!a)C.scrollTop=0;
+}
+function grade(g){
+  const id=SES.cur.id;g===1?SES.bad++:SES.ok++;logDay();
+  if(SES.practice){persist();return}
+  const wasNew=isNew(id),c=next(S.cards[id],g,Date.now(),today(),true);S.cards[id]=c;
+  if(wasNew){touchDay();S.meta.newCnt++}
+  if(c.st!=='review')SES.q.splice(Math.min(g===1?2:4,SES.q.length),0,{id,kind:'q'});
+  persist(id);
+}
+function summary(){
+  const cov=coverage();$('#sbar').style.width='100%';$('#scount').textContent='';
+  const C=$('#card');C.classList.remove('still');
+  C.innerHTML='<div class="cin"><p class="tag">Tur bitti</p><h2 style="margin-top:18px">'+(SES.practice?'Serbest tekrar bitti':'Güzel gidiyorsun')+'</h2><div class="sum"><div><b>'+SES.ok+'</b><span>doğru</span></div><div><b>'+SES.bad+'</b><span>yanlış</span></div><div><b>'+SES.nw+'</b><span>yeni kelime</span></div></div>'
+   +(SES.practice?'':'<p>Kur’an metninde tanıdığın kısım: <b>'+pct(SES.cov0)+' → '+pct(cov)+'</b></p>')+'</div>';
+  const more=!SES.practice&&(dueIds().length||newQuota());
+  $('#acts').innerHTML=(more?'<button class="btn pri" data-a="again">Bir tur daha</button>':'')+'<button class="btn '+(more?'ghost':'pri')+'" data-a="home">Ana sayfaya dön</button>';
+}
+
+/* ---- olaylar ---- */
+document.addEventListener('click',e=>{
+  const t=e.target.closest('[data-a],[data-o],[data-g],[data-v],[data-id],[data-new],[data-mode],[data-f]');if(!t)return;
+  const a=t.dataset.a;
+  if(t.dataset.v){show(t.dataset.v);return}
+  if(t.dataset.new){S.meta.newPer=+t.dataset.new;persist();renderInfo();return}
+  if(t.dataset.mode){S.meta.mode=t.dataset.mode;persist();renderInfo();return}
+  if(t.dataset.f){LF.f=t.dataset.f;document.querySelectorAll('#filters .chip').forEach(c=>c.setAttribute('aria-pressed',c===t));renderList();return}
+  if(t.dataset.o!==undefined&&SES&&!SES.ans){const i=+t.dataset.o,ok=SES.opts[i].id===SES.cur.id;SES.ans={i,ok};grade(ok?3:1);drawCard();return}
+  if(t.dataset.g){grade(+t.dataset.g);SES.done++;nextCard();return}
+  if(!a&&t.dataset.id){openSheet(t.dataset.id);return}
+  switch(a){
+    case'start':start(false);break;
+    case'practice':start(true);break;
+    case'more':touchDay();S.meta.extra+=5;persist();renderHome();break;
+    case'soon':toast('Bu seviye yakında eklenecek.');break;
+    case'learned':{const id=SES.cur.id;SES.nw++;SES.q.splice(Math.min(2,SES.q.length),0,{id,kind:'q'});SES.done++;nextCard();break}
+    case'known':{const id=SES.cur.id;S.cards[id]=next(S.cards[id],4,Date.now(),today(),true);persist(id);toast('Bildiğin kelimelere eklendi.');SES.done++;nextCard();break}
+    case'dunno':SES.ans={i:-1,ok:false};grade(1);drawCard();break;
+    case'show':SES.ans={shown:true};drawCard();break;
+    case'next':SES.done++;nextCard();break;
+    case'again':start(false);break;
+    case'home':case'quit':SES=null;show('home');break;
+    case'close':closeSheet();break;
+    case'mark':{const id=t.dataset.id;S.cards[id]=next(S.cards[id],4,Date.now(),today(),true);persist(id);closeSheet();render();toast('Öğrenilmiş sayıldı.');break}
+    case'reset':$('#resetq').hidden=false;$('#reset').hidden=true;break;
+    case'reset-no':$('#resetq').hidden=true;$('#reset').hidden=false;break;
+    case'reset-yes':{const now=Date.now();for(const id in S.cards){S.cards[id]={st:'new',t:now};pend.set('c_'+id,{st:'new',t:now,_k:'c_'+id})}
+      S.meta={...DEF,newPer:S.meta.newPer,mode:S.meta.mode,tr:S.meta.tr};persist();$('#resetq').hidden=true;$('#reset').hidden=false;toast('İlerleme sıfırlandı.');break}
+  }
+});
+$('#sheet').addEventListener('click',e=>{if(e.target.id==='sheet')closeSheet()});
+$('#q').addEventListener('input',e=>{LF.q=e.target.value;renderList()});
+$('#s-tr').addEventListener('change',e=>{S.meta.tr=e.target.checked;persist()});
+document.addEventListener('keydown',e=>{
+  if(e.key==='Escape'&&!$('#sheet').hidden){closeSheet();return}
+  if(VIEW!=='study'||e.target.tagName==='INPUT')return;
+  const n=+e.key;
+  if(n>=1&&n<=4){const b=document.querySelector('#acts [data-o="'+(n-1)+'"]:not(:disabled)')||document.querySelector('#acts [data-g="'+n+'"]');if(b){b.click();e.preventDefault()}}
+  else if(e.key==='Enter'||e.key===' '){const b=document.querySelector('#acts [data-a="next"],#acts [data-a="show"],#acts [data-a="learned"]');if(b&&document.activeElement.tagName!=='BUTTON'){b.click();e.preventDefault()}}
+});
+
+/* ---- açılış ---- */
+function boot(h){try{mergeIn(h)}catch(e){}render();syncInit()}
+const H=window.claude&&window.claude.hot;
+try{H&&H.snapshot&&H.snapshot(()=>({cards:S.cards,meta:S.meta}))}catch(e){}
+if(H&&H.ready)H.ready(boot);else boot(H&&H.data||{});
+}
+</script>
+</body>
+</html>
