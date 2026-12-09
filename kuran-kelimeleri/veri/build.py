@@ -306,12 +306,21 @@ def ipuclari(ws, sifatlar=frozenset()):
                 ekle(i, 'isimcumle', 'v', 2); break
     return out
 
+def meal_gruplari(meal):
+    """Diyanet meali bazen ardisik ayetleri tek cumleyle cevirir ve ayni metni her birine yazar: (sure, ayet) -> (ilk ayet, son ayet)"""
+    out, grp = {}, []
+    for k in sorted(meal) + [None]:
+        if k and grp and grp[-1][0] == k[0] and grp[-1][1] == k[1] - 1 and meal[grp[-1]] == meal[k]: grp.append(k); continue
+        for g in grp: out[g] = (grp[0][1], grp[-1][1])
+        grp = [k]
+    return out
+
 def okuma(words, top, cnt):
     idx = {k: i for i, k in enumerate(top)}
     ayet = collections.defaultdict(list)
     for c, a, t, m, patched in words: ayet[(c, a)].append((t, m, patched))
     npm = {(c, a): npm_belirtec(u) for c, a, u in load_npm()}
-    meal, sure = load_meal()
+    meal, sure = load_meal(); mg = meal_gruplari(meal)
     segtab, segno, ayetler, need = [], {}, [], {}
     sifatlar = frozenset(s['lem'] for _, _, _, m, _ in words if m for s in parse(m)[1] if s['pos'] == 'ADJ')
     st = collections.Counter()
@@ -350,7 +359,7 @@ def okuma(words, top, cnt):
                     for tk in filter(None, x.split(',')): st['ip:' + re.split('[.:]', tk)[0]] += 1
             ref.append([i, segno[sk]])
         c, a = key
-        ayetler.append([c, a, len(parca), 1 if key in TANIDIK_AYET or c in TANIDIK_SURE else 0, meal[key], ref])
+        ayetler.append([c, a, len(parca), 1 if key in TANIDIK_AYET or c in TANIDIK_SURE else 0, meal[key], ref] + ([list(mg[key])] if mg[key][0] != mg[key][1] else []))
     # ogrenme sirasi: siklik sirasi, ama siradaki PENCERE kelimeden yeni ayet parcasi acani one al
     rem, known, sira = list(top), set(), []
     needs, r = list(need.values()), {k: i for i, k in enumerate(top)}
@@ -393,6 +402,75 @@ def okuma_ozet(ok, items, denom):
     return {'pencere': PENCERE, 'ilkSiklik': out['r']['ilk'], 'ilk': out['o']['ilk'], 'k50Siklik': out['r']['k50'], 'k50': out['o']['k50'],
             'kayip': round(max(a - b for a, b in zip(out['r']['kapsam'], out['o']['kapsam'])), 2),
             'parca': len(son), 'tam': sum(1 for v, tam in son.values() if tam), 'tanidik': sum(1 for v, tam in son.values() if v[3])}
+
+# ---------- uzun metinler: belli araliklarla acilan, ardisik ayetlerden olusan metinler ----------
+# (acildigi ogrenilmis kelime sayisi, en az kelime, en cok kelime): uzunluk adim adim artar (Mushaf'ta bir sayfa ~128 kelime)
+UZUN = [(40, 12, 20), (60, 16, 26), (80, 20, 32), (100, 26, 40), (125, 32, 48), (150, 38, 56), (175, 44, 62), (200, 50, 70), (225, 58, 82), (250, 66, 96)]
+TUR = {'V': 'f', 'N': 'i', 'ADJ': 'i', 'NUM': 'i', 'T': 'i', 'LOC': 'i', 'PN': 'o', 'PRON': 'z', 'DEM': 'z', 'REL': 'z'}
+
+def uzun_metinler(words, top, sira):
+    """Her esik icin, o sayida kelime ogrenme sirasiyla bilinince kelimelerinin en cogu bilinen ardisik ayetler secilir.
+    250 kelimenin hepsi bilinse de tamamen bilinen ardisik ayet dizisi en cok 3 ayet oldugundan bilinmeyen kelimeye izin verilir.
+    Metin meal gruplarinin sinirinda baslar ve biter; ayni sureden ikinci metin ve ortusen ayet secilmez.
+    Kelime: [yazilis, birimler, fiil kisisi]; birim listedeyse kelime no, degilse 'tur:kok' (f fiil, i isim, o ozel isim, z zamir, h edat)."""
+    idx = {k: i for i, k in enumerate(top)}
+    meal, sure = load_meal(); mg = meal_gruplari(meal)
+    ayet = collections.defaultdict(list)
+    for c, a, t, m, patched in words: ayet[(c, a)].append((t, m, patched))
+    # eksik ayetlerden cozulemeyen kelime (دِينُكُمْ): ayni harf iskeletli butun ornekler ayni birimleri veriyorsa o cozumleme alinir
+    iskelet = collections.defaultdict(collections.Counter)
+    for c, a, t, m, patched in words:
+        if m and not patched: iskelet[harfler(t)][m] += 1
+    def tamamla(t):
+        aday = iskelet.get(harfler(t))
+        if aday and len({tuple(sum(units(t, m), [])) for m in aday}) == 1: return aday.most_common(1)[0][0]
+    def kelime(t, m, patched):
+        if m is None and patched: m = tamamla(t)
+        ks, refs = [], []
+        if m is not None:
+            P, G, S = units(t, m); ks = P + G + S
+            stems = [s for s in parse(m)[1] if s['pos'] != 'INL']
+            refs += [idx[k] if k in idx else 'h:' for k in P]
+            refs += [idx[k] if k in idx else '%s:%s' % (TUR.get(s['pos'], 'h'), root_ar(s['root'])) for k, s in zip(G, stems)]
+            refs += [idx[k] if k in idx else 'z:' for k in S]
+        if not refs: refs = ['m:' if m and 'POS:INL' in m else '?:']
+        v = fiil_kodu(m) if m else ''
+        return [(goster(t) if patched else t), refs] + ([v] if v else []), (max(sira.get(k, 999) for k in ks) if ks else 999)
+    V = []
+    for key in sorted(ayet):
+        ws = [kelime(*x) for x in ayet[key]]
+        V.append((key, [w for w, _ in ws], [n for _, n in ws]))
+    kullanilan, sureler, out, onceki = set(), set(), [], 0
+    for esik, lo, hi in UZUN:
+        best, lo = None, max(lo, onceki)   # metin bir oncekinden kisa olmaz (tam sure haric)
+        for i in range(len(V)):
+            c, a = V[i][0]
+            if mg[(c, a)][0] != a or V[i][0] in kullanilan: continue
+            n = kn = ln = bilinmez = 0
+            for j in range(i, len(V)):
+                cj, aj = V[j][0]
+                if cj != c or V[j][0] in kullanilan: break
+                nd = V[j][2]; n += len(nd); kn += sum(1 for x in nd if x <= esik); ln += sum(1 for x in nd if x <= len(top))
+                bilinmez += sum(1 for w in V[j][1] if w[1] == ['?:'])
+                if n > hi: break
+                if j == i or mg[(cj, aj)][1] != aj: continue
+                tanidik = all(V[x][0] in TANIDIK_AYET or V[x][0][0] in TANIDIK_SURE for x in range(i, j + 1))
+                tam = a == 1 and (j + 1 == len(V) or V[j + 1][0][0] != c)   # surenin tamami
+                if n < lo and not (tam and tanidik and n >= 15): continue
+                sc = kn / n + .25 * ln / n + (.05 if tanidik else 0) + (.10 if tam and tanidik and kn / n >= .8 else 0) - (.08 if c in sureler else 0) - .05 * bilinmez
+                if best is None or sc > best[0]: best = (sc, i, j, n, kn)
+        sc, i, j, n, kn = best
+        c = V[i][0][0]
+        if n >= lo: onceki = n
+        kullanilan |= {V[x][0] for x in range(i, j + 1)}; sureler.add(c)
+        ml, gor = [], set()
+        for x in range(i, j + 1):
+            g = mg[V[x][0]]
+            if g not in gor: gor.add(g); ml.append([g[0], g[1], meal[V[x][0]]])
+        out.append([esik, c, [[V[x][0][1], V[x][1]] for x in range(i, j + 1)], ml])
+        print('uzun metin %3d kelimede: %s %d-%d, %d kelime, bilinen %%%d, listede %%%d' % (esik, sure[c - 1], V[i][0][1], V[j][0][1], n, 100 * kn / n,
+              100 * sum(1 for x in range(i, j + 1) for y in V[x][2] if y <= len(top)) / n))
+    return out
 
 def main():
     words, st = all_words()
@@ -448,6 +526,7 @@ def main():
         return out
 
     ok_data, sira, ok_st = okuma(words, top, cnt)
+    ok_data['uzun'] = uzun_metinler(words, top, sira)
     items = []
     for i, k in enumerate(top, 1):
         ar, tr, m, x = A[k]
