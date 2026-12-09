@@ -16,6 +16,7 @@
 {
 "id": "P_3awa",
 "r": 1,
+"o": 1,
 "ar": "وَ",
 "tr": "ve",
 "m": "ve",
@@ -32,6 +33,7 @@
 {
 "id": "S_3a3MP",
 "r": 2,
+"o": 2,
 "ar": "ـهُمْ",
 "tr": "-hüm / -him",
 "m": "onları, onların, onlara",
@@ -48,6 +50,7 @@
 {
 "id": "S_3a3MS",
 "r": 3,
+"o": 3,
 "ar": "ـهُ",
 "tr": "-hû / -hî",
 "m": "onu, onun, ona (eril / o şey)",
@@ -64,6 +67,7 @@
 {
 "id": "L_3amin",
 "r": 4,
+"o": 4,
 "ar": "مِنْ",
 "tr": "min",
 "m": "-den, -dan; -den bir kısmı",
@@ -80,6 +84,7 @@
 {
 "id": "P_3afa",
 "r": 5,
+"o": 5,
 "ar": "فَ",
 "tr": "fe",
 "m": "o halde, böylece, hemen sonra",
@@ -96,6 +101,7 @@
 {
 "id": "P_3ali",
 "r": 6,
+"o": 6,
 "ar": "لِ",
 "tr": "li",
 "m": "için, -e; -in (aitlik)",
@@ -112,6 +118,7 @@
 {
 "id": "L_3a_7bll_7eah",
 "r": 7,
+"o": 7,
 "ar": "اللّٰه",
 "tr": "Allah",
 "m": "Allah",
@@ -128,6 +135,7 @@
 {
 "id": "P_3abi",
 "r": 8,
+"o": 8,
 "ar": "بِ",
 "tr": "bi",
 "m": "ile, -de, -e (vasıtasıyla)",
@@ -144,6 +152,7 @@
 {
 "id": "L_3amaA",
 "r": 9,
+"o": 9,
 "ar": "مَا",
 "tr": "mâ",
 "m": "şey (ki), -dığı şey; değil; ne?",
@@ -160,6 +169,7 @@
 {
 "id": "S_3a2MP",
 "r": 10,
+"o": 11,
 "ar": "ـكُمْ",
 "tr": "-küm",
 "m": "sizi, sizin, size",
@@ -176,6 +186,7 @@
 {
 "id": "L_3alaA",
 "r": 11,
+"o": 12,
 "ar": "لَا",
 "tr": "lâ",
 "m": "hayır, yok, değil; -me! (yasak)",
@@ -192,6 +203,7 @@
 {
 "id": "L_3afiY",
 "r": 12,
+"o": 13,
 "ar": "فِي",
 "tr": "fî",
 "m": "-de, -da, içinde; hakkında",
@@ -208,6 +220,7 @@
 {
 "id": "L_3a_3cin_7e",
 "r": 13,
+"o": 14,
 "ar": "إِنَّ",
 "tr": "inne",
 "m": "şüphesiz, muhakkak",
@@ -224,6 +237,7 @@
 {
 "id": "V_3aqwl_3aI",
 "r": 14,
+"o": 10,
 "ar": "قَالَ",
 "tr": "kâle",
 "m": "demek, söylemek",
@@ -240,6 +254,7 @@
 {
 "id": "L_3a_7bl_7ea_2aiY",
 "r": 15,
+"o": 15,
 "ar": "الَّذِي",
 "tr": "ellezî",
 "m": "o kimse ki, -an/-en",
@@ -256,6 +271,7 @@
 {
 "id": "L_3aEalaY_60",
 "r": 16,
+"o": 16,
 "ar": "عَلَى",
 "tr": "alâ",
 "m": "üzerine, üstünde; -e karşı",
@@ -272,6 +288,7 @@
 {
 "id": "V_3akwn_3aI",
 "r": 17,
+"o": 17,
 "ar": "كَانَ",
 "tr": "kâne",
 "m": "olmak; idi",
@@ -288,6 +305,7 @@
 {
 "id": "S_3a3FS",
 "r": 18,
+"o": 18,
 "ar": "ـهَا",
 "tr": "-hâ",
 "m": "onu, onun, ona (dişil / o şey)",
@@ -304,6 +322,7 @@
 {
 "id": "S_3a1P",
 "r": 19,
+"o": 19,
 "ar": "ـنَا",
 "tr": "-nâ",
 "m": "bizi, bizim, bize; (fiilde) biz",
@@ -320,6 +339,7 @@
 {
 "id": "S_3a2MS",
 "r": 20,
+"o": 21,
 "ar": "ـكَ",
 "tr": "-ke",
 "m": "seni, senin, sana",
@@ -336,6 +356,7 @@
 {
 "id": "S_3a1S",
 "r": 21,
+"o": 22,
 "ar": "ـِي / ـنِي",
 "tr": "-î / -nî",
 "m": "beni, benim, bana",
@@ -352,6 +373,7 @@
 {
 "id": "P_3ala",
 "r": 22,
+"o": 23,
 "ar": "لَ",
 "tr": "le",
 "m": "elbette, mutlaka",
@@ -368,6 +390,7 @@
 {
 "id": "L_3arab_7e",
 "r": 23,
+"o": 20,
 "ar": "رَبّ",
 "tr": "Rab",
 "m": "Rab; terbiye eden, sahip",
@@ -384,6 +407,7 @@
 {
 "id": "L_3aman",
 "r": 24,
+"o": 28,
 "ar": "مَنْ",
 "tr": "men",
 "m": "kim; kim ki, o kimse",
@@ -400,6 +424,7 @@
 {
 "id": "L_3a_3cilaY_60",
 "r": 25,
+"o": 29,
 "ar": "إِلَى",
 "tr": "ilâ",
 "m": "-e, -a; -e doğru, -e kadar",
@@ -416,6 +441,7 @@
 {
 "id": "L_3a_3cin",
 "r": 26,
+"o": 24,
 "ar": "إِنْ",
 "tr": "in",
 "m": "eğer; değil (olumsuz)",
@@ -431,6 +457,7 @@
 {
 "id": "L_3a_3cil_7eaA",
 "r": 27,
+"o": 30,
 "ar": "إِلَّا",
 "tr": "illâ",
 "m": "ancak, -den başka, hariç",
@@ -445,6 +472,7 @@
 {
 "id": "L_3a_3ean",
 "r": 28,
+"o": 31,
 "ar": "أَنْ",
 "tr": "en",
 "m": "-mek, -mesi; -sın diye",
@@ -461,6 +489,7 @@
 {
 "id": "V_3aAmn_3aIV",
 "r": 29,
+"o": 25,
 "ar": "آمَنَ",
 "tr": "âmene",
 "m": "iman etmek, inanmak",
@@ -477,6 +506,7 @@
 {
 "id": "L_3a_2aa_60lik",
 "r": 30,
+"o": 26,
 "ar": "ذٰلِكَ",
 "tr": "zâlike",
 "m": "şu, o (uzak işaret)",
@@ -493,6 +523,7 @@
 {
 "id": "P_3aa",
 "r": 31,
+"o": 27,
 "ar": "أَ",
 "tr": "e",
 "m": "…mı? (soru eki)",
@@ -509,6 +540,7 @@
 {
 "id": "L_3aEan",
 "r": 32,
+"o": 32,
 "ar": "عَنْ",
 "tr": "an",
 "m": "-den, -dan; hakkında",
@@ -525,6 +557,7 @@
 {
 "id": "R_3a3MS",
 "r": 33,
+"o": 33,
 "ar": "هُوَ",
 "tr": "hüve",
 "m": "o (eril)",
@@ -539,6 +572,7 @@
 {
 "id": "L_3a_3earoD",
 "r": 34,
+"o": 35,
 "ar": "أَرْض",
 "tr": "arz",
 "m": "yer, yeryüzü, toprak",
@@ -553,6 +587,7 @@
 {
 "id": "R_3a3MP",
 "r": 35,
+"o": 39,
 "ar": "هُمْ",
 "tr": "hüm",
 "m": "onlar",
@@ -567,6 +602,7 @@
 {
 "id": "L_3a_3ci_2aaA",
 "r": 36,
+"o": 41,
 "ar": "إِذَا",
 "tr": "izâ",
 "m": "-dığı zaman, -ınca",
@@ -582,6 +618,7 @@
 {
 "id": "L_3aqad",
 "r": 37,
+"o": 42,
 "ar": "قَدْ",
 "tr": "kad",
 "m": "gerçekten, muhakkak (olmuştur)",
@@ -597,6 +634,7 @@
 {
 "id": "L_3ayawom",
 "r": 38,
+"o": 34,
 "ar": "يَوْم",
 "tr": "yevm",
 "m": "gün",
@@ -613,6 +651,7 @@
 {
 "id": "L_3aqawom",
 "r": 39,
+"o": 38,
 "ar": "قَوْم",
 "tr": "kavm",
 "m": "kavim, topluluk, halk",
@@ -629,6 +668,7 @@
 {
 "id": "L_3a_27aAya_60t",
 "r": 40,
+"o": 36,
 "ar": "آيَة",
 "tr": "âyet",
 "m": "ayet; işaret, delil, mucize",
@@ -645,6 +685,7 @@
 {
 "id": "V_3aElm_3aI",
 "r": 41,
+"o": 37,
 "ar": "عَلِمَ",
 "tr": "alime",
 "m": "bilmek",
@@ -661,6 +702,7 @@
 {
 "id": "L_3ayaA",
 "r": 42,
+"o": 47,
 "ar": "يَا",
 "tr": "yâ",
 "m": "ey!",
@@ -677,6 +719,7 @@
 {
 "id": "L_3akul_7e",
 "r": 43,
+"o": 48,
 "ar": "كُلّ",
 "tr": "küll",
 "m": "her, hep, bütün",
@@ -693,6 +736,7 @@
 {
 "id": "L_3alam",
 "r": 44,
+"o": 40,
 "ar": "لَمْ",
 "tr": "lem",
 "m": "-medi, -madı (geçmiş olumsuz)",
@@ -709,6 +753,7 @@
 {
 "id": "L_3a_3ean_7e",
 "r": 45,
+"o": 43,
 "ar": "أَنَّ",
 "tr": "enne",
 "m": "-dığı, -diğini (ki)",
@@ -725,6 +770,7 @@
 {
 "id": "V_3ajEl_3aI",
 "r": 46,
+"o": 45,
 "ar": "جَعَلَ",
 "tr": "ceale",
 "m": "kılmak, yapmak, koymak",
@@ -741,6 +787,7 @@
 {
 "id": "L_3avum_7e",
 "r": 47,
+"o": 52,
 "ar": "ثُمَّ",
 "tr": "sümme",
 "m": "sonra, sonra da",
@@ -755,6 +802,7 @@
 {
 "id": "L_3arasuwl",
 "r": 48,
+"o": 44,
 "ar": "رَسُول",
 "tr": "resûl",
 "m": "elçi, peygamber",
@@ -771,6 +819,7 @@
 {
 "id": "L_3aEa_2aaAb",
 "r": 49,
+"o": 54,
 "ar": "عَذَاب",
 "tr": "azâb",
 "m": "azap, ceza",
@@ -787,6 +836,7 @@
 {
 "id": "L_3aha_60_2aaA",
 "r": 50,
+"o": 46,
 "ar": "هٰذَا",
 "tr": "hâzâ",
 "m": "bu",
@@ -803,6 +853,7 @@
 {
 "id": "L_3asamaA_5e_27",
 "r": 51,
+"o": 49,
 "ar": "سَمَاء",
 "tr": "semâ",
 "m": "gök, sema",
@@ -819,6 +870,7 @@
 {
 "id": "P_3aka",
 "r": 52,
+"o": 55,
 "ar": "كَ",
 "tr": "ke",
 "m": "gibi",
@@ -835,6 +887,7 @@
 {
 "id": "V_3aAty_3aI",
 "r": 53,
+"o": 58,
 "ar": "أَتَى",
 "tr": "etâ",
 "m": "gelmek; (بِ ile) getirmek",
@@ -851,6 +904,7 @@
 {
 "id": "L_3anafos",
 "r": 54,
+"o": 50,
 "ar": "نَفْس",
 "tr": "nefs",
 "m": "nefis, can, kişi; kendi",
@@ -867,6 +921,7 @@
 {
 "id": "V_3akfr_3aI",
 "r": 55,
+"o": 51,
 "ar": "كَفَرَ",
 "tr": "kefera",
 "m": "inkâr etmek, nankörlük etmek",
@@ -883,6 +938,7 @@
 {
 "id": "L_3a_24aYo_27",
 "r": 56,
+"o": 61,
 "ar": "شَيْء",
 "tr": "şey’",
 "m": "şey",
@@ -899,6 +955,7 @@
 {
 "id": "L_3a_3eaw",
 "r": 57,
+"o": 53,
 "ar": "أَوْ",
 "tr": "ev",
 "m": "veya, yahut",
@@ -913,6 +970,7 @@
 {
 "id": "V_3ajyA_3aI",
 "r": 58,
+"o": 56,
 "ar": "جَاءَ",
 "tr": "câe",
 "m": "gelmek",
@@ -929,6 +987,7 @@
 {
 "id": "V_3aEml_3aI",
 "r": 59,
+"o": 60,
 "ar": "عَمِلَ",
 "tr": "amile",
 "m": "yapmak, işlemek (amel)",
@@ -945,6 +1004,7 @@
 {
 "id": "L_3a_3ci_2a",
 "r": 60,
+"o": 65,
 "ar": "إِذْ",
 "tr": "iz",
 "m": "hani, o zaman ki; çünkü",
@@ -960,6 +1020,7 @@
 {
 "id": "V_3arAy_3aI",
 "r": 61,
+"o": 57,
 "ar": "رَأَى",
 "tr": "raâ",
 "m": "görmek",
@@ -976,6 +1037,7 @@
 {
 "id": "L_3abayon",
 "r": 62,
+"o": 67,
 "ar": "بَيْنَ",
 "tr": "beyne",
 "m": "arası, arasında",
@@ -992,6 +1054,7 @@
 {
 "id": "L_3akita_60b",
 "r": 63,
+"o": 59,
 "ar": "كِتَاب",
 "tr": "kitâb",
 "m": "kitap, yazı",
@@ -1008,6 +1071,7 @@
 {
 "id": "X_3anaas",
 "r": 64,
+"o": 69,
 "ar": "النَّاس",
 "tr": "en-nâs",
 "m": "insanlar",
@@ -1024,6 +1088,7 @@
 {
 "id": "L_3aHaq_7e",
 "r": 65,
+"o": 62,
 "ar": "حَقّ",
 "tr": "hakk",
 "m": "hak, gerçek, doğru",
@@ -1040,6 +1105,7 @@
 {
 "id": "V_3anzl_3aIV",
 "r": 66,
+"o": 63,
 "ar": "أَنْزَلَ",
 "tr": "enzele",
 "m": "indirmek",
@@ -1056,6 +1122,7 @@
 {
 "id": "L_3aqabol",
 "r": 67,
+"o": 66,
 "ar": "قَبْلَ",
 "tr": "kable",
 "m": "önce",
@@ -1072,6 +1139,7 @@
 {
 "id": "V_3a_24yA_3aI",
 "r": 68,
+"o": 64,
 "ar": "شَاءَ",
 "tr": "şâe",
 "m": "dilemek, istemek",
@@ -1088,6 +1156,7 @@
 {
 "id": "V_3aAty_3aIV",
 "r": 69,
+"o": 71,
 "ar": "آتَى",
 "tr": "âtâ",
 "m": "vermek",
@@ -1104,6 +1173,7 @@
 {
 "id": "L_3a_3euwla_60_5e_7dik",
 "r": 70,
+"o": 74,
 "ar": "أُولٰئِكَ",
 "tr": "ülâike",
 "m": "onlar, işte onlar (uzak işaret)",
@@ -1118,6 +1188,7 @@
 {
 "id": "L_3amu_26omin",
 "r": 71,
+"o": 68,
 "ar": "مُؤْمِن",
 "tr": "mü’min",
 "m": "mümin, inanan",
@@ -1134,6 +1205,7 @@
 {
 "id": "L_3alaw",
 "r": 72,
+"o": 75,
 "ar": "لَوْ",
 "tr": "lev",
 "m": "eğer … olsaydı, keşke",
@@ -1149,6 +1221,7 @@
 {
 "id": "S_3a3FP",
 "r": 73,
+"o": 78,
 "ar": "ـهُنَّ",
 "tr": "-hünne",
 "m": "onları, onların (kadınlar)",
@@ -1165,6 +1238,7 @@
 {
 "id": "L_3aEind",
 "r": 74,
+"o": 70,
 "ar": "عِنْدَ",
 "tr": "inde",
 "m": "yanında, katında",
@@ -1181,6 +1255,7 @@
 {
 "id": "L_3abaEod",
 "r": 75,
+"o": 80,
 "ar": "بَعْدَ",
 "tr": "ba’de",
 "m": "sonra",
@@ -1197,6 +1272,7 @@
 {
 "id": "V_3axlq_3aI",
 "r": 76,
+"o": 72,
 "ar": "خَلَقَ",
 "tr": "halaka",
 "m": "yaratmak",
@@ -1213,6 +1289,7 @@
 {
 "id": "L_3axayor",
 "r": 77,
+"o": 73,
 "ar": "خَيْر",
 "tr": "hayr",
 "m": "hayır, iyilik; daha hayırlı",
@@ -1229,6 +1306,7 @@
 {
 "id": "L_3asabiyl",
 "r": 78,
+"o": 83,
 "ar": "سَبِيل",
 "tr": "sebîl",
 "m": "yol",
@@ -1245,6 +1323,7 @@
 {
 "id": "V_3adEw_3aI",
 "r": 79,
+"o": 77,
 "ar": "دَعَا",
 "tr": "deâ",
 "m": "çağırmak, dua etmek",
@@ -1261,6 +1340,7 @@
 {
 "id": "V_3awqy_3aVIII",
 "r": 80,
+"o": 76,
 "ar": "اتَّقَى",
 "tr": "ittekâ",
 "m": "sakınmak, takva sahibi olmak",
@@ -1277,6 +1357,7 @@
 {
 "id": "L_3a_3eamor",
 "r": 81,
+"o": 81,
 "ar": "أَمْر",
 "tr": "emr",
 "m": "emir, iş",
@@ -1293,6 +1374,7 @@
 {
 "id": "L_3amaE",
 "r": 82,
+"o": 86,
 "ar": "مَعَ",
 "tr": "mea",
 "m": "ile, beraber",
@@ -1309,6 +1391,7 @@
 {
 "id": "L_3aEaliym",
 "r": 83,
+"o": 79,
 "ar": "عَلِيم",
 "tr": "alîm",
 "m": "her şeyi bilen",
@@ -1325,6 +1408,7 @@
 {
 "id": "L_3alam_7eaA",
 "r": 84,
+"o": 89,
 "ar": "لَمَّا",
 "tr": "lemmâ",
 "m": "-ınca, -dığı zaman",
@@ -1339,6 +1423,7 @@
 {
 "id": "S_3a3D",
 "r": 85,
+"o": 82,
 "ar": "ـهُمَا",
 "tr": "-hümâ",
 "m": "o ikisini, o ikisinin",
@@ -1355,6 +1440,7 @@
 {
 "id": "L_3abaEoD",
 "r": 86,
+"o": 87,
 "ar": "بَعْض",
 "tr": "ba’z",
 "m": "bazı, bir kısım",
@@ -1371,6 +1457,7 @@
 {
 "id": "L_3akaAfir",
 "r": 87,
+"o": 84,
 "ar": "كَافِر",
 "tr": "kâfir",
 "m": "kâfir, inkârcı",
@@ -1387,6 +1474,7 @@
 {
 "id": "L_3agayor",
 "r": 88,
+"o": 93,
 "ar": "غَيْر",
 "tr": "gayr",
 "m": "başka, -den başka; -siz",
@@ -1403,6 +1491,7 @@
 {
 "id": "L_3a_3cila_60h",
 "r": 89,
+"o": 85,
 "ar": "إِلٰه",
 "tr": "ilâh",
 "m": "ilah, tanrı",
@@ -1419,6 +1508,7 @@
 {
 "id": "L_3ajan_7eap",
 "r": 90,
+"o": 95,
 "ar": "جَنَّة",
 "tr": "cennet",
 "m": "cennet, bahçe",
@@ -1435,6 +1525,7 @@
 {
 "id": "L_3anaAr",
 "r": 91,
+"o": 92,
 "ar": "نَار",
 "tr": "nâr",
 "m": "ateş, cehennem ateşi",
@@ -1451,6 +1542,7 @@
 {
 "id": "V_3ak_2ab_3aII",
 "r": 92,
+"o": 88,
 "ar": "كَذَّبَ",
 "tr": "kezzebe",
 "m": "yalanlamak",
@@ -1467,6 +1559,7 @@
 {
 "id": "L_3aduwn",
 "r": 93,
+"o": 91,
 "ar": "دُونَ",
 "tr": "dûne",
 "m": "başka, -den başka; beri",
@@ -1482,6 +1575,7 @@
 {
 "id": "V_3ahdy_3aI",
 "r": 94,
+"o": 90,
 "ar": "هَدَى",
 "tr": "hedâ",
 "m": "doğru yola iletmek",
@@ -1498,6 +1592,7 @@
 {
 "id": "L_3a_7bbon",
 "r": 95,
+"o": 100,
 "ar": "ابْن",
 "tr": "ibn",
 "m": "oğul; (çoğul) oğullar",
@@ -1514,6 +1609,7 @@
 {
 "id": "L_3aHat_7eaY_60",
 "r": 96,
+"o": 101,
 "ar": "حَتَّى",
 "tr": "hattâ",
 "m": "-e kadar, ta ki",
@@ -1528,6 +1624,7 @@
 {
 "id": "L_3a_3eam",
 "r": 97,
+"o": 94,
 "ar": "أَمْ",
 "tr": "em",
 "m": "yoksa, veya (soruda)",
@@ -1544,6 +1641,7 @@
 {
 "id": "V_3arwd_3aIV",
 "r": 98,
+"o": 98,
 "ar": "أَرَادَ",
 "tr": "erâde",
 "m": "istemek, irade etmek",
@@ -1560,6 +1658,7 @@
 {
 "id": "L_3aSa_60liH",
 "r": 99,
+"o": 96,
 "ar": "صَالِح",
 "tr": "sâlih",
 "m": "iyi, salih; (çoğul) salih ameller",
@@ -1576,6 +1675,7 @@
 {
 "id": "L_3amuwsaY_60",
 "r": 100,
+"o": 97,
 "ar": "مُوسَى",
 "tr": "Mûsâ",
 "m": "Hz. Mûsâ",
@@ -1591,6 +1691,7 @@
 {
 "id": "V_3atbE_3aVIII",
 "r": 101,
+"o": 106,
 "ar": "اتَّبَعَ",
 "tr": "ittebea",
 "m": "uymak, tabi olmak",
@@ -1607,6 +1708,7 @@
 {
 "id": "L_3aqalob",
 "r": 102,
+"o": 99,
 "ar": "قَلْب",
 "tr": "kalb",
 "m": "kalp, gönül",
@@ -1623,6 +1725,7 @@
 {
 "id": "L_3ala_60kin",
 "r": 103,
+"o": 108,
 "ar": "لٰكِنْ",
 "tr": "lâkin",
 "m": "fakat, ama",
@@ -1637,6 +1740,7 @@
 {
 "id": "L_3aEabod",
 "r": 104,
+"o": 103,
 "ar": "عَبْد",
 "tr": "abd",
 "m": "kul",
@@ -1653,6 +1757,7 @@
 {
 "id": "V_3arsl_3aIV",
 "r": 105,
+"o": 105,
 "ar": "أَرْسَلَ",
 "tr": "ersele",
 "m": "göndermek",
@@ -1669,6 +1774,7 @@
 {
 "id": "L_3aZaAlim",
 "r": 106,
+"o": 102,
 "ar": "ظَالِم",
 "tr": "zâlim",
 "m": "zalim, haksızlık eden",
@@ -1685,6 +1791,7 @@
 {
 "id": "V_3aAx_2a_3aI",
 "r": 107,
+"o": 112,
 "ar": "أَخَذَ",
 "tr": "ehaze",
 "m": "almak, tutmak, yakalamak",
@@ -1701,6 +1808,7 @@
 {
 "id": "L_3abal",
 "r": 108,
+"o": 104,
 "ar": "بَلْ",
 "tr": "bel",
 "m": "hayır, bilakis, aksine",
@@ -1715,6 +1823,7 @@
 {
 "id": "L_3a_3eahol",
 "r": 109,
+"o": 114,
 "ar": "أَهْل",
 "tr": "ehl",
 "m": "halk, aile; sahip, ehil",
@@ -1731,6 +1840,7 @@
 {
 "id": "V_3aAx_2a_3aVIII",
 "r": 110,
+"o": 107,
 "ar": "اتَّخَذَ",
 "tr": "ittehaze",
 "m": "edinmek",
@@ -1747,6 +1857,7 @@
 {
 "id": "L_3alaEal_7e",
 "r": 111,
+"o": 116,
 "ar": "لَعَلَّ",
 "tr": "lealle",
 "m": "umulur ki, belki",
@@ -1763,6 +1874,7 @@
 {
 "id": "R_3a2MP",
 "r": 112,
+"o": 113,
 "ar": "أَنْتُمْ",
 "tr": "entüm",
 "m": "siz",
@@ -1777,6 +1889,7 @@
 {
 "id": "V_3aEbd_3aI",
 "r": 113,
+"o": 109,
 "ar": "عَبَدَ",
 "tr": "abede",
 "m": "ibadet etmek, kulluk etmek",
@@ -1793,6 +1906,7 @@
 {
 "id": "L_3aEaZiym",
 "r": 114,
+"o": 110,
 "ar": "عَظِيم",
 "tr": "azîm",
 "m": "büyük, yüce",
@@ -1809,6 +1923,7 @@
 {
 "id": "L_3am_7eubiyn",
 "r": 115,
+"o": 111,
 "ar": "مُبِين",
 "tr": "mübîn",
 "m": "apaçık, açıklayan",
@@ -1825,6 +1940,7 @@
 {
 "id": "P_3asa",
 "r": 116,
+"o": 119,
 "ar": "سَ",
 "tr": "se",
 "m": "-ecek, -acak (yakın gelecek)",
@@ -1841,6 +1957,7 @@
 {
 "id": "L_3ar_7eaHiym",
 "r": 117,
+"o": 122,
 "ar": "رَحِيم",
 "tr": "rahîm",
 "m": "çok merhametli",
@@ -1857,6 +1974,7 @@
 {
 "id": "L_3a_27aAxirap",
 "r": 118,
+"o": 115,
 "ar": "آخِرَة",
 "tr": "âhiret",
 "m": "ahiret",
@@ -1872,6 +1990,7 @@
 {
 "id": "L_3ad_7eunoyaA",
 "r": 119,
+"o": 124,
 "ar": "دُنْيَا",
 "tr": "dünyâ",
 "m": "dünya; en yakın",
@@ -1886,6 +2005,7 @@
 {
 "id": "L_3araHomap",
 "r": 120,
+"o": 118,
 "ar": "رَحْمَة",
 "tr": "rahmet",
 "m": "rahmet, merhamet",
@@ -1902,6 +2022,7 @@
 {
 "id": "V_3aZlm_3aI",
 "r": 121,
+"o": 117,
 "ar": "ظَلَمَ",
 "tr": "zaleme",
 "m": "zulmetmek, haksızlık etmek",
@@ -1918,6 +2039,7 @@
 {
 "id": "L_3alan",
 "r": 122,
+"o": 127,
 "ar": "لَنْ",
 "tr": "len",
 "m": "asla …-meyecek",
@@ -1932,6 +2054,7 @@
 {
 "id": "V_3awjd_3aI",
 "r": 123,
+"o": 128,
 "ar": "وَجَدَ",
 "tr": "vecede",
 "m": "bulmak",
@@ -1948,6 +2071,7 @@
 {
 "id": "L_3aEilom",
 "r": 124,
+"o": 120,
 "ar": "عِلْم",
 "tr": "ilm",
 "m": "ilim, bilgi",
@@ -1964,6 +2088,7 @@
 {
 "id": "V_3asAl_3aI",
 "r": 125,
+"o": 121,
 "ar": "سَأَلَ",
 "tr": "seele",
 "m": "sormak; istemek",
@@ -1980,6 +2105,7 @@
 {
 "id": "L_3a_3eajor",
 "r": 126,
+"o": 123,
 "ar": "أَجْر",
 "tr": "ecr",
 "m": "ecir, mükâfat, ücret",
@@ -1996,6 +2122,7 @@
 {
 "id": "L_3aEaziyz",
 "r": 127,
+"o": 126,
 "ar": "عَزِيز",
 "tr": "azîz",
 "m": "üstün, güçlü, yenilmez",
@@ -2012,6 +2139,7 @@
 {
 "id": "L_3a_3eabaA_5e",
 "r": 128,
+"o": 129,
 "ar": "أَب",
 "tr": "eb",
 "m": "baba; (çoğul) atalar",
@@ -2028,6 +2156,7 @@
 {
 "id": "L_3aHakiym",
 "r": 129,
+"o": 125,
 "ar": "حَكِيم",
 "tr": "hakîm",
 "m": "hikmet sahibi",
@@ -2044,6 +2173,7 @@
 {
 "id": "V_3axrj_3aIV",
 "r": 130,
+"o": 134,
 "ar": "أَخْرَجَ",
 "tr": "ahrace",
 "m": "çıkarmak",
@@ -2060,6 +2190,7 @@
 {
 "id": "V_3aAkl_3aI",
 "r": 131,
+"o": 136,
 "ar": "أَكَلَ",
 "tr": "ekele",
 "m": "yemek",
@@ -2076,6 +2207,7 @@
 {
 "id": "L_3a_2auw",
 "r": 132,
+"o": 137,
 "ar": "ذُو",
 "tr": "zû",
 "m": "sahibi, -li",
@@ -2092,6 +2224,7 @@
 {
 "id": "L_3ahal",
 "r": 133,
+"o": 135,
 "ar": "هَلْ",
 "tr": "hel",
 "m": "…mı? (soru)",
@@ -2106,6 +2239,7 @@
 {
 "id": "L_3aqawol",
 "r": 134,
+"o": 130,
 "ar": "قَوْل",
 "tr": "kavl",
 "m": "söz",
@@ -2122,6 +2256,7 @@
 {
 "id": "L_3adiyn",
 "r": 135,
+"o": 131,
 "ar": "دِين",
 "tr": "dîn",
 "m": "din; ceza, hesap",
@@ -2138,6 +2273,7 @@
 {
 "id": "L_3agafuwr",
 "r": 136,
+"o": 132,
 "ar": "غَفُور",
 "tr": "gafûr",
 "m": "çok bağışlayan",
@@ -2154,6 +2290,7 @@
 {
 "id": "V_3alys_3aI",
 "r": 137,
+"o": 133,
 "ar": "لَيْسَ",
 "tr": "leyse",
 "m": "değildir, yoktur",
@@ -2169,6 +2306,7 @@
 {
 "id": "L_3a_24ayoTa_60n",
 "r": 138,
+"o": 143,
 "ar": "شَيْطَان",
 "tr": "şeytân",
 "m": "şeytan",
@@ -2185,6 +2323,7 @@
 {
 "id": "L_3amalak",
 "r": 139,
+"o": 144,
 "ar": "مَلَك",
 "tr": "melek",
 "m": "melek",
@@ -2201,6 +2340,7 @@
 {
 "id": "L_3amaval",
 "r": 140,
+"o": 140,
 "ar": "مَثَل",
 "tr": "mesel",
 "m": "misal, örnek, benzetme",
@@ -2217,6 +2357,7 @@
 {
 "id": "V_3afEl_3aI",
 "r": 141,
+"o": 138,
 "ar": "فَعَلَ",
 "tr": "feale",
 "m": "yapmak",
@@ -2233,6 +2374,7 @@
 {
 "id": "V_3anZr_3aI",
 "r": 142,
+"o": 146,
 "ar": "نَظَرَ",
 "tr": "nazara",
 "m": "bakmak; beklemek",
@@ -2249,6 +2391,7 @@
 {
 "id": "L_3awaliY_7e",
 "r": 143,
+"o": 139,
 "ar": "وَلِيّ",
 "tr": "velî",
 "m": "dost, koruyucu",
@@ -2265,6 +2408,7 @@
 {
 "id": "L_3amaAl",
 "r": 144,
+"o": 142,
 "ar": "مَال",
 "tr": "mâl",
 "m": "mal, servet",
@@ -2281,6 +2425,7 @@
 {
 "id": "L_3ahudFY",
 "r": 145,
+"o": 141,
 "ar": "هُدًى",
 "tr": "hüden",
 "m": "hidayet, doğru yol, rehber",
@@ -2297,6 +2442,7 @@
 {
 "id": "V_3a_2akr_3aI",
 "r": 146,
+"o": 147,
 "ar": "ذَكَرَ",
 "tr": "zekera",
 "m": "anmak, hatırlamak",
@@ -2313,6 +2459,7 @@
 {
 "id": "V_3aqtl_3aI",
 "r": 147,
+"o": 150,
 "ar": "قَتَلَ",
 "tr": "katele",
 "m": "öldürmek",
@@ -2329,6 +2476,7 @@
 {
 "id": "L_3afaDol",
 "r": 148,
+"o": 145,
 "ar": "فَضْل",
 "tr": "fadl",
 "m": "lütuf, ihsan",
@@ -2345,6 +2493,7 @@
 {
 "id": "L_3alayol",
 "r": 149,
+"o": 154,
 "ar": "لَيْل",
 "tr": "leyl",
 "m": "gece",
@@ -2361,6 +2510,7 @@
 {
 "id": "L_3aSalaw_60p",
 "r": 150,
+"o": 155,
 "ar": "صَلَاة",
 "tr": "salât",
 "m": "namaz; dua",
@@ -2377,6 +2527,7 @@
 {
 "id": "L_3akayof",
 "r": 151,
+"o": 156,
 "ar": "كَيْفَ",
 "tr": "keyfe",
 "m": "nasıl",
@@ -2391,6 +2542,7 @@
 {
 "id": "L_3a_3eaw_7eal",
 "r": 152,
+"o": 148,
 "ar": "أَوَّل",
 "tr": "evvel",
 "m": "ilk, önceki",
@@ -2407,6 +2559,7 @@
 {
 "id": "V_3axwf_3aI",
 "r": 153,
+"o": 149,
 "ar": "خَافَ",
 "tr": "hâfe",
 "m": "korkmak",
@@ -2423,6 +2576,7 @@
 {
 "id": "R_3a1P",
 "r": 154,
+"o": 159,
 "ar": "نَحْنُ",
 "tr": "nahnü",
 "m": "biz",
@@ -2437,6 +2591,7 @@
 {
 "id": "L_3a_3eakovar",
 "r": 155,
+"o": 151,
 "ar": "أَكْثَر",
 "tr": "ekser",
 "m": "çoğu, daha çok",
@@ -2452,6 +2607,7 @@
 {
 "id": "L_3ayad",
 "r": 156,
+"o": 152,
 "ar": "يَد",
 "tr": "yed",
 "m": "el; kudret",
@@ -2468,6 +2624,7 @@
 {
 "id": "V_3arjE_3aI",
 "r": 157,
+"o": 153,
 "ar": "رَجَعَ",
 "tr": "racea",
 "m": "dönmek; döndürmek",
@@ -2484,6 +2641,7 @@
 {
 "id": "L_3a_3eaSoHa_60b",
 "r": 158,
+"o": 158,
 "ar": "أَصْحَاب",
 "tr": "ashâb",
 "m": "arkadaşlar; ehli, halkı",
@@ -2498,6 +2656,7 @@
 {
 "id": "V_3asmE_3aI",
 "r": 159,
+"o": 157,
 "ar": "سَمِعَ",
 "tr": "semia",
 "m": "işitmek, duymak",
@@ -2514,6 +2673,7 @@
 {
 "id": "V_3aAmr_3aI",
 "r": 160,
+"o": 160,
 "ar": "أَمَرَ",
 "tr": "emera",
 "m": "emretmek",
@@ -2530,6 +2690,7 @@
 {
 "id": "L_3ajahan_7eam",
 "r": 161,
+"o": 166,
 "ar": "جَهَنَّم",
 "tr": "cehennem",
 "m": "cehennem",
@@ -2545,6 +2706,7 @@
 {
 "id": "L_3azawoj",
 "r": 162,
+"o": 167,
 "ar": "زَوْج",
 "tr": "zevc",
 "m": "eş, çift",
@@ -2561,6 +2723,7 @@
 {
 "id": "V_3adxl_3aI",
 "r": 163,
+"o": 168,
 "ar": "دَخَلَ",
 "tr": "dehale",
 "m": "girmek",
@@ -2577,6 +2740,7 @@
 {
 "id": "L_3aHayaw_60p",
 "r": 164,
+"o": 169,
 "ar": "حَيَاة",
 "tr": "hayât",
 "m": "hayat, yaşam",
@@ -2593,6 +2757,7 @@
 {
 "id": "L_3a_2aikor",
 "r": 165,
+"o": 161,
 "ar": "ذِكْر",
 "tr": "zikr",
 "m": "zikir, anma; öğüt",
@@ -2609,6 +2774,7 @@
 {
 "id": "L_3an_7eabiY_7e",
 "r": 166,
+"o": 162,
 "ar": "نَبِيّ",
 "tr": "nebî",
 "m": "nebi, peygamber",
@@ -2625,6 +2791,7 @@
 {
 "id": "L_3alawolaA_5e",
 "r": 167,
+"o": 163,
 "ar": "لَوْلَا",
 "tr": "levlâ",
 "m": "…olmasaydı; …meli değil miydi?",
@@ -2639,6 +2806,7 @@
 {
 "id": "L_3amivol",
 "r": 168,
+"o": 164,
 "ar": "مِثْل",
 "tr": "misl",
 "m": "benzer, misli, gibi",
@@ -2655,6 +2823,7 @@
 {
 "id": "L_3axa_60lid",
 "r": 169,
+"o": 165,
 "ar": "خَالِد",
 "tr": "hâlid",
 "m": "ebedi kalan",
@@ -2671,6 +2840,7 @@
 {
 "id": "L_3afiroEawon",
 "r": 170,
+"o": 175,
 "ar": "فِرْعَوْن",
 "tr": "Fir’avn",
 "m": "Firavun",
@@ -2685,6 +2855,7 @@
 {
 "id": "L_3a_3eaHad",
 "r": 171,
+"o": 176,
 "ar": "أَحَد",
 "tr": "ehad",
 "m": "bir, biri; (olumsuzda) hiç kimse",
@@ -2701,6 +2872,7 @@
 {
 "id": "L_3aEa_60lamiyn",
 "r": 172,
+"o": 172,
 "ar": "عَالَمِين",
 "tr": "âlemîn",
 "m": "âlemler",
@@ -2716,6 +2888,7 @@
 {
 "id": "V_3ajzy_3aI",
 "r": 173,
+"o": 170,
 "ar": "جَزَى",
 "tr": "cezâ",
 "m": "karşılık vermek",
@@ -2732,6 +2905,7 @@
 {
 "id": "L_3a_3ealiym",
 "r": 174,
+"o": 171,
 "ar": "أَلِيم",
 "tr": "elîm",
 "m": "acı, elem verici",
@@ -2748,6 +2922,7 @@
 {
 "id": "V_3awHy_3aIV",
 "r": 175,
+"o": 173,
 "ar": "أَوْحَى",
 "tr": "evhâ",
 "m": "vahyetmek",
@@ -2764,6 +2939,7 @@
 {
 "id": "R_3a2MS",
 "r": 176,
+"o": 178,
 "ar": "أَنْتَ",
 "tr": "ente",
 "m": "sen",
@@ -2778,6 +2954,7 @@
 {
 "id": "L_3awajoh",
 "r": 177,
+"o": 182,
 "ar": "وَجْه",
 "tr": "vech",
 "m": "yüz; rıza",
@@ -2794,6 +2971,7 @@
 {
 "id": "L_3aEamal",
 "r": 178,
+"o": 174,
 "ar": "عَمَل",
 "tr": "amel",
 "m": "amel, iş",
@@ -2810,6 +2988,7 @@
 {
 "id": "V_3awEd_3aI",
 "r": 179,
+"o": 181,
 "ar": "وَعَدَ",
 "tr": "vaade",
 "m": "vaat etmek, söz vermek",
@@ -2826,6 +3005,7 @@
 {
 "id": "V_3aTwE_3aIV",
 "r": 180,
+"o": 177,
 "ar": "أَطَاعَ",
 "tr": "etâa",
 "m": "itaat etmek",
@@ -2842,6 +3022,7 @@
 {
 "id": "L_3aqaliyl",
 "r": 181,
+"o": 183,
 "ar": "قَلِيل",
 "tr": "kalîl",
 "m": "az",
@@ -2857,6 +3038,7 @@
 {
 "id": "L_3aqiya_60map",
 "r": 182,
+"o": 187,
 "ar": "قِيَامَة",
 "tr": "kıyâmet",
 "m": "kıyamet",
@@ -2871,6 +3053,7 @@
 {
 "id": "V_3a_24rk_3aIV",
 "r": 183,
+"o": 179,
 "ar": "أَشْرَكَ",
 "tr": "eşreke",
 "m": "ortak koşmak (şirk)",
@@ -2887,6 +3070,7 @@
 {
 "id": "L_3aquro_27aAn",
 "r": 184,
+"o": 180,
 "ar": "قُرْآن",
 "tr": "Kur’ân",
 "m": "Kur’an; okuma",
@@ -2902,6 +3086,7 @@
 {
 "id": "L_3ayawoma_7di_2a",
 "r": 185,
+"o": 190,
 "ar": "يَوْمَئِذٍ",
 "tr": "yevmeizin",
 "m": "o gün",
@@ -2916,6 +3101,7 @@
 {
 "id": "L_3a_3cibora_60hiym",
 "r": 186,
+"o": 184,
 "ar": "إِبْرَاهِيم",
 "tr": "İbrâhîm",
 "m": "Hz. İbrâhîm",
@@ -2931,6 +3117,7 @@
 {
 "id": "L_3a_3euxot",
 "r": 187,
+"o": 192,
 "ar": "أَخ",
 "tr": "ah",
 "m": "kardeş",
@@ -2947,6 +3134,7 @@
 {
 "id": "R_3a1S",
 "r": 188,
+"o": 193,
 "ar": "أَنَا",
 "tr": "ene",
 "m": "ben",
@@ -2961,6 +3149,7 @@
 {
 "id": "V_3anfq_3aIV",
 "r": 189,
+"o": 185,
 "ar": "أَنْفَقَ",
 "tr": "enfaka",
 "m": "harcamak, infak etmek",
@@ -2977,6 +3166,7 @@
 {
 "id": "V_3agfr_3aI",
 "r": 190,
+"o": 186,
 "ar": "غَفَرَ",
 "tr": "gafera",
 "m": "bağışlamak",
@@ -2993,6 +3183,7 @@
 {
 "id": "L_3abayot",
 "r": 191,
+"o": 196,
 "ar": "بَيْت",
 "tr": "beyt",
 "m": "ev",
@@ -3009,6 +3200,7 @@
 {
 "id": "L_3ayamiyn",
 "r": 192,
+"o": 188,
 "ar": "يَمِين",
 "tr": "yemîn",
 "m": "sağ (el, yan); yemin",
@@ -3025,6 +3217,7 @@
 {
 "id": "L_3a_3cinsa_60n",
 "r": 193,
+"o": 189,
 "ar": "إِنْسَان",
 "tr": "insân",
 "m": "insan",
@@ -3040,6 +3233,7 @@
 {
 "id": "V_3aDll_3aIV",
 "r": 194,
+"o": 191,
 "ar": "أَضَلَّ",
 "tr": "edalle",
 "m": "saptırmak",
@@ -3056,6 +3250,7 @@
 {
 "id": "L_3a_3eum_7eap",
 "r": 195,
+"o": 199,
 "ar": "أُمَّة",
 "tr": "ümmet",
 "m": "ümmet, topluluk",
@@ -3071,6 +3266,7 @@
 {
 "id": "V_3aHbb_3aIV",
 "r": 196,
+"o": 195,
 "ar": "أَحَبَّ",
 "tr": "ehabbe",
 "m": "sevmek",
@@ -3087,6 +3283,7 @@
 {
 "id": "L_3akaviyr",
 "r": 197,
+"o": 197,
 "ar": "كَثِير",
 "tr": "kesîr",
 "m": "çok",
@@ -3102,6 +3299,7 @@
 {
 "id": "V_3atwb_3aI",
 "r": 198,
+"o": 194,
 "ar": "تَابَ",
 "tr": "tâbe",
 "m": "tövbe etmek; tövbeyi kabul etmek",
@@ -3118,6 +3316,7 @@
 {
 "id": "V_3aSwb_3aIV",
 "r": 199,
+"o": 203,
 "ar": "أَصَابَ",
 "tr": "esâbe",
 "m": "isabet etmek, başına gelmek",
@@ -3134,6 +3333,7 @@
 {
 "id": "L_3amaA_5e_27",
 "r": 200,
+"o": 205,
 "ar": "مَاء",
 "tr": "mâ’",
 "m": "su",
@@ -3150,6 +3350,7 @@
 {
 "id": "R_3a3FS",
 "r": 201,
+"o": 206,
 "ar": "هِيَ",
 "tr": "hiye",
 "m": "o (dişil)",
@@ -3164,6 +3365,7 @@
 {
 "id": "V_3aksb_3aI",
 "r": 202,
+"o": 198,
 "ar": "كَسَبَ",
 "tr": "kesebe",
 "m": "kazanmak, elde etmek",
@@ -3180,6 +3382,7 @@
 {
 "id": "V_3arzq_3aI",
 "r": 203,
+"o": 204,
 "ar": "رَزَقَ",
 "tr": "razaka",
 "m": "rızık vermek",
@@ -3196,6 +3399,7 @@
 {
 "id": "V_3atlw_3aI",
 "r": 204,
+"o": 200,
 "ar": "تَلَا",
 "tr": "telâ",
 "m": "okumak; ardından gelmek",
@@ -3212,6 +3416,7 @@
 {
 "id": "L_3aSaAdiq",
 "r": 205,
+"o": 201,
 "ar": "صَادِق",
 "tr": "sâdık",
 "m": "doğru sözlü, doğru",
@@ -3228,6 +3433,7 @@
 {
 "id": "V_3anSr_3aI",
 "r": 206,
+"o": 202,
 "ar": "نَصَرَ",
 "tr": "nasara",
 "m": "yardım etmek, zafer vermek",
@@ -3244,6 +3450,7 @@
 {
 "id": "L_3anisaA_5e_27",
 "r": 207,
+"o": 212,
 "ar": "نِسَاء",
 "tr": "nisâ’",
 "m": "kadınlar",
@@ -3260,6 +3467,7 @@
 {
 "id": "V_3axrj_3aI",
 "r": 208,
+"o": 210,
 "ar": "خَرَجَ",
 "tr": "harace",
 "m": "çıkmak",
@@ -3276,6 +3484,7 @@
 {
 "id": "V_3aqDy_3aI",
 "r": 209,
+"o": 209,
 "ar": "قَضَى",
 "tr": "kadâ",
 "m": "hükmetmek; bitirmek",
@@ -3292,6 +3501,7 @@
 {
 "id": "L_3ana_2aiyr",
 "r": 210,
+"o": 207,
 "ar": "نَذِير",
 "tr": "nezîr",
 "m": "uyarıcı",
@@ -3308,6 +3518,7 @@
 {
 "id": "S_3a2D",
 "r": 211,
+"o": 216,
 "ar": "ـكُمَا",
 "tr": "-kümâ",
 "m": "siz ikinizi, ikinizin",
@@ -3323,6 +3534,7 @@
 {
 "id": "L_3ar_7eaHoma_60n",
 "r": 212,
+"o": 208,
 "ar": "الرَّحْمٰن",
 "tr": "er-Rahmân",
 "m": "Rahmân (çok merhametli Allah)",
@@ -3339,6 +3551,7 @@
 {
 "id": "V_3ajry_3aI",
 "r": 213,
+"o": 218,
 "ar": "جَرَى",
 "tr": "cerâ",
 "m": "akmak",
@@ -3354,6 +3567,7 @@
 {
 "id": "L_3aqaroyap",
 "r": 214,
+"o": 219,
 "ar": "قَرْيَة",
 "tr": "karye",
 "m": "şehir, kasaba",
@@ -3370,6 +3584,7 @@
 {
 "id": "L_3aEayon",
 "r": 215,
+"o": 211,
 "ar": "عَيْن",
 "tr": "ayn",
 "m": "göz; pınar",
@@ -3386,6 +3601,7 @@
 {
 "id": "L_3a_24ahiyd",
 "r": 216,
+"o": 213,
 "ar": "شَهِيد",
 "tr": "şehîd",
 "m": "şahit; şehit",
@@ -3402,6 +3618,7 @@
 {
 "id": "V_3aSbr_3aI",
 "r": 217,
+"o": 214,
 "ar": "صَبَرَ",
 "tr": "sabera",
 "m": "sabretmek",
@@ -3418,6 +3635,7 @@
 {
 "id": "V_3amss_3aI",
 "r": 218,
+"o": 223,
 "ar": "مَسَّ",
 "tr": "messe",
 "m": "dokunmak, (başa) gelmek",
@@ -3434,6 +3652,7 @@
 {
 "id": "L_3awalad",
 "r": 219,
+"o": 215,
 "ar": "وَلَد",
 "tr": "veled",
 "m": "çocuk, evlat",
@@ -3450,6 +3669,7 @@
 {
 "id": "L_3anahaAr",
 "r": 220,
+"o": 225,
 "ar": "نَهَار",
 "tr": "nehâr",
 "m": "gündüz",
@@ -3464,6 +3684,7 @@
 {
 "id": "L_3arizoq",
 "r": 221,
+"o": 217,
 "ar": "رِزْق",
 "tr": "rızk",
 "m": "rızık",
@@ -3480,6 +3701,7 @@
 {
 "id": "V_3aDrb_3aI",
 "r": 222,
+"o": 220,
 "ar": "ضَرَبَ",
 "tr": "darabe",
 "m": "vurmak; (misal) vermek",
@@ -3496,6 +3718,7 @@
 {
 "id": "L_3a_3eam_7eaA",
 "r": 223,
+"o": 222,
 "ar": "أَمَّا",
 "tr": "emmâ",
 "m": "…e gelince, … ise",
@@ -3510,6 +3733,7 @@
 {
 "id": "L_3a_24adiyd",
 "r": 224,
+"o": 221,
 "ar": "شَدِيد",
 "tr": "şedîd",
 "m": "şiddetli, çetin",
@@ -3526,6 +3750,7 @@
 {
 "id": "V_3aqwm_3aIV",
 "r": 225,
+"o": 226,
 "ar": "أَقَامَ",
 "tr": "ekâme",
 "m": "dosdoğru kılmak, ayakta tutmak",
@@ -3542,6 +3767,7 @@
 {
 "id": "L_3anahar",
 "r": 226,
+"o": 231,
 "ar": "نَهَر",
 "tr": "nehr",
 "m": "ırmak, nehir",
@@ -3557,6 +3783,7 @@
 {
 "id": "L_3ajamiyE",
 "r": 227,
+"o": 232,
 "ar": "جَمِيع",
 "tr": "cemî’",
 "m": "hepsi, toplu",
@@ -3572,6 +3799,7 @@
 {
 "id": "V_3aDll_3aI",
 "r": 228,
+"o": 224,
 "ar": "ضَلَّ",
 "tr": "dalle",
 "m": "sapmak, yolunu şaşırmak",
@@ -3588,6 +3816,7 @@
 {
 "id": "V_3aqtl_3aIII",
 "r": 229,
+"o": 227,
 "ar": "قَاتَلَ",
 "tr": "kâtele",
 "m": "savaşmak",
@@ -3604,6 +3833,7 @@
 {
 "id": "V_3alqy_3aIV",
 "r": 230,
+"o": 228,
 "ar": "أَلْقَى",
 "tr": "elkâ",
 "m": "atmak, bırakmak",
@@ -3620,6 +3850,7 @@
 {
 "id": "V_3azyd_3aI",
 "r": 231,
+"o": 236,
 "ar": "زَادَ",
 "tr": "zâde",
 "m": "artırmak, artmak",
@@ -3635,6 +3866,7 @@
 {
 "id": "V_3abEv_3aI",
 "r": 232,
+"o": 229,
 "ar": "بَعَثَ",
 "tr": "bease",
 "m": "göndermek; diriltmek",
@@ -3651,6 +3883,7 @@
 {
 "id": "L_3axaloq",
 "r": 233,
+"o": 238,
 "ar": "خَلْق",
 "tr": "halk",
 "m": "yaratma, yaratılış",
@@ -3667,6 +3900,7 @@
 {
 "id": "L_3amujorim",
 "r": 234,
+"o": 230,
 "ar": "مُجْرِم",
 "tr": "mücrim",
 "m": "suçlu, günahkâr",
@@ -3683,6 +3917,7 @@
 {
 "id": "L_3ataHot",
 "r": 235,
+"o": 240,
 "ar": "تَحْتَ",
 "tr": "tahte",
 "m": "alt, altında",
@@ -3699,6 +3934,7 @@
 {
 "id": "L_3abay_7eina_60t",
 "r": 236,
+"o": 234,
 "ar": "بَيِّنَات",
 "tr": "beyyinât",
 "m": "apaçık deliller",
@@ -3715,6 +3951,7 @@
 {
 "id": "L_3abaSiyr",
 "r": 237,
+"o": 233,
 "ar": "بَصِير",
 "tr": "basîr",
 "m": "her şeyi gören",
@@ -3731,6 +3968,7 @@
 {
 "id": "L_3amawot",
 "r": 238,
+"o": 243,
 "ar": "مَوْت",
 "tr": "mevt",
 "m": "ölüm",
@@ -3746,6 +3984,7 @@
 {
 "id": "L_3aniEomap",
 "r": 239,
+"o": 235,
 "ar": "نِعْمَة",
 "tr": "ni’met",
 "m": "nimet",
@@ -3762,6 +4001,7 @@
 {
 "id": "L_3asuw_5e_27",
 "r": 240,
+"o": 245,
 "ar": "سُوء",
 "tr": "sû’",
 "m": "kötülük",
@@ -3778,6 +4018,7 @@
 {
 "id": "L_3a_3eajal",
 "r": 241,
+"o": 237,
 "ar": "أَجَل",
 "tr": "ecel",
 "m": "süre, vade, ecel",
@@ -3794,6 +4035,7 @@
 {
 "id": "V_3afry_3aVIII",
 "r": 242,
+"o": 247,
 "ar": "افْتَرَى",
 "tr": "ifterâ",
 "m": "uydurmak, iftira etmek",
@@ -3810,6 +4052,7 @@
 {
 "id": "L_3amut_7eaqiyn",
 "r": 243,
+"o": 239,
 "ar": "مُتَّقِين",
 "tr": "müttekîn",
 "m": "muttakiler, sakınanlar",
@@ -3826,6 +4069,7 @@
 {
 "id": "L_3agayob",
 "r": 244,
+"o": 248,
 "ar": "غَيْب",
 "tr": "gayb",
 "m": "gayb, görünmeyen",
@@ -3841,6 +4085,7 @@
 {
 "id": "L_3aEaduw_7e",
 "r": 245,
+"o": 241,
 "ar": "عَدُوّ",
 "tr": "aduvv",
 "m": "düşman",
@@ -3857,6 +4102,7 @@
 {
 "id": "V_3aEql_3aI",
 "r": 246,
+"o": 242,
 "ar": "عَقَلَ",
 "tr": "akale",
 "m": "akletmek, düşünüp anlamak",
@@ -3872,6 +4118,7 @@
 {
 "id": "V_3aktb_3aI",
 "r": 247,
+"o": 250,
 "ar": "كَتَبَ",
 "tr": "ketebe",
 "m": "yazmak; farz kılmak",
@@ -3888,6 +4135,7 @@
 {
 "id": "L_3a_3eaEolam",
 "r": 248,
+"o": 244,
 "ar": "أَعْلَم",
 "tr": "a’lem",
 "m": "daha iyi bilen",
@@ -3902,6 +4150,7 @@
 {
 "id": "V_3ahlk_3aIV",
 "r": 249,
+"o": 249,
 "ar": "أَهْلَكَ",
 "tr": "ehleke",
 "m": "helak etmek",
@@ -3917,6 +4166,7 @@
 {
 "id": "V_3a_2akr_3aV",
 "r": 250,
+"o": 246,
 "ar": "تَذَكَّرَ",
 "tr": "tezekkera",
 "m": "öğüt almak, düşünmek",

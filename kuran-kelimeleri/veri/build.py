@@ -5,11 +5,14 @@ Girdi dosyalari (repoya konmadi, indirilir):
   1) PyPI 'qurancorpus' 0.2.1 egg'i icindeki qurancorpus/quranic-corpus-morpology.xml
      (Quranic Arabic Corpus morfoloji v0.1, Kais Dukes, GNU GPL; metin: Tanzil).
      Bu dosyada her surenin SON ayeti eksik (114 ayet).
-  2) npm 'quran-search-engine' 0.4.0 paketindeki dist/index.mjs (icinde Tanzil tabanli
-     quran.json var). Sadece eksik 114 ayetin kelimelerini tamamlamak icin kullanilir:
-     her kelime, corpus'ta ayni yazilisla gecen kelimenin cozumlemesini alir.
+  2) npm 'quran-search-engine' 0.4.0 paketindeki dist/index.mjs (icinde Mushaf yazimli
+     quran.json var). Eksik 114 ayetin kelimelerini tamamlamak icin kullanilir: her kelime,
+     corpus'ta ayni yazilisla gecen kelimenin cozumlemesini alir. Okuma icin ayetleri durak
+     (vakf) isaretlerinden bolmekte de bu metin kullanilir.
+  3) npm 'quran-json' 3.1.2 paketindeki dist/quran_tr.json: Diyanet Isleri Baskanligi meali
+     (tanzil.net/trans/tr.diyanet kaynakli) ve Turkce sure adlari. Okuma kartlarinda kullanilir.
 
-Kullanim: python3 build.py <corpus.xml> <index.mjs>
+Kullanim: python3 build.py <corpus.xml> <index.mjs> <quran_tr.json>
 Birim sayimi: on ekler (vav, fe, bi, li, le, e, ke, se, ya), govdeler ve zamir ekleri ayri
 birimdir; 'el-' takisi ve hurufu mukattaa sayilmaz.
 """
@@ -19,7 +22,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from anlamlar import A, kategori
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-XML, MJS = sys.argv[1], sys.argv[2]
+XML, MJS, MEAL = (sys.argv[1:4] + [None] * 3)[:3]
 
 # ---------- yazi normallestirme ----------
 STRIP = set(range(0x0610, 0x061B)) | set(range(0x06D6, 0x06EE)) | {0x0670, 0x0653, 0x0654, 0x0655, 0x0640, 0x0305}
@@ -55,14 +58,14 @@ def load_corpus():
 def load_npm():
     s = open(MJS, encoding='utf-8').read()
     i = s.find('// src/data/quran.json'); j = s.find('// src/data/', i + 10)
-    rows = re.findall(r'sura_id: (\d+),\s*aya_id_display: "(?:[^"\\]|\\.)*",\s*uthmani: "((?:[^"\\]|\\.)*)",\s*gid: \d+,\s*aya_id: (\d+),', s[i:j])
+    rows = re.findall(r'sura_id: (\d+),\s*aya_id_display: "(?:[^"\\]|\\.)*",\s*uthmani: "((?:[^"\\]|\\.)*)",\s*gid: [\d.e+]+,\s*aya_id: (\d+),', s[i:j])
     return [(int(a), int(c), json.loads('"' + b + '"')) for a, b, c in rows]
 
 def all_words():
     w = load_corpus(); have = {(c, a) for c, a, *_ in w}
     lk = collections.defaultdict(collections.Counter)
     for c, a, t, m in w: lk[norm(t)][m] += 1
-    out = [(t, m, False) for c, a, t, m in w]; st = collections.Counter()
+    out = [(c, a, t, m, False) for c, a, t, m in w]; st = collections.Counter()
     for c, a, u in load_npm():
         if (c, a) in have: continue
         for tok in u.split():
@@ -75,7 +78,7 @@ def all_words():
                     if k.startswith(p) and k[len(p):] in lk:
                         m = tag + ' ' + lk[k[len(p):]].most_common(1)[0][0]; st['onek'] += 1; break
             if m is None: st['cozulemedi'] += 1
-            out.append((tok, m, True))
+            out.append((c, a, tok, m, True))
     return out, st
 
 def parse(m):
@@ -125,11 +128,142 @@ BW = dict(zip("AbtvjHxd*rzs$SDTZEgfqklmnhwyY", "ابتثجحخدذرزسشصضط
 def root_ar(r):
     return ' '.join('أ' if c == 'A' else BW.get(c, '') for c in r) if r else ''
 
+# ---------- okuma: yalniz ogrenilen kelimelerden olusan ayet parcalari ----------
+DURAK = set('\u06d6\u06d7\u06d8\u06da\u06db')   # durulabilecek yerler (vakf isaretleri): ۖ ۗ ۘ ۚ ۛ
+# sik okunan yerler: Fatiha, Bakara 201/255/285-286, Al-i Imran 8, Ibrahim 40-41, Hasr 22-24; Yasin, Mulk, Amme cuzu
+TANIDIK_AYET = {(1, a) for a in range(1, 8)} | {(2, 201), (2, 255), (2, 285), (2, 286), (3, 8), (14, 40), (14, 41), (59, 22), (59, 23), (59, 24)}
+TANIDIK_SURE = {36, 67} | set(range(78, 115))
+PENCERE = 5   # ogrenme sirasinda bir kelime en fazla PENCERE-1 basamak one alinir, PENCERE basamaktan fazla geri kalmaz
+
+def harfler(t):
+    """hizalama icin yalniz harf iskeleti"""
+    return re.sub('[^\u0621-\u064a]', '', skel(t).replace('ؤ', 'و').replace('ئ', 'ي').replace('ء', ''))
+def npm_belirtec(u):
+    out = []
+    for x in u.split():
+        if harfler(x): out.append(x)
+        elif out and any(ch in DURAK for ch in x): out[-1] += x   # tek basina duran durak isareti onceki kelimeye
+    return out
+def hizala(cw, nt):
+    """corpus kelimelerini npm belirtecleriyle harf iskeletinden eslestirir (أَوَلَا = أَوَ + لَا gibi).
+    Her kelime icin 'arkasinda durak isareti var mi' listesi; eslesmezse None."""
+    out, i, j = [False] * len(cw), 0, 0
+    while i < len(cw) and j < len(nt):
+        i2, j2, a, b = i, j, harfler(cw[i]), harfler(nt[j])
+        while a != b:
+            if len(a) < len(b) and b.startswith(a) and i2 + 1 < len(cw): i2 += 1; a += harfler(cw[i2])
+            elif len(b) < len(a) and a.startswith(b) and j2 + 1 < len(nt): j2 += 1; b += harfler(nt[j2])
+            else: return None
+        out[i2] = any(ch in DURAK for k in range(j, j2 + 1) for ch in nt[k])
+        i, j = i2 + 1, j2 + 1
+    return out if (i, j) == (len(cw), len(nt)) else None
+ISARET = '\u064b-\u065f\u0670\u06d6-\u06ed'
+def goster(t):
+    """npm metnindeki (KFGQPC) yazimi corpus'taki Tanzil yazimina cevirir, durak isaretlerini atar"""
+    t = re.sub('[\u06d6-\u06dc\u06de\u06e9\u0305]', '', t)
+    t = t.translate({0x06E1: 0x0652, 0x06E4: 0x0653, 0x08F0: 0x064B, 0x08F1: 0x064C, 0x08F2: 0x064D, 0x0671: 0x0627})
+    t = t.replace('\u064f\u06e2', '\u064c\u06e2').replace('\u064e\u06e2', '\u064b\u06e2').replace('\u0650\u06ed', '\u064d\u06ed')   # iklab tenvini
+    return re.sub('\u06cc(?=[%s]*(?:$|\u0621))' % ISARET, '\u0649', t).replace('\u06cc', '\u064a')   # sonda ve ء onunde noktasiz ye
+KISI = re.compile(r'[123][MF]?[SDP]')
+def fiil_kodu(m):
+    """fiilin sahibi (3MP = onlar), emir (e), edilgen (p): okuma kartinda kelimenin altina yazilir"""
+    for s in parse(m)[1]:
+        if s['pos'] == 'V':
+            f = s['feat']
+            return next((x for x in f if KISI.fullmatch(x)), '') + ('e' if 'IMPV' in f else '') + ('p' if 'PASS' in f else '')
+    return ''
+
+def load_meal():
+    d = json.load(open(MEAL, encoding='utf-8'))
+    return {(s['id'], v['id']): v['translation'] for s in d for v in s['verses']}, [s['translation'] for s in d]
+
+def okuma(words, top, cnt):
+    idx = {k: i for i, k in enumerate(top)}
+    ayet = collections.defaultdict(list)
+    for c, a, t, m, patched in words: ayet[(c, a)].append((t, m, patched))
+    npm = {(c, a): npm_belirtec(u) for c, a, u in load_npm()}
+    meal, sure = load_meal()
+    segtab, segno, ayetler, need = [], {}, [], {}
+    st = collections.Counter()
+    for key in sorted(ayet):
+        ws = ayet[key]
+        flags = hizala([t for t, _, _ in ws], npm[key])
+        if flags is None and len(npm[key]) == len(ws):   # yazim farki (يَٰصَىٰحِبَىِ / یَٰصَٰحِبَیِ): sayi ayniysa sirayla
+            flags = [any(ch in DURAK for ch in x) for x in npm[key]]; st["sirayla"] += 1
+        if flags is None: st['hizalanamadi'] += 1; flags = [False] * len(ws)
+        kayit = []
+        for t, m, patched in ws:
+            ks = None
+            if m is not None:
+                P, G, S = units(t, m); ks = P + G + S
+            if not ks or any(k not in idx for k in ks): kayit.append(None); continue
+            kayit.append(((goster(t) if patched else t), tuple(idx[k] for k in ks), fiil_kodu(m)))
+        parca, cur = [], []
+        for kw, f in zip(kayit, flags):
+            cur.append(kw)
+            if f: parca.append(cur); cur = []
+        if cur: parca.append(cur)
+        ok = [(i, p) for i, p in enumerate(parca) if all(p)]
+        # 250 kelimenin hepsi bilinince bile 2 kelimelik ardisik okunur parca cikmiyorsa ayet alinmaz
+        en, run, prev = 0, 0, None
+        for i, p in ok:
+            run = run + len(p) if prev == i - 1 else len(p); prev = i; en = max(en, run)
+        if en < 2: continue
+        ref = []
+        for i, p in ok:
+            sk = tuple((t, u, v) for t, u, v in p)
+            if sk not in segno:
+                segno[sk] = len(segtab); segtab.append([[t, list(u)] + ([v] if v else []) for t, u, v in p])
+                if len(p) >= 2: need[segno[sk]] = {top[x] for _, u, _ in p for x in u}
+            ref.append([i, segno[sk]])
+        c, a = key
+        ayetler.append([c, a, len(parca), 1 if key in TANIDIK_AYET or c in TANIDIK_SURE else 0, meal[key], ref])
+    # ogrenme sirasi: siklik sirasi, ama siradaki PENCERE kelimeden yeni ayet parcasi acani one al
+    rem, known, sira = list(top), set(), []
+    needs, r = list(need.values()), {k: i for i, k in enumerate(top)}
+    while rem:
+        best = None
+        if r[rem[0]] + PENCERE > len(sira):   # hicbir kelime PENCERE basamaktan fazla geri kalmaz
+            for k in rem[:PENCERE]:
+                kn = known | {k}
+                gain = sum(1 for n in needs if k in n and n <= kn)
+                if gain and (best is None or gain > best[0]): best = (gain, k)
+        k = best[1] if best else rem[0]
+        sira.append(k); rem.remove(k); known.add(k)
+    st['ayet'] = len(ayetler); st['parca'] = len(segtab)
+    return {'sure': sure, 'parca': segtab, 'ayet': ayetler}, {k: i + 1 for i, k in enumerate(sira)}, st
+
+def okuma_ozet(ok, items, denom):
+    """uygulamadaki okuma mantiginin aynisi: ardisik okunur parcalar birlesir, ayni metin bir kez sayilir"""
+    SEG = ok['parca']
+    def acik(kn):
+        m = {}
+        for v in ok['ayet']:
+            run = None
+            for i, s in v[5] + [[None, None]]:
+                okunur = s is not None and all(u in kn for w in SEG[s] for u in w[1])
+                if okunur and run and run[1] == i - 1: run[1] = i; run[2] += SEG[s]
+                else:
+                    if run and len(run[2]) >= 2: m.setdefault(' '.join(w[0] for w in run[2]), (v, run[0] == 0 and run[1] == v[2] - 1))
+                    run = [i, i, list(SEG[s])] if okunur else None
+        return m
+    out = {}
+    for ad in ('r', 'o'):
+        sira = sorted(range(len(items)), key=lambda i: items[i][ad]); kn = set(); cov = 0; out[ad] = {'kapsam': []}
+        for n, i in enumerate(sira, 1):
+            kn.add(i); cov += items[i]['n']; out[ad]['kapsam'].append(cov / denom * 100)
+            if 'ilk' not in out[ad] and acik(kn): out[ad]['ilk'] = n
+            if n == 50: out[ad]['k50'] = len(acik(kn))
+    son = acik(set(range(len(items))))
+    return {'pencere': PENCERE, 'ilkSiklik': out['r']['ilk'], 'ilk': out['o']['ilk'], 'k50Siklik': out['r']['k50'], 'k50': out['o']['k50'],
+            'kayip': round(max(a - b for a, b in zip(out['r']['kapsam'], out['o']['kapsam'])), 2),
+            'parca': len(son), 'tam': sum(1 for v, tam in son.values() if tam), 'tanidik': sum(1 for v, tam in son.values() if v[3])}
+
 def main():
     words, st = all_words()
     cnt = collections.Counter(); roots = collections.defaultdict(collections.Counter)
     forms = collections.defaultdict(collections.Counter); denom = 0; perword = []
-    for t, m, patched in words:
+    for _, _, t, m, patched in words:
         if m is None: denom += 1; perword.append(None); continue
         P, G, S = units(t, m)
         perword.append(P + G + S)
@@ -178,23 +312,30 @@ def main():
             if len(out) == 3: break
         return out
 
+    ok_data, sira, ok_st = okuma(words, top, cnt)
     items = []
     for i, k in enumerate(top, 1):
         ar, tr, m, x = A[k]
         rt = roots[k].most_common(1)[0][0] if roots[k] else ''
-        items.append({'id': re.sub(r'[^A-Za-z0-9]', lambda c: '_%x' % ord(c.group()), k), 'r': i, 'ar': ar, 'tr': tr, 'm': m, 'x': x,
+        items.append({'id': re.sub(r'[^A-Za-z0-9]', lambda c: '_%x' % ord(c.group()), k), 'r': i, 'o': sira[k], 'ar': ar, 'tr': tr, 'm': m, 'x': x,
                       'n': cnt[k], 'k': kategori(k), 'kok': root_ar(rt) if k[0] in 'VLX' else '', 'f': ornekler(k)})
     meta = {'kelime': len(words), 'birim': denom, 'k250': round(cum(250) * 100, 1), 'k500': round(cum(500) * 100, 1),
             'k750': round(cum(750) * 100, 1), 'kelimeKapsam250': round(kelime_kapsam * 100, 1), 'tamamlama': dict(st)}
     data = {'meta': meta, 'kelimeler': items}
+    ok_data['meta'] = okuma_ozet(ok_data, items, denom)
     json.dump(data, open(os.path.join(HERE, 'kelimeler.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
+    json.dump(ok_data, open(os.path.join(HERE, 'okuma.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     page = os.path.join(HERE, '..', 'index.html')
     if os.path.exists(page):
         s = open(page, encoding='utf-8').read()
-        blob = json.dumps(data, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c')
-        s2 = re.sub(r'(<script type="application/json" id="kelimeler">).*?(</script>)', lambda mm: mm.group(1) + blob + mm.group(2), s, count=1, flags=re.S)
-        open(page, 'w', encoding='utf-8').write(s2)
+        for tag, d in (('kelimeler', data), ('okuma', ok_data)):
+            blob = json.dumps(d, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c')
+            s, n = re.subn(r'(<script type="application/json" id="%s">).*?(</script>)' % tag, lambda mm: mm.group(1) + blob + mm.group(2), s, count=1, flags=re.S)
+            if not n: raise SystemExit('index.html icinde %s etiketi yok' % tag)
+        open(page, 'w', encoding='utf-8').write(s)
     print(json.dumps(meta, ensure_ascii=False))
+    print('okuma:', dict(ok_st), ok_data['meta'])
     print('ilk 12:', [(it['r'], it['ar'], it['m'], it['n']) for it in items[:12]])
 
-main()
+if __name__ == '__main__':
+    main()
