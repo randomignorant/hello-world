@@ -271,6 +271,7 @@ class ElleYazi:
         for _, _, t, m, patched in words:
             if m: self.lk[el_anahtar(goster(t) if patched else t)][m] += 1
         self.okunus, self.st = {}, collections.Counter()
+        self.kart = {}   # listedeki kelimenin kartindaki yazilisi -> kartindaki okunusu: notta ayni yazilisla gecen kelime ayni okunur
     def morf(self, w):
         c = self.lk.get(el_anahtar(w)); self.st['morf' if c else 'morfsuz'] += 1
         return c.most_common(1)[0][0] if c else None
@@ -284,6 +285,7 @@ class ElleYazi:
         ok = okunus.birlestir(okunus.okunuslar(oku), False, False)   # yazildigi gibi, durmadan
         if sesli: ok = ok[1:] if ok.startswith('b') else ''
         if ws[0].startswith('ـ'): ok = '-' + ok           # ek: ـهُمْ -hüm, ـُونَ -ûne
+        elif len(ws) == 1 and not ws[0].endswith('ـ') and disp in self.kart: ok = self.kart[disp]   # نِعْمَة ni’met (kartindaki gibi; ni’meh degil)
         if ws[-1].endswith('ـ'): ok += '-'               # on ek: سَـ se-
         return disp, ok
     def parca(self, run):
@@ -875,6 +877,8 @@ def main():
     EY = ElleYazi(words)
     lidx = {k: i for i, k in enumerate(liste)}
     SA, sa_yok = sekil_anlamlari(), []
+    for k in liste:   # kartlardaki yazilis ve okunus (eklerin '-hüm / -him' gibi aciklamali okunuslari haric)
+        if '/' not in A[k][1]: EY.kart[EY.metin(A[k][0])] = A[k][1]
     for i, k in enumerate(liste, 1):
         ar, tr, m, x = A[k]
         if ARAP.search(m): raise SystemExit('anlamda Arapca var, ornegi nota yazin (okunusu orada gosterilir): %s %s' % (k, m))
