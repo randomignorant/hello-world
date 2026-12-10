@@ -84,15 +84,49 @@ ELLE = {(1, 7, 'صرط'): 'POS:N LEM:Sira`T ROOT:SrT M ACC',
         (113, 5, 'حسد'): 'POS:V PERF ROOT:Hsd 3MS',
         (111, 2, 'اغني'): 'POS:V PERF (IV) ROOT:gny 3MS',            # corpus'ta (IV) eksik: أَغْنَىٰ fayda verdi
         (2, 201, 'اتنا'): 'POS:V IMPV (IV) ROOT:Aty 2MS PRON:1P'}    # corpus'ta "gelmek" sanilmis: ءَاتِنَا bize ver
+# Dualar, kisa sureler ve Yasin (METINLER): corpus'ta kalibi ya da kisisi yanlis olan, son ayetlerde eslesemeyen kelimeler. Yalniz bu
+# metinlerdeki kelimeler duzeltildi. Listenin ilk 359 kartinin sirasi bu duzeltmelerden once sayilan siklikla kalir (main: cnt_sira).
+ELLE_METIN = {
+        (2, 127, 'تقبل'): 'POS:V IMPV (V) ROOT:qbl 2MS',              # corpus: mazi 3MS (kalipsiz); تَقَبَّلْ kabul et
+        (14, 40, 'وتقبل'): 'wa+ POS:V IMPV (V) ROOT:qbl 2MS',
+        (36, 59, 'وامتزوا'): 'wa+ POS:V IMPV (VIII) ROOT:myz 2MP',    # corpus: mazi (kalipsiz); وَامْتَازُوا ayrilin
+        (102, 1, 'الهيكم'): 'POS:V PERF (IV) ROOT:lhw 3MS PRON:2MP',  # corpus'ta (IV) eksik: أَلْهَاكُمُ sizi oyaladi
+        (103, 3, 'وتواصوا'): 'wa+ POS:V PERF (VI) ROOT:wSy 3MP',      # (VI) eksik: تَوَاصَوْا birbirine tavsiye ettiler
+        (9, 129, 'تولوا'): 'POS:V PERF (V) ROOT:wly 3MP',             # (V) eksik: تَوَلَّوْا yuz cevirdiler
+        (3, 8, 'تزغ'): 'POS:V IMPF (IV) ROOT:zyg 2MS MOOD:JUS',      # corpus'ta ت ile baslayan cezimli fiil 3FS (o, disil) sanilmis
+        (7, 23, 'وترحمنا'): 'wa+ POS:V IMPF ROOT:rHm 2MS MOOD:JUS PRON:1P',
+        (36, 10, 'تنذرهم'): 'POS:V IMPF (IV) ROOT:n*r 2MS MOOD:JUS PRON:3MP',
+        (36, 54, 'تظلم'): 'POS:V IMPF PASS ROOT:Zlm 3FS',             # corpus: cezimli, etken; لَا تُظْلَمُ zulmedilmez (yasak degil)
+        (2, 286, 'اكتسبت'): 'POS:V PERF (VIII) ROOT:ksb 3FS',
+        (2, 286, 'تواخذنا'): 'POS:V IMPF (III) ROOT:Ax* 2MS MOOD:JUS PRON:1P',
+        (2, 286, 'نسينا'): 'POS:V PERF ROOT:nsy 1P',
+        (2, 286, 'اخطانا'): 'POS:V PERF (IV) ROOT:xTA 1P',
+        (2, 286, 'اصرا'): 'POS:N LEM:<iSor ROOT:ASr M INDEF ACC',
+        (2, 286, 'حملته'): 'POS:V PERF ROOT:Hml 2MS PRON:3MS',
+        (2, 286, 'تحملنا'): 'POS:V IMPF (II) ROOT:Hml 2MS MOOD:JUS PRON:1P',
+        (2, 286, 'واعف'): 'wa+ POS:V IMPV ROOT:Efw 2MS',
+        (2, 286, 'فانصرنا'): 'fa+ POS:V IMPV ROOT:nSr 2MS PRON:1P',
+        (23, 118, 'وارحم'): 'wa+ POS:V IMPV ROOT:rHm 2MS',
+        (59, 24, 'الخلق'): 'Al+ POS:N ACT PCPL LEM:xa`liq ROOT:xlq M NOM',
+        (59, 24, 'الباري'): 'Al+ POS:N ACT PCPL LEM:baAri} ROOT:brA M NOM',
+        (59, 24, 'المصور'): 'Al+ POS:N ACT PCPL (II) LEM:muSaw~ir ROOT:Swr M NOM',
+        (94, 8, 'فارغب'): 'fa+ POS:V IMPV ROOT:rgb 2MS',
+        (97, 5, 'مطلع'): 'POS:N LEM:maToliE ROOT:TlE M GEN',           # Kehf 90'daki مَطْلِعَ ile ayni kelime
+        (102, 8, 'لتسلن'): 'l:EMPH+ POS:V IMPF PASS ROOT:sAl 2MP MOOD:ENG',
+        # أَرْحَمُ الرَّاحِمِينَ merhamet edenlerin en merhametlisi: corpus'ta "merhamet ederim" (fiil) sanilmis; رَحِمَ kartinda sekil olarak cikmasin
+        (7, 151, 'ارحم'): 'POS:ADJ LEM:>aroHam ROOT:rHm MS NOM', (12, 64, 'ارحم'): 'POS:ADJ LEM:>aroHam ROOT:rHm MS NOM',
+        (12, 92, 'ارحم'): 'POS:ADJ LEM:>aroHam ROOT:rHm MS NOM', (21, 83, 'ارحم'): 'POS:ADJ LEM:>aroHam ROOT:rHm MS NOM'}
 
-def all_words():
+def all_words(metin=True):
+    """metin=False: METINLER icin yapilan duzeltmeler (ELLE_METIN) olmadan; listenin ilk kartlarinin siklik sirasi icin"""
+    E = {**ELLE, **ELLE_METIN} if metin else ELLE
     w = load_corpus(); have = {(c, a) for c, a, *_ in w}
     lk = collections.defaultdict(collections.Counter)
     for c, a, t, m in w: lk[norm(t)][m] += 1
     st = collections.Counter(); kul = set()
     def elle(c, a, t):
         k = (c, a, harfler(t))
-        if k in ELLE: kul.add(k); st['elle'] += 1; return ELLE[k]
+        if k in E: kul.add(k); st['elle'] += 1; return E[k]
     out = [(c, a, t, elle(c, a, t) or m, False) for c, a, t, m in w]
     for c, a, u in load_npm():
         if (c, a) in have: continue
@@ -108,7 +142,7 @@ def all_words():
                         m = tag + ' ' + lk[k[len(p):]].most_common(1)[0][0]; st['onek'] += 1; break
             if m is None: st['cozulemedi'] += 1
             out.append((c, a, tok, m, True))
-    if kul != set(ELLE): raise SystemExit('kullanilmayan elle cozumleme: %s' % sorted(set(ELLE) - kul))
+    if kul != set(E): raise SystemExit('kullanilmayan elle cozumleme: %s' % sorted(set(E) - kul))
     return out, st
 
 def parse(m):
@@ -132,7 +166,10 @@ SUF = {'3MS': 'S:3MS', '3MP': 'S:3MP', '2MP': 'S:2MP', '1P': 'S:1P', '3FS': 'S:3
 MERGE = {'L:*a`l': 'L:*a`lik', "L:'aAyap": "L:'aAya`t", 'L:jan~a`t': 'L:jan~ap', 'L:S~a`liHa`t': 'L:Sa`liH', 'L:hudaY': 'L:hudFY',
          'L:ya`^>ay~uhaA': 'L:yaA', 'L:la`kin~': 'L:la`kin', 'L:bunaY~': 'L:{bon', 'V:nzl:II': 'V:nzl:IV',
          'L:>ayod': 'L:yad',   # أَيْدِي: يَد'in cogulu (corpus'ta hepsi ROOT:ydy)
-         'L:waAlid': 'L:wa`liday', 'L:wa`lidap': 'L:wa`liday', 'L:wa`lida`t': 'L:wa`liday'}   # baba, anne, anne baba
+         'L:waAlid': 'L:wa`liday', 'L:wa`lidap': 'L:wa`liday', 'L:wa`lida`t': 'L:wa`liday',   # baba, anne, anne baba
+         'L:*ur~iy~a`t': 'L:*ur~iy~ap', 'L:mayotap': 'L:m~ay~it'}   # ذُرِّيَّات (cogul) -> ذُرِّيَّة; مَيْتَة (disil, olu) -> مَيِّت
+# kartta gosterilmeyen sekil (harf iskeleti): Rahman suresindeki تُكَذِّبَانِ (yalanlarsiniz, II) corpus'ta kalipsiz yazilmis
+SEKIL_DISI = {'V:k*b:I': {'تكذبان'}}
 
 # fiilin kendi parcalari (ayri kart, Kur'an'daki pay hesabina katilmaz): simdiki/genis zamanin kisi harfi (K:) ve
 # uc harfli kokten turemis fiilin kalibi (B:, II-X). Dort harfli kokler (وَسْوَسَ) corpus'ta (II) yazilsa da kalip sayilmaz.
@@ -582,12 +619,28 @@ NAMAZ = [('Fâtiha', _sure(1, 7)), ('Fîl', _sure(105, 5)), ('Kureyş', _sure(10
 # Bakara 201'in namazda okunan kismi رَبَّنَا ile baslar; Diyanet mealinin sonundaki '" diyenler vardır' bu kisma ait degil
 MEAL_KIRP = {(2, 201): ('" diyenler vardır', '.')}
 
-def namaz_birimleri(words):
-    """namaz metinlerindeki birimler, ilk gectikleri sirayla"""
+# ---------- dualar, kisa sureler ve Yasin: listenin ilk 359 kartindan sonra (3. asama) bunlarin kelimeleri gelir ----------
+def _ayet(c, a, b): return [(c, x, None) for x in range(a, b + 1)]
+YASIN = [(1, 7), (8, 12), (13, 19), (20, 25), (26, 32), (33, 36), (37, 40), (41, 44), (45, 54), (55, 64), (65, 68), (69, 76), (77, 83)]   # konu bolumleri; meal gruplarini bolmez
+# her adimda en az yeni kelimesi kalan metin secilir (esitlikte bu listedeki sira); Yasin bolumleri sirayla gelir
+METINLER = [('Salavât âyeti', [(33, 56, None)]), ('Rabbiğfir verham', [(23, 118, 'رب')]), ('Rabbenâ zalemnâ', [(7, 23, 'ربنا')]),
+            ('Rabbenâ tekabbel minnâ', [(2, 127, 'ربنا')]), ('Rabbenâ lâ tuziğ', [(3, 8, None)]), ('Rabbic’alnî', [(14, 40, None)]),
+            ('Rabbenâ heb lenâ', [(25, 74, 'ربنا')]), ('Ve in yekâdü', _ayet(68, 51, 52)), ('Asr', _sure(103, 3)),
+            ('Rabbişrah lî', [(20, 25, 'رب')] + _ayet(20, 26, 28)), ('Sübhâne rabbike', _ayet(37, 180, 182)), ('Tekâsür', _sure(102, 8)),
+            ('Kadir', _sure(97, 5)), ('Zilzâl', _sure(99, 8)), ('İnşirâh', _sure(94, 8)), ('Lekad câeküm', _ayet(9, 128, 129)),
+            ('Kulillâhümme', _ayet(3, 26, 27)), ('Lâ ilâhe illâ ente', [(21, 87, 'لا')]), ('Hüvallâhüllezî', _ayet(59, 22, 24)),
+            ('Âmenerrasûlü', _ayet(2, 285, 286))] + [('Yâsîn %d–%d' % (a, b), _ayet(36, a, b)) for a, b in YASIN]
+# metin ayetin ortasindan basliyorsa ya da meal grubu metnin disina tasiyorsa meal kirpilir: (sure, ayet) -> (baslangic, bitis ya da None)
+MEAL_KES = {(23, 118): ('Rabbim!', None), (7, 23): ('Rabbimiz!', '" dediler'), (2, 127): ('Rabbimiz!', None),
+            (25, 74): ('Rabbimiz!', '" derler'), (68, 51): ('Doğrusu inkar', None), (20, 25): ('Rabbim!', '. Ailemden'),
+            (21, 87): ('Senden başka', '" diye')}
+
+def namaz_birimleri(words, tanimlar=NAMAZ):
+    """metinlerdeki (namaz metinleri ya da METINLER) birimler, ilk gectikleri sirayla"""
     ayet = collections.defaultdict(list)
     for c, a, t, m, patched in words: ayet[(c, a)].append((t, m))
     out = []
-    for ad, ayetler in NAMAZ:
+    for ad, ayetler in tanimlar:
         for c, a, bas in ayetler:
             ws = ayet[(c, a)]
             if bas: ws = ws[next(i for i, (t, _) in enumerate(ws) if harfler(t) == bas):]
@@ -595,48 +648,66 @@ def namaz_birimleri(words):
                 if m: out += [k for k in sum(units(t, m), []) if k not in out]
     return out
 
-def namaz_metinleri(words, liste, DUR):
-    """Her metin: [ad, [[sure, ayet, kelimeler]...], [[sure, ilk ayet, son ayet, meal]...]]; kelime: [yazilis, birimler, fiil kisisi].
-    Birimler listedeki kelimelerin numarasi (hepsi listede). Ayrica metinlerin ogrenme sirasi ve kelime sirasi doner:
-    once Fatiha, sonra her adimda en az yeni kelimesi kalan metin; metnin kelimeleri ilk gectikleri sirayla."""
+def metin_verisi(words, liste, DUR, tanimlar):
+    """Her metin: [ad, [[sure, ayet, kelimeler, okunus]...], [[sure, ilk ayet, son ayet, meal]...]]; kelime: [yazilis, birimler, fiil kisisi].
+    Birimler listedeki kelimelerin numarasi (hepsi listede). Ayrica her metnin birimleri, ilk gectikleri sirayla.
+    Meal grubu metnin disina tasiyorsa (Taha 25-35) metnin ayetleriyle sinirlanir ve meal MEAL_KES ile kirpilir."""
     idx = {k: i for i, k in enumerate(liste)}
     meal, _ = load_meal(); mg = meal_gruplari(meal)
     ayet = collections.defaultdict(list)
     for c, a, t, m, patched in words: ayet[(c, a)].append((t, m, patched))
     metinler, birimler = [], []
-    for ad, ayetler in NAMAZ:
+    for ad, ayetler in tanimlar:
         V, ml, gor, bs = [], [], set(), []
         for c, a, bas in ayetler:
             ws, fl = ayet[(c, a)], DUR[(c, a)]
-            if not ws: raise SystemExit('namaz metninde ayet yok: %d:%d' % (c, a))
+            if not ws: raise SystemExit('metinde ayet yok: %d:%d' % (c, a))
             if bas:
                 j0 = next(i for i, (t, _, _) in enumerate(ws) if harfler(t) == bas); ws, fl = ws[j0:], fl[j0:]
             kel = []
             for j, (t, m, patched) in enumerate(ws):
-                if m is None: raise SystemExit('namaz metninde cozumlenmemis kelime: %d:%d %s' % (c, a, t))
+                if m is None: raise SystemExit('metinde cozumlenmemis kelime: %d:%d %s' % (c, a, t))
                 ks = sum(units(t, m), [])
-                if any(k not in idx for k in ks): raise SystemExit('namaz kelimesi listede yok: %d:%d %s %s' % (c, a, t, ks))
+                if any(k not in idx for k in ks): raise SystemExit('metin kelimesi listede yok: %d:%d %s %s' % (c, a, t, ks))
                 bs += [k for k in ks if k not in bs]
                 v = fiil_kodu(m)
                 d = gosterim(t, m, patched, j == 0 or fl[j - 1]); kelime_ok(d, [((goster(t) if patched else t), m)])
                 kel.append([d, [idx[k] for k in ks]] + ([v] if v else []))
             V.append([c, a, kel, okunus_satiri([((goster(t) if p else t), m) for t, m, p in ws], fl)])
-            g = mg[(c, a)]
+            sa = [x for cc, x, _ in ayetler if cc == c]
+            g0 = mg[(c, a)]; g = (max(g0[0], min(sa)), min(g0[1], max(sa)))
             if (c, g) not in gor:
                 gor.add((c, g)); mt = meal[(c, a)]
                 if (c, a) in MEAL_KIRP:
                     eski, yeni = MEAL_KIRP[(c, a)]
                     if not mt.endswith(eski): raise SystemExit('meal kirpilamadi: %d:%d' % (c, a))
                     mt = mt[:-len(eski)].lstrip('"') + yeni
+                elif (c, a) in MEAL_KES:
+                    b, e = MEAL_KES[(c, a)]; i0 = mt.find(b); i1 = mt.find(e, i0) if e else len(mt)
+                    if i0 < 0 or i1 < 0: raise SystemExit('meal kirpilamadi: %d:%d' % (c, a))
+                    mt = mt[i0:i1]
+                elif bas or g != g0: raise SystemExit('meal metnin disina tasiyor (MEAL_KES gerekli): %d:%d' % (c, a))
                 ml.append([c, g[0], g[1], mt])
         metinler.append([ad, V, ml]); birimler.append(bs)
-    # metinlerin sirasi
-    sira, known, kalan, mo = [], set(), list(range(len(NAMAZ))), []
+    return metinler, birimler
+
+def metin_sirasi(birimler, bilinen=(), ilk=None, zincir=None):
+    """metinlerin ogrenme sirasi: ilk (varsa) once, sonra her adimda en az yeni kelimesi kalan metin, esitlikte tanim sirasi.
+    Siralamada yalniz yeni kelimeler sayilir; fiilin kisi harfi ve kalibi metinle birlikte gelir ama sayilmaz.
+    zincir: metin -> ondan once bitmesi gereken metin (Yasin bolumleri sirayla). Doner: [(metin, yeni kart sayisi)], kart sirasi"""
+    sira, known, kalan, mo, zincir = [], set(bilinen), list(range(len(birimler))), [], zincir or {}
     while kalan:
-        # siralamada yalniz yeni kelimeler sayilir; fiilin kisi harfi ve kalibi metinle birlikte gelir ama sayilmaz
-        i = kalan[0] if not sira else min(kalan, key=lambda j: (sum(1 for k in birimler[j] if k not in known and not ekkalip(k)), j))
+        if ilk is not None and not mo: i = ilk
+        else: i = min((j for j in kalan if zincir.get(j) not in kalan),
+                      key=lambda j: (sum(1 for k in birimler[j] if k not in known and not ekkalip(k)), j))
         yeni = [k for k in birimler[i] if k not in known]
         sira += yeni; known |= set(yeni); kalan.remove(i); mo.append((i, len(yeni)))
+    return mo, sira
+
+def namaz_metinleri(words, liste, DUR):
+    """namaz metinleri (metin_verisi) ve ogrenme sirasi: once Fatiha, sonra her adimda en az yeni kelimesi kalan metin"""
+    metinler, birimler = metin_verisi(words, liste, DUR, NAMAZ)
+    mo, sira = metin_sirasi(birimler, ilk=0)
     return metinler, birimler, mo, sira
 
 def okuma_ozet(ok, items, denom):
@@ -678,12 +749,14 @@ def uzun_esikleri(p1, n):
     return [(p1 + round(adim * (i + 1)), lo, hi) for i, (lo, hi) in enumerate(UZUN)]
 TUR = {'V': 'f', 'N': 'i', 'ADJ': 'i', 'NUM': 'i', 'T': 'i', 'LOC': 'i', 'PN': 'o', 'PRON': 'z', 'DEM': 'z', 'REL': 'z'}
 
-def uzun_metinler(words, top, sira, esikler, haric, DUR):
+def uzun_metinler(words, top, sira, esikler, haric, DUR, n_liste=None):
     """Her esik icin, o sayida kelime ogrenme sirasiyla bilinince kelimelerinin en cogu bilinen ardisik ayetler secilir.
     250 kelimenin hepsi bilinse de tamamen bilinen ardisik ayet dizisi en cok 3 ayet oldugundan bilinmeyen kelimeye izin verilir.
     Metin meal gruplarinin sinirinda baslar ve biter; ayni sureden ikinci metin ve ortusen ayet secilmez.
-    Kelime: [yazilis, birimler, fiil kisisi]; birim listedeyse kelime no, degilse 'tur:kok' (f fiil, i isim, o ozel isim, z zamir, h edat)."""
+    Kelime: [yazilis, birimler, fiil kisisi]; birim listedeyse kelime no, degilse 'tur:kok' (f fiil, i isim, o ozel isim, z zamir, h edat).
+    n_liste: secimde 'listede' sayilan ilk kartlar (ogrenme sirasinda); METINLER'in kelimeleri secimi degistirmesin diye ilk 359 kart."""
     idx = {k: i for i, k in enumerate(top)}
+    n_liste = n_liste or len(top)
     meal, sure = load_meal(); mg = meal_gruplari(meal)
     ayet = collections.defaultdict(list)
     for c, a, t, m, patched in words: ayet[(c, a)].append((t, m, patched))
@@ -723,7 +796,7 @@ def uzun_metinler(words, top, sira, esikler, haric, DUR):
             for j in range(i, len(V)):
                 cj, aj = V[j][0]
                 if cj != c or V[j][0] in kullanilan: break
-                nd = V[j][2]; n += len(nd); kn += sum(1 for x in nd if x <= esik); ln += sum(1 for x in nd if x <= len(top))
+                nd = V[j][2]; n += len(nd); kn += sum(1 for x in nd if x <= esik); ln += sum(1 for x in nd if x <= n_liste)
                 bilinmez += sum(1 for w in V[j][1] if w[1] == ['?:'])
                 if n > hi: break
                 if j == i or mg[(cj, aj)][1] != aj: continue
@@ -744,7 +817,7 @@ def uzun_metinler(words, top, sira, esikler, haric, DUR):
         for x in range(i, j + 1):
             for w in V[x][1]: kelime_ok(w[0], [kaynak[w[0]]])
         print('uzun metin %3d kelimede: %s %d-%d, %d kelime, bilinen %%%d, listede %%%d' % (esik, sure[c - 1], V[i][0][1], V[j][0][1], n, 100 * kn / n,
-              100 * sum(1 for x in range(i, j + 1) for y in V[x][2] if y <= len(top)) / n))
+              100 * sum(1 for x in range(i, j + 1) for y in V[x][2] if y <= n_liste) / n))
     return out
 
 def sekil_anlamlari():
@@ -788,10 +861,13 @@ def main():
                 if k: roots[MERGE.get(k, k)][s['root']] += 1
     roots['X:naas'] = roots['L:<insa`n']
     rank = sorted(cnt.items(), key=lambda x: -x[1])   # esitlikte Mushaf'taki ilk gecis sirasi
-    top = [k for k, _ in rank[:250]]
+    # listenin ilk 359 karti METINLER icin yapilan duzeltmelerden (ELLE_METIN) onceki sayimla siralanir: o kartlarin sirasi degismez
+    cnt_sira = collections.Counter(k for _, _, t, m, _ in all_words(metin=False)[0] if m for k in sum(units(t, m), [])
+                                   if not ekkalip(k) and not k.startswith('?'))
+    top = [k for k, _ in sorted(cnt_sira.items(), key=lambda x: -x[1])[:250]]
     topset = set(top)
     # liste: en sik 250 + namaz metinlerinin (Fatiha, namaz sureleri, Rabbena dualari, Ayetu'l-Kursi) geri kalan kelimeleri, siklik sirasiyla
-    ek = sorted([k for k in namaz_birimleri(words) if k not in topset and not ekkalip(k)], key=lambda k: -cnt[k])
+    ek = sorted([k for k in namaz_birimleri(words) if k not in topset and not ekkalip(k)], key=lambda k: -cnt_sira[k])
     # fiil -> o fiille gecen kisi harfleri ve kaliplar; listeye yalniz listedeki fiillerinkiler girer
     bagli = collections.defaultdict(set)
     for _, _, t, m, patched in words:
@@ -802,8 +878,13 @@ def main():
     EKKALIP = ['K:ya', 'K:ta', 'K:na', 'K:a', 'B:II', 'B:III', 'B:IV', 'B:V', 'B:VI', 'B:VII', 'B:VIII', 'B:IX', 'B:X']
     kullanilan = set().union(*(bagli[k] for k in top + ek))
     kbl = [k for k in EKKALIP if k in kullanilan]
-    if kullanilan - set(kbl): raise SystemExit('bilinmeyen ek/kalip: %s' % (kullanilan - set(kbl)))
-    liste = top + ek + kbl
+    eski = top + ek + kbl   # ilk 359 kart (namaz metinleri, sonra en sik kelimeler)
+    # sonra dualarin, kisa surelerin ve Yasin'in (METINLER) listede olmayan kelimeleri, siklik sirasiyla; yeni kaliplar en sonda
+    yeni = sorted([k for k in namaz_birimleri(words, METINLER) if k not in set(eski) and not ekkalip(k)], key=lambda k: -cnt[k])
+    kullanilan2 = set().union(*(bagli[k] for k in yeni))
+    kbl2 = [k for k in EKKALIP if k in kullanilan2 and k not in kbl]
+    if (kullanilan | kullanilan2) - set(kbl + kbl2): raise SystemExit('bilinmeyen ek/kalip: %s' % ((kullanilan | kullanilan2) - set(kbl + kbl2)))
+    liste = eski + yeni + kbl2
     eksik = [k for k in liste if k not in A]
     if eksik: raise SystemExit('anlami yazilmamis: %s' % eksik)
     fazla = [k for k in A if k not in set(liste)]
@@ -823,7 +904,7 @@ def main():
         f = re.sub('\u06e5(?=[\u064b-\u0652\u0670\u06d6-\u06ed]*[\u0621-\u064a])', 'و', f)
         return re.sub('[ءئؤأإآ]', 'ء', skel(f))
     def ornekler(k):
-        fs = [f for f, c in forms[k].most_common() if c >= 3]
+        fs = [f for f, c in forms[k].most_common() if c >= 3 and harfler(f) not in SEKIL_DISI.get(k, ())]
         if ekkalip(k):   # kisi harfi ve kalip: uc ayri fiil, mumkunse baska eki olmayan sekliyle
             out, gor = [], set()
             for f in sorted(fs, key=lambda f: kbsekil[(k, f)][1]):
@@ -850,22 +931,32 @@ def main():
     DUR, dst = duraklar(words)
     ok_data, needs, ok_st = okuma(words, liste, DUR); ok_st.update(dst)
     nz, nz_birim, nz_mo, nz_sira = namaz_metinleri(words, liste, DUR)
-    kalan = [k for k in liste if k not in set(nz_sira) and not ekkalip(k)]
+    kalan = [k for k in eski if k not in set(nz_sira) and not ekkalip(k)]
     for u in [k for k in kbl if k not in set(nz_sira)]:
         kalan.insert(next(i for i, k in enumerate(kalan) if u in bagli[k]), u)
     sira = ogrenme_sirasi(nz_sira, kalan, needs)
+    p2 = len(sira)
+    # 3. asama: dualar, kisa sureler ve Yasin; her adimda en az yeni kelimesi kalan metin, Yasin bolumleri sirayla
+    mt, mt_birim = metin_verisi(words, liste, DUR, METINLER)
+    ys = [i for i, (ad, _) in enumerate(METINLER) if ad.startswith('Yâsîn')]
+    mt_mo, mt_sira = metin_sirasi(mt_birim, bilinen=eski, zincir=dict(zip(ys[1:], ys)))
+    for k in mt_sira: sira[k] = len(sira) + 1
+    if set(sira) != set(liste) or p2 != len(eski): raise SystemExit('ogrenme sirasinda eksik ya da fazla kart: %s' % (set(sira) ^ set(liste)))
     for v, us in bagli.items():   # turemis fiil kalibindan sonra ogrenilir (kisi harfi her kelimede ayri: okuma parcasi ikisini birden ister)
         if v in sira:
             for u in us:
                 if u.startswith('B:') and sira[u] > sira[v]: raise SystemExit('kalip fiilden sonra geliyor: %s %d > %s %d' % (u, sira[u], v, sira[v]))
     if [k for k in kbl if k.startswith('K:') and k not in set(nz_sira)]: raise SystemExit('namaz metinlerinde gecmeyen kisi harfi')
     p1 = len(nz_sira)
-    ok_data['namaz'] = [[nz[i][0], max(sira[k] for k in nz_birim[i]), yeni, nz[i][1], nz[i][2]] for i, yeni in nz_mo]
+    # metinler ogrenme sirasiyla: namaz metinleri, sonra METINLER (6. alan 1: Okuma sekmesinde ayri baslik)
+    ok_data['namaz'] = [[nz[i][0], max(sira[k] for k in nz_birim[i]), n, nz[i][1], nz[i][2]] for i, n in nz_mo] \
+                     + [[mt[i][0], max(sira[k] for k in mt_birim[i]), n, mt[i][1], mt[i][2], 1] for i, n in mt_mo]
     ilk_metin = {}
-    for j, (i, _) in enumerate(nz_mo):
-        for k in nz_birim[i]: ilk_metin.setdefault(k, j)
+    for j, us in enumerate([nz_birim[i] for i, _ in nz_mo] + [mt_birim[i] for i, _ in mt_mo]):
+        for k in us: ilk_metin.setdefault(k, j)
     haric = {(c, a) for _, ayetler in NAMAZ for c, a, _ in ayetler}
-    ok_data['uzun'] = uzun_metinler(words, liste, sira, uzun_esikleri(p1, len(liste)), haric, DUR)
+    # uzun metinler ilk 359 karta gore secilir (ayni kalsinlar diye)
+    ok_data['uzun'] = uzun_metinler(words, liste, sira, uzun_esikleri(p1, p2), haric, DUR, n_liste=p2)
     def sekiller(k):
         """kelime kartindaki 'Kur'an'daki sekilleri': Turk Mushafi yaziminda, tek basina okunur gibi; yaninda okunusu"""
         out = {}
@@ -888,14 +979,15 @@ def main():
         fa = [SA.get((k, x)) for x in f]; sa_yok += [(k, x) for x, a in zip(f, fa) if not a]
         items.append({'id': re.sub(r'[^A-Za-z0-9]', lambda c: '_%x' % ord(c.group()), k), 'r': i, 'o': sira[k], 'ar': ar, 'tr': tr, 'm': m, 'x': x,
                       'n': 0 if ekkalip(k) else cnt[k], 'k': kategori(k), 'kok': root_ar(rt) if k[0] in 'VLX' else '', 'f': f, 'fo': fo, 'fm': fa}
-                     | ({'nz': ilk_metin[k]} if sira[k] <= p1 else {}) | ({'nf': cntkb[k]} if ekkalip(k) else {})
+                     | ({'nz': ilk_metin[k]} if sira[k] <= p1 or sira[k] > p2 else {}) | ({'nf': cntkb[k]} if ekkalip(k) else {})
                      | ({'b': lidx['B:' + k.split(':')[2]]} if k.startswith('V:') and len(rt) == 3 and 'B:' + k.split(':')[2] in lidx else {}))
     if sa_yok: raise SystemExit('anlami yazilmamis sekil (sekil_anlamlari.tsv): %s' % sa_yok)
     fazla = set(SA) - {(k, x) for k in liste for x in sekiller(k)[0]}
     if fazla: raise SystemExit('kartta olmayan sekil anlami (sekil_anlamlari.tsv): %s' % sorted(fazla))
     meta = {'kelime': len(words), 'birim': denom, 'k250': round(cum(250) * 100, 1), 'k500': round(cum(500) * 100, 1),
             'k750': round(cum(750) * 100, 1), 'kelimeKapsam250': round(kelime_kapsam * 100, 1),
-            'liste': len(liste) - len(kbl), 'ekKalip': len(kbl), 'ek': len(ek),
+            'liste': len(liste) - len(kbl) - len(kbl2), 'ekKalip': len(kbl) + len(kbl2), 'ek': len(ek),
+            'ilkKart': p2, 'metinKelime': len(yeni), 'metinKart': len(liste) - p2,
             'namazKelime': sum(1 for k in nz_sira if not ekkalip(k)), 'namazKart': p1, 'kListe': round(sum(cnt[k] for k in liste) / denom * 100, 1),
             'kelimeKapsamListe': round(kelime_kapsam_l * 100, 1), 'tamamlama': dict(st)}
     page = os.path.join(HERE, '..', 'index.html')

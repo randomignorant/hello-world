@@ -1,22 +1,25 @@
 {
 "meta": {
 "kelime": 77430,
-"birim": 110200,
+"birim": 110209,
 "k250": 79.3,
-"k500": 86.4,
+"k500": 86.5,
 "k750": 90.0,
 "kelimeKapsam250": 70.5,
-"liste": 349,
-"ekKalip": 10,
+"liste": 604,
+"ekKalip": 12,
 "ek": 99,
+"ilkKart": 359,
+"metinKelime": 255,
+"metinKart": 257,
 "namazKelime": 184,
 "namazKart": 192,
-"kListe": 80.3,
-"kelimeKapsamListe": 71.9,
+"kListe": 83.5,
+"kelimeKapsamListe": 76.5,
 "tamamlama": {
-"elle": 20,
-"tam": 1247,
-"cozulemedi": 175,
+"elle": 51,
+"tam": 1244,
+"cozulemedi": 159,
 "onek": 17
 }
 },
@@ -29,7 +32,7 @@
 "tr": "ve",
 "m": "ve",
 "x": "Kelimenin başına bitişik yazılır: وَقَالَ ve dedi. Yeminde: andolsun (وَاللَّيْلِ). Bazen “-iken”.",
-"n": 9569,
+"n": 9571,
 "k": "ek",
 "kok": "",
 "f": [
@@ -85,7 +88,7 @@
 "tr": "-hû / -hî",
 "m": "onu, onun, ona (eril / o şey)",
 "x": "Zamir eki (eril tekil). بِهِ onunla · لَهُ onun · رَسُولَهُ O’nun elçisi",
-"n": 3382,
+"n": 3383,
 "k": "ek",
 "kok": "",
 "f": [
@@ -141,7 +144,7 @@
 "tr": "fe",
 "m": "o halde, böylece, hemen sonra",
 "x": "Bitişik yazılır, sıra ve sonuç bildirir: فَلَمَّا …ınca da · فَإِنَّ çünkü, elbette",
-"n": 2990,
+"n": 2992,
 "k": "ek",
 "kok": "",
 "f": [
@@ -533,7 +536,7 @@
 "tr": "-nâ",
 "m": "bizi, bizim, bize; (fiilde) biz",
 "x": "رَبَّنَا Rabbimiz · إِنَّا şüphesiz biz · جَعَلْنَا kıldık",
-"n": 1178,
+"n": 1181,
 "k": "ek",
 "kok": "",
 "f": [
@@ -617,7 +620,7 @@
 "tr": "le",
 "m": "elbette, mutlaka",
 "x": "Pekiştirme harfi, bitişik yazılır. لَقَدْ andolsun ki · لَآيَاتٍ elbette ayetler",
-"n": 997,
+"n": 998,
 "k": "ek",
 "kok": "",
 "f": [
@@ -3402,7 +3405,7 @@
 "tr": "seele",
 "m": "sormak; istemek",
 "x": "يَسْأَلُونَكَ sana soruyorlar · لَا أَسْأَلُكُمْ sizden istemiyorum",
-"n": 105,
+"n": 106,
 "k": "fiil",
 "kok": "س أ ل",
 "f": [
@@ -5461,7 +5464,7 @@
 "tr": "nasara",
 "m": "yardım etmek, zafer vermek",
 "x": "لَا يُنْصَرُونَ yardım görmezler · اِنْصُرْنَا bize yardım et",
-"n": 59,
+"n": 60,
 "k": "fiil",
 "kok": "ن ص ر",
 "f": [
@@ -8673,7 +8676,7 @@
 "(o, dişil) akar; ırmaklar akar"
 ],
 "nz": 1,
-"nf": 2390
+"nf": 2393
 },
 {
 "id": "K_3ana",
@@ -8731,7 +8734,7 @@
 "bilirim"
 ],
 "nz": 1,
-"nf": 424
+"nf": 420
 },
 {
 "id": "B_3aII",
@@ -8760,7 +8763,7 @@
 "(o, dişil) önden gönderdi"
 ],
 "nz": 3,
-"nf": 1245
+"nf": 1246
 },
 {
 "id": "B_3aIII",
@@ -8789,7 +8792,7 @@
 "hicret ettiler, göç ettiler"
 ],
 "nz": 10,
-"nf": 323
+"nf": 324
 },
 {
 "id": "B_3aIV",
@@ -8818,7 +8821,7 @@
 "gönderdik"
 ],
 "nz": 0,
-"nf": 3362
+"nf": 3364
 },
 {
 "id": "B_3aV",
@@ -8846,7 +8849,7 @@
 "düşünürler",
 "açığa çıktı, belli oldu"
 ],
-"nf": 317
+"nf": 320
 },
 {
 "id": "B_3aVIII",
@@ -8874,7 +8877,7 @@
 "uydururlar (yalan)",
 "edindiler"
 ],
-"nf": 947
+"nf": 949
 },
 {
 "id": "B_3aX",
@@ -8904,6 +8907,5403 @@
 ],
 "nz": 0,
 "nf": 363
+},
+{
+"id": "L_3awaEod",
+"r": 360,
+"o": 560,
+"ar": "وَعْدْ",
+"tr": "va’d",
+"m": "vaat, söz",
+"x": "مَتَى هٰذَا الْوَعْدُ bu vaat ne zaman? · إِنَّ وَعْدَ اللَّهِ حَقٌّ Allah’ın vaadi gerçektir · Kökü و ع د; وَعَدَ vaat etti",
+"n": 49,
+"k": "isim",
+"kok": "و ع د",
+"f": [
+"وَعْدَ",
+"وَعْدًا",
+"اَلْوَعْدُ"
+],
+"fo": [
+"va’de",
+"va’den",
+"el-va’dü"
+],
+"fm": [
+"vaadi (…’ın vaadi)",
+"bir vaat, vaat olarak",
+"vaat (bu vaat)"
+],
+"nz": 41
+},
+{
+"id": "L_3abaSar",
+"r": 361,
+"o": 379,
+"ar": "بَصَرْ",
+"tr": "basar",
+"m": "göz, görme; (çoğul) gözler, basiret",
+"x": "بِأَبْصَارِهِمْ gözleriyle, bakışlarıyla · Çoğulu أَبْصَارْ · إِنَّ فِي ذٰلِكَ لَعِبْرَةً لِأُولِي الْأَبْصَارِ elbette bunda basiret sahipleri için bir ibret vardır",
+"n": 48,
+"k": "isim",
+"kok": "ب ص ر",
+"f": [
+"اَلْأَبْصَٰرُ",
+"أَبْصَٰرُهُمْ",
+"اَلْبَصَرُ"
+],
+"fo": [
+"el-ebsâru",
+"ebsâruhüm",
+"el-basaru"
+],
+"fm": [
+"gözler",
+"gözleri",
+"göz, bakış"
+],
+"nz": 21
+},
+{
+"id": "L_3amulok",
+"r": 362,
+"o": 406,
+"ar": "مُلْكْ",
+"tr": "mülk",
+"m": "mülk, hükümranlık",
+"x": "مَالِكَ الْمُلْكِ mülkün sahibi · لَهُ مُلْكُ السَّمَاوَاتِ وَالْأَرْضِ göklerin ve yerin hükümranlığı O’nundur · Aynı kökten: مَلِكْ hükümdar, مَالِكْ sahip",
+"n": 48,
+"k": "isim",
+"kok": "م ل ك",
+"f": [
+"مُلْكُ",
+"اَلْمُلْكُ"
+],
+"fo": [
+"mülkü",
+"el-mülkü"
+],
+"fm": [
+"mülkü, hükümranlığı (…’ın)",
+"mülk, hükümranlık"
+],
+"nz": 27
+},
+{
+"id": "L_3asamiyE",
+"r": 363,
+"o": 367,
+"ar": "سَمِيعْ",
+"tr": "semî’",
+"m": "her şeyi işiten",
+"x": "إِنَّكَ أَنْتَ السَّمِيعُ الْعَلِيمُ şüphesiz sen işitensin, bilensin · إِنَّ اللَّهَ سَمِيعٌ بَصِيرٌ Allah işitendir, görendir · Kökü س م ع (işitmek)",
+"n": 47,
+"k": "isim",
+"kok": "س م ع",
+"f": [
+"اَلسَّمِيعُ",
+"سَمِيعٌ",
+"سَمِيعًا"
+],
+"fo": [
+"es-semî’u",
+"semî’un",
+"semî’an"
+],
+"fm": [
+"her şeyi işiten",
+"her şeyi işiten(dir)",
+"her şeyi işiten"
+],
+"nz": 17
+},
+{
+"id": "V_3a_24kr_3aI",
+"r": 364,
+"o": 532,
+"ar": "شَكَرَ",
+"tr": "şekera",
+"m": "şükretmek",
+"x": "أَفَلَا يَشْكُرُونَ hâlâ şükretmezler mi? · لَعَلَّكُمْ تَشْكُرُونَ umulur ki şükredersiniz · وَاشْكُرُوا لِي وَلَا تَكْفُرُونِ bana şükredin, nankörlük etmeyin",
+"n": 46,
+"k": "fiil",
+"kok": "ش ك ر",
+"f": [
+"تَشْكُرُونَ",
+"يَشْكُرُونَ",
+"وَاشْكُرُوا۟"
+],
+"fo": [
+"teşkürûne",
+"yeşkürûne",
+"veşkürû"
+],
+"fm": [
+"şükredersiniz",
+"şükrederler",
+"ve şükredin!"
+],
+"nz": 38
+},
+{
+"id": "L_3aqadiyr",
+"r": 365,
+"o": 410,
+"ar": "قَدِيرْ",
+"tr": "kadîr",
+"m": "her şeye gücü yeten",
+"x": "إِنَّكَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ şüphesiz sen her şeye gücü yetensin · إِنَّ اللَّهَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ Allah her şeye gücü yetendir · Kökü ق د ر; kudret bu köktendir",
+"n": 45,
+"k": "isim",
+"kok": "ق د ر",
+"f": [
+"قَدِيرٌ",
+"قَدِيرًا"
+],
+"fo": [
+"kadîrun",
+"kadîran"
+],
+"fm": [
+"her şeye gücü yeten(dir)",
+"gücü yeten"
+],
+"nz": 27
+},
+{
+"id": "L_3am_7eay_7eit",
+"r": 366,
+"o": 412,
+"ar": "مَيِّتْ",
+"tr": "meyyit",
+"m": "ölü",
+"x": "وَتُخْرِجُ الْحَيَّ مِنَ الْمَيِّتِ ölüden diriyi çıkarırsın · اَلْأَرْضُ الْمَيْتَةُ ölü toprak (Yâsîn 33) · Çoğulu مَوْتَى: نُحْيِي الْمَوْتَى ölüleri diriltiriz",
+"n": 44,
+"k": "isim",
+"kok": "م و ت",
+"f": [
+"اَلْمَوْتَىٰ",
+"اَلْمَيِّتِ"
+],
+"fo": [
+"el-mevtâ",
+"el-meyyiti"
+],
+"fm": [
+"ölüler(i)",
+"ölü(den)"
+],
+"nz": 27
+},
+{
+"id": "V_3a_24hd_3aI",
+"r": 367,
+"o": 585,
+"ar": "شَهِدَ",
+"tr": "şehide",
+"m": "şahitlik etmek; hazır bulunmak",
+"x": "وَتَشْهَدُ أَرْجُلُهُمْ ayakları şahitlik eder · شَهِدَ اللَّهُ أَنَّهُ لَا إِلٰهَ إِلَّا هُوَ Allah, kendisinden başka ilah olmadığına şahitlik etti · فَمَنْ شَهِدَ مِنْكُمُ الشَّهْرَ sizden kim o aya erişirse",
+"n": 44,
+"k": "fiil",
+"kok": "ش ه د",
+"f": [
+"شَهِدَ",
+"يَشْهَدُ",
+"يَشْهَدُونَ"
+],
+"fo": [
+"şehide",
+"yeşhedü",
+"yeşhedûne"
+],
+"fm": [
+"şahitlik etti; (bir yerde) bulundu",
+"şahitlik eder",
+"şahitlik ederler"
+],
+"nz": 43
+},
+{
+"id": "L_3asala_60m",
+"r": 368,
+"o": 388,
+"ar": "سَلَامْ",
+"tr": "selâm",
+"m": "selam, esenlik",
+"x": "وَسَلَامٌ عَلَى الْمُرْسَلِينَ selam peygamberlere olsun · سَلَامٌ عَلَيْكُمْ selam size · اَلسَّلَامُ Selâm: esenlik veren (Allah’ın adı)",
+"n": 42,
+"k": "isim",
+"kok": "س ل م",
+"f": [
+"سَلَٰمٌ",
+"سَلَٰمًا",
+"اَلسَّلَٰمِ"
+],
+"fo": [
+"selâmün",
+"selâmen",
+"es-selâmi"
+],
+"fm": [
+"selam (olsun)",
+"selam, esenlik",
+"esenlik(in), selamet"
+],
+"nz": 23
+},
+{
+"id": "L_3asawof",
+"r": 369,
+"o": 418,
+"ar": "سَوْفَ",
+"tr": "sevfe",
+"m": "-ecek, -acak (gelecek zaman)",
+"x": "كَلَّا سَوْفَ تَعْلَمُونَ hayır! yakında bileceksiniz · Şimdiki zamanı geleceğe çevirir; aynı işi kelimeye bitişen سَـ de yapar: سَيَقُولُونَ diyecekler",
+"n": 42,
+"k": "harf",
+"kok": "",
+"f": [
+"سَوْفَ"
+],
+"fo": [
+"sevfe"
+],
+"fm": [
+"yakında, -ecek"
+],
+"nz": 28
+},
+{
+"id": "V_3ak_2ab_3aI",
+"r": 370,
+"o": 496,
+"ar": "كَذَبَ",
+"tr": "kezebe",
+"m": "yalan söylemek",
+"x": "إِنْ أَنْتُمْ إِلَّا تَكْذِبُونَ siz sadece yalan söylüyorsunuz · Aynı kökten: كَذَّبَ yalanladı (فَعَّلَ kalıbı), كَذِبْ yalan",
+"n": 42,
+"k": "fiil",
+"kok": "ك ذ ب",
+"f": [
+"كَذَبُوا۟"
+],
+"fo": [
+"kezebû"
+],
+"fm": [
+"yalan söylediler"
+],
+"nz": 35
+},
+{
+"id": "V_3aTwE_3aX",
+"r": 371,
+"o": 562,
+"ar": "اِسْتَطَاعَ",
+"tr": "istatâ’a",
+"m": "gücü yetmek, yapabilmek",
+"x": "فَلَا يَسْتَطِيعُونَ تَوْصِيَةً artık vasiyet bile edemezler · مَنِ اسْتَطَاعَ إِلَيْهِ سَبِيلًا (Kâbe’ye) gitmeye gücü yeten · Kökü ط و ع; أَطَاعَ itaat etti",
+"n": 42,
+"k": "fiil",
+"kok": "ط و ع",
+"f": [
+"يَسْتَطِيعُونَ",
+"اِسْتَطَٰعُوا۟",
+"تَسْتَطِيعَ"
+],
+"fo": [
+"yestatî’ûne",
+"istatâ’û",
+"testatî’a"
+],
+"fm": [
+"güç yetirirler",
+"güçleri yetti, yapabildiler",
+"gücün yet(mez)"
+],
+"nz": 41,
+"b": 358
+},
+{
+"id": "L_3asuboHa_60n",
+"r": 372,
+"o": 360,
+"ar": "سُبْحَانْ",
+"tr": "subhân",
+"m": "her eksiklikten uzak, münezzeh",
+"x": "لَا إِلٰهَ إِلَّا أَنْتَ سُبْحَانَكَ senden başka ilah yoktur, sen her eksiklikten uzaksın · سُبْحَانَ اللَّهِ Allah her eksiklikten uzaktır · Hep ardından gelen bir isimle ya da zamirle: سُبْحَانَهُ O, her eksiklikten uzaktır",
+"n": 41,
+"k": "isim",
+"kok": "س ب ح",
+"f": [
+"سُبْحَٰنَهُۥ",
+"سُبْحَٰنَ",
+"سُبْحَٰنَكَ"
+],
+"fo": [
+"subhânehû",
+"subhâne",
+"subhâneke"
+],
+"fm": [
+"O, her eksiklikten uzaktır",
+"her eksiklikten uzaktır (…)",
+"sen her eksiklikten uzaksın"
+],
+"nz": 13
+},
+{
+"id": "V_3aHml_3aI",
+"r": 373,
+"o": 470,
+"ar": "حَمَلَ",
+"tr": "hamele",
+"m": "taşımak, yüklenmek",
+"x": "وَلَا تَحْمِلْ عَلَيْنَا إِصْرًا كَمَا حَمَلْتَهُ عَلَى الَّذِينَ مِنْ قَبْلِنَا bizden öncekilere yüklediğin gibi bize de ağır yük yükleme · أَنَّا حَمَلْنَا ذُرِّيَّتَهُمْ فِي الْفُلْكِ الْمَشْحُونِ soylarını dolu gemide taşımamız (Yâsîn 41)",
+"n": 41,
+"k": "fiil",
+"kok": "ح م ل",
+"f": [
+"تَحْمِلُ",
+"حَمَلْنَا"
+],
+"fo": [
+"tahmilü",
+"hamelnâ"
+],
+"fm": [
+"(o, dişil) taşır",
+"taşıdık"
+],
+"nz": 33
+},
+{
+"id": "V_3aElm_3aII",
+"r": 374,
+"o": 595,
+"ar": "عَلَّمَ",
+"tr": "alleme",
+"m": "öğretmek",
+"x": "وَمَا عَلَّمْنَاهُ الشِّعْرَ ona şiir öğretmedik · وَعَلَّمَ آدَمَ الْأَسْمَاءَ كُلَّهَا Âdem’e bütün isimleri öğretti · عَلَّمَ الْقُرْآنَ Kur’an’ı öğretti",
+"n": 41,
+"k": "fiil",
+"kok": "ع ل م",
+"f": [
+"وَيُعَلِّمُهُمُ",
+"عَلَّمَكُمُ",
+"عَلَّمَ"
+],
+"fo": [
+"ve yu’allimühümü",
+"allemekümü",
+"alleme"
+],
+"fm": [
+"ve onlara öğretir",
+"size öğretti",
+"öğretti"
+],
+"nz": 44,
+"b": 353
+},
+{
+"id": "V_3an_2ar_3aIV",
+"r": 375,
+"o": 391,
+"ar": "أَنْذَرَ",
+"tr": "enzera",
+"m": "uyarmak (sonunu bildirip korkutmak)",
+"x": "لِتُنْذِرَ قَوْمًا bir kavmi uyarman için · سَوَاءٌ عَلَيْهِمْ أَأَنْذَرْتَهُمْ أَمْ لَمْ تُنْذِرْهُمْ onları uyarsan da uyarmasan da onlar için birdir · Kökü ن ذ ر; نَذِيرْ uyarıcı",
+"n": 40,
+"k": "fiil",
+"kok": "ن ذ ر",
+"f": [
+"لِتُنْذِرَ",
+"لِيُنْذِرَ"
+],
+"fo": [
+"litünzire",
+"liyünzire"
+],
+"fm": [
+"uyarman için",
+"uyarması için"
+],
+"nz": 24,
+"b": 355
+},
+{
+"id": "V_3ax_24y_3aI",
+"r": 376,
+"o": 484,
+"ar": "خَشِيَ",
+"tr": "haşiye",
+"m": "korkmak, saygıyla çekinmek",
+"x": "وَخَشِيَ الرَّحْمٰنَ بِالْغَيْبِ görmediği halde Rahmân’dan korkan · وَلَا يَخْشَوْنَ أَحَدًا إِلَّا اللَّهَ Allah’tan başka kimseden korkmazlar · Kökü خ ش ي; haşyet bu köktendir",
+"n": 40,
+"k": "fiil",
+"kok": "خ ش ي",
+"f": [
+"يَخْشَوْنَ",
+"يَخْشَىٰ"
+],
+"fo": [
+"yahşevne",
+"yahşâ"
+],
+"fm": [
+"korkarlar",
+"korkar"
+],
+"nz": 34
+},
+{
+"id": "V_3aHyy_3aIV",
+"r": 377,
+"o": 488,
+"ar": "أَحْيَا",
+"tr": "ahyâ",
+"m": "diriltmek, hayat vermek",
+"x": "إِنَّا نَحْنُ نُحْيِي الْمَوْتَى ölüleri biz diriltiriz · يُحْيِي وَيُمِيتُ diriltir ve öldürür · Kökü ح ي ي; حَيّ diri",
+"n": 40,
+"k": "fiil",
+"kok": "ح ي ي",
+"f": [
+"يُحْىِۦ",
+"يُحْيِيكُمْ"
+],
+"fo": [
+"yuhyî",
+"yuhyîküm"
+],
+"fm": [
+"diriltir",
+"sizi diriltir"
+],
+"nz": 34,
+"b": 355
+},
+{
+"id": "L_3a_3eay_7e",
+"r": 378,
+"o": 578,
+"ar": "أَيّ",
+"tr": "eyy",
+"m": "hangi, hangisi; ey",
+"x": "أَيُّهَا الْمُجْرِمُونَ ey suçlular! · فَبِأَيِّ آلَاءِ رَبِّكُمَا تُكَذِّبَانِ Rabbinizin hangi nimetlerini yalanlarsınız? · لِنَبْلُوَهُمْ أَيُّهُمْ أَحْسَنُ عَمَلًا hangisinin daha güzel amel yapacağını sınamak için",
+"n": 40,
+"k": "harf",
+"kok": "أ ي ي",
+"f": [
+"فَبِأَىِّ",
+"أَيُّهَا",
+"أَيُّهُمْ"
+],
+"fo": [
+"febi’eyyi",
+"eyyühâ",
+"eyyühüm"
+],
+"fm": [
+"o halde hangi(sini)",
+"ey",
+"hangisi"
+],
+"nz": 42
+},
+{
+"id": "V_3arAy_3aIV",
+"r": 379,
+"o": 438,
+"ar": "أَرَى",
+"tr": "erâ",
+"m": "göstermek",
+"x": "لِيُرَوْا أَعْمَالَهُمْ amelleri kendilerine gösterilsin diye · وَإِمَّا نُرِيَنَّكَ بَعْضَ الَّذِي نَعِدُهُمْ onlara vaat ettiğimizin bir kısmını sana göstersek de · Kökü ر أ ي; رَأَى gördü → أَرَى gösterdi",
+"n": 39,
+"k": "fiil",
+"kok": "ر أ ي",
+"f": [
+"نُرِيَنَّكَ"
+],
+"fo": [
+"nüriyenneke"
+],
+"fm": [
+"sana göstersek (de)"
+],
+"nz": 30,
+"b": 355
+},
+{
+"id": "V_3ab_24r_3aII",
+"r": 380,
+"o": 485,
+"ar": "بَشَّرَ",
+"tr": "beşşera",
+"m": "müjdelemek",
+"x": "فَبَشِّرْهُ بِمَغْفِرَةٍ وَأَجْرٍ كَرِيمٍ onu bağışlanmayla ve cömertçe verilen bir ecirle müjdele · وَبَشِّرِ الصَّابِرِينَ sabredenleri müjdele · Kökü ب ش ر; بُشْرَى müjde",
+"n": 38,
+"k": "fiil",
+"kok": "ب ش ر",
+"f": [
+"وَبَشِّرِ",
+"فَبَشِّرْهُمْ",
+"فَبَشِّرْهُ"
+],
+"fo": [
+"ve beşşiri",
+"febeşşirhüm",
+"febeşşirhü"
+],
+"fm": [
+"ve müjdele!",
+"onları müjdele!",
+"onu müjdele!"
+],
+"nz": 34,
+"b": 353
+},
+{
+"id": "L_3aDala_60l",
+"r": 381,
+"o": 513,
+"ar": "ضَلَالْ",
+"tr": "dalâl",
+"m": "sapıklık, sapma",
+"x": "إِنِّي إِذًا لَفِي ضَلَالٍ مُبِينٍ o takdirde ben apaçık bir sapıklık içinde olurum · فَقَدْ ضَلَّ ضَلَالًا بَعِيدًا derin bir sapıklığa düşmüştür · Kökü ض ل ل; ضَلَّ saptı",
+"n": 38,
+"k": "isim",
+"kok": "ض ل ل",
+"f": [
+"ضَلَٰلٍ",
+"ضَلَٰلًا",
+"اَلضَّلَٰلُ"
+],
+"fo": [
+"dalâlin",
+"dalâlen",
+"ed-dalâlü"
+],
+"fm": [
+"bir sapıklık(ta)",
+"sapıklıkla (sapmak)",
+"sapıklık"
+],
+"nz": 36
+},
+{
+"id": "L_3aba_24ar",
+"r": 382,
+"o": 495,
+"ar": "بَشَرْ",
+"tr": "beşer",
+"m": "insan, beşer",
+"x": "مَا أَنْتُمْ إِلَّا بَشَرٌ مِثْلُنَا siz de ancak bizim gibi birer insansınız · قُلْ إِنَّمَا أَنَا بَشَرٌ مِثْلُكُمْ de ki: ben de ancak sizin gibi bir insanım",
+"n": 37,
+"k": "isim",
+"kok": "ب ش ر",
+"f": [
+"بَشَرٌ",
+"بَشَرًا",
+"لِبَشَرٍ"
+],
+"fo": [
+"beşerun",
+"beşeran",
+"libeşerin"
+],
+"fm": [
+"bir insan",
+"bir insan(ı)",
+"bir insana, hiçbir insana"
+],
+"nz": 35
+},
+{
+"id": "V_3aHzn_3aI",
+"r": 383,
+"o": 602,
+"ar": "حَزِنَ",
+"tr": "hazine",
+"m": "üzülmek; üzmek",
+"x": "فَلَا يَحْزُنْكَ قَوْلُهُمْ onların sözü seni üzmesin · وَلَا هُمْ يَحْزَنُونَ onlar üzülmeyecekler de · لَا تَحْزَنْ إِنَّ اللَّهَ مَعَنَا üzülme, Allah bizimle beraberdir",
+"n": 37,
+"k": "fiil",
+"kok": "ح ز ن",
+"f": [
+"يَحْزَنُونَ",
+"يَحْزُنْكَ",
+"تَحْزَنْ"
+],
+"fo": [
+"yahzenûne",
+"yahzünke",
+"tahzen"
+],
+"fm": [
+"üzülürler",
+"seni üzmesin",
+"üzülme!"
+],
+"nz": 44
+},
+{
+"id": "V_3ansy_3aI",
+"r": 384,
+"o": 468,
+"ar": "نَسِيَ",
+"tr": "nesiye",
+"m": "unutmak",
+"x": "إِنْ نَسِينَا أَوْ أَخْطَأْنَا unutur ya da yanılırsak · نَسُوا اللَّهَ فَنَسِيَهُمْ Allah’ı unuttular, O da onları unuttu · وَنَسِيَ خَلْقَهُ kendi yaratılışını unuttu (Yâsîn 78)",
+"n": 36,
+"k": "fiil",
+"kok": "ن س ي",
+"f": [
+"نَسُوا۟"
+],
+"fo": [
+"nesû"
+],
+"fm": [
+"unuttular"
+],
+"nz": 33
+},
+{
+"id": "L_3amata_60E",
+"r": 385,
+"o": 556,
+"ar": "مَتَاعْ",
+"tr": "metâ’",
+"m": "geçimlik, faydalanma; eşya",
+"x": "وَمَتَاعًا إِلَى حِينٍ bir süreye kadar faydalanma olarak · وَمَا الْحَيَاةُ الدُّنْيَا إِلَّا مَتَاعُ الْغُرُورِ dünya hayatı aldatıcı bir geçimlikten başka bir şey değildir",
+"n": 35,
+"k": "isim",
+"kok": "م ت ع",
+"f": [
+"مَتَٰعُ",
+"مَتَٰعًا"
+],
+"fo": [
+"metâ’u",
+"metâ’an"
+],
+"fm": [
+"geçimliği (…’ın)",
+"bir geçimlik, faydalanma olarak"
+],
+"nz": 40
+},
+{
+"id": "L_3aHiyn",
+"r": 386,
+"o": 557,
+"ar": "حِينْ",
+"tr": "hîn",
+"m": "vakit, bir süre",
+"x": "إِلَى حِينٍ bir süreye kadar · حِينَ تُمْسُونَ وَحِينَ تُصْبِحُونَ akşama girdiğiniz vakit ve sabaha girdiğiniz vakit",
+"n": 35,
+"k": "isim",
+"kok": "ح ي ن",
+"f": [
+"حِينٍ"
+],
+"fo": [
+"hînin"
+],
+"fm": [
+"bir süre(ye kadar)"
+],
+"nz": 40
+},
+{
+"id": "L_3am_7eurosal",
+"r": 387,
+"o": 389,
+"ar": "مُرْسَلْ",
+"tr": "mürsel",
+"m": "gönderilmiş; (çoğul) peygamberler",
+"x": "وَسَلَامٌ عَلَى الْمُرْسَلِينَ selam peygamberlere olsun · إِنَّكَ لَمِنَ الْمُرْسَلِينَ sen şüphesiz gönderilen peygamberlerdensin (Yâsîn 3) · Kökü ر س ل; أَرْسَلَ gönderdi",
+"n": 34,
+"k": "isim",
+"kok": "ر س ل",
+"f": [
+"اَلْمُرْسَلِينَ",
+"اَلْمُرْسَلُونَ"
+],
+"fo": [
+"el-mürselîne",
+"el-mürselûne"
+],
+"fm": [
+"peygamberler(i), peygamberlere",
+"peygamberler, gönderilen elçiler"
+],
+"nz": 23
+},
+{
+"id": "L_3axa_60siriyn",
+"r": 388,
+"o": 365,
+"ar": "خَاسِرِينْ",
+"tr": "hâsirîn",
+"m": "kaybedenler, zarara uğrayanlar",
+"x": "لَنَكُونَنَّ مِنَ الْخَاسِرِينَ mutlaka kaybedenlerden oluruz · أُولٰئِكَ هُمُ الْخَاسِرُونَ işte onlar kaybedenlerdir · Tekili خَاسِرْ",
+"n": 33,
+"k": "isim",
+"kok": "خ س ر",
+"f": [
+"اَلْخَٰسِرِينَ",
+"اَلْخَٰسِرُونَ",
+"خَٰسِرِينَ"
+],
+"fo": [
+"el-hâsirîne",
+"el-hâsirûne",
+"hâsirîne"
+],
+"fm": [
+"kaybedenler(den)",
+"kaybedenler",
+"kaybedenler (olarak)"
+],
+"nz": 16
+},
+{
+"id": "L_3akal_7eaA",
+"r": 389,
+"o": 417,
+"ar": "كَلَّا",
+"tr": "kellâ",
+"m": "hayır! asla! (sert ret)",
+"x": "كَلَّا سَوْفَ تَعْلَمُونَ hayır! yakında bileceksiniz · Önceki söz ya da düşünce reddedilir: hayır, öyle değil!",
+"n": 33,
+"k": "harf",
+"kok": "",
+"f": [
+"كَلَّا"
+],
+"fo": [
+"kellâ"
+],
+"fm": [
+"hayır! asla!"
+],
+"nz": 28
+},
+{
+"id": "L_3a_24amos",
+"r": 390,
+"o": 536,
+"ar": "شَمْسْ",
+"tr": "şems",
+"m": "güneş",
+"x": "وَالشَّمْسُ تَجْرِي لِمُسْتَقَرٍّ لَهَا güneş de kendi durağına doğru akıp gider · وَسَخَّرَ الشَّمْسَ وَالْقَمَرَ güneşi ve ayı buyruğuna boyun eğdirdi",
+"n": 33,
+"k": "isim",
+"kok": "ش م س",
+"f": [
+"اَلشَّمْسَ"
+],
+"fo": [
+"eş-şemse"
+],
+"fm": [
+"güneş(i)"
+],
+"nz": 39
+},
+{
+"id": "L_3an_7eaEam",
+"r": 391,
+"o": 597,
+"ar": "أَنْعَامْ",
+"tr": "en’âm",
+"m": "davarlar (deve, sığır, koyun, keçi)",
+"x": "أَنَّا خَلَقْنَا لَهُمْ مِمَّا عَمِلَتْ أَيْدِينَا أَنْعَامًا ellerimizin yaptıklarından onlar için davarlar yarattığımızı · En’âm suresi adını buradan alır · Tekili نَعَمْ",
+"n": 33,
+"k": "isim",
+"kok": "ن ع م",
+"f": [
+"اَلْأَنْعَٰمِ"
+],
+"fo": [
+"el-en’âmi"
+],
+"fm": [
+"davarlar(dan)"
+],
+"nz": 44
+},
+{
+"id": "L_3a_2aur_7eiy_7eap",
+"r": 392,
+"o": 369,
+"ar": "ذُرِّيَّة",
+"tr": "zürriyyet",
+"m": "soy, nesil, çocuklar",
+"x": "وَمِنْ ذُرِّيَّتِي ve soyumdan · هَبْ لِي مِنْ لَدُنْكَ ذُرِّيَّةً طَيِّبَةً bana katından hayırlı bir nesil bağışla · Çoğulu ذُرِّيَّاتْ: وَذُرِّيَّاتِنَا ve çocuklarımızdan",
+"n": 32,
+"k": "isim",
+"kok": "ذ ر ر",
+"f": [
+"ذُرِّيَّتِى",
+"ذُرِّيَّةً",
+"ذُرِّيَّتَهُمْ"
+],
+"fo": [
+"zürriyyetî",
+"zürriyyeten",
+"zürriyyetehüm"
+],
+"fm": [
+"soyum(dan)",
+"bir nesil, soy",
+"soylarını"
+],
+"nz": 18
+},
+{
+"id": "V_3awly_3aV",
+"r": 393,
+"o": 402,
+"ar": "تَوَلَّى",
+"tr": "tevellâ",
+"m": "yüz çevirmek; dost edinmek",
+"x": "فَإِنْ تَوَلَّوْا eğer yüz çevirirlerse · وَمَنْ يَتَوَلَّ اللَّهَ وَرَسُولَهُ kim Allah’ı ve Resulünü dost edinirse · Kökü و ل ي; وَلِيّ dost",
+"n": 31,
+"k": "fiil",
+"kok": "و ل ي",
+"f": [
+"تَوَلَّيْتُمْ",
+"يَتَوَلَّ"
+],
+"fo": [
+"tevelleytüm",
+"yetevelle"
+],
+"fm": [
+"yüz çevirdiniz",
+"kim dost edinirse; kim yüz çevirirse"
+],
+"nz": 26,
+"b": 356
+},
+{
+"id": "L_3awa_60Hidap",
+"r": 394,
+"o": 519,
+"ar": "وَاحِدَة",
+"tr": "vâhide",
+"m": "bir, tek (dişil)",
+"x": "صَيْحَةً وَاحِدَةً tek bir çığlık · خَلَقَكُمْ مِنْ نَفْسٍ وَاحِدَةٍ sizi tek bir candan yarattı · Erili وَاحِدْ: إِلٰهٌ وَاحِدٌ tek bir ilah",
+"n": 31,
+"k": "isim",
+"kok": "و ح د",
+"f": [
+"وَٰحِدَةً"
+],
+"fo": [
+"vâhideten"
+],
+"fm": [
+"tek bir"
+],
+"nz": 37
+},
+{
+"id": "L_3akariym",
+"r": 395,
+"o": 487,
+"ar": "كَرِيمْ",
+"tr": "kerîm",
+"m": "cömert; değerli, şerefli",
+"x": "وَأَجْرٍ كَرِيمٍ ve cömertçe verilen bir ecir · إِنَّهُ لَقُرْآنٌ كَرِيمٌ o şüphesiz çok değerli bir Kur’an’dır · Kökü ك ر م; أَكْرَمْ en cömert",
+"n": 30,
+"k": "isim",
+"kok": "ك ر م",
+"f": [
+"كَرِيمٌ",
+"كَرِيمًا"
+],
+"fo": [
+"kerîmün",
+"kerîmen"
+],
+"fm": [
+"değerli, cömert(tir)",
+"güzel, değerli"
+],
+"nz": 34
+},
+{
+"id": "V_3awkl_3aV",
+"r": 396,
+"o": 404,
+"ar": "تَوَكَّلَ",
+"tr": "tevekkele",
+"m": "tevekkül etmek, güvenip dayanmak",
+"x": "عَلَيْهِ تَوَكَّلْتُ yalnız O’na dayandım · وَعَلَى اللَّهِ فَلْيَتَوَكَّلِ الْمُؤْمِنُونَ müminler yalnız Allah’a dayansınlar · Kökü و ك ل; وَكِيلْ vekil",
+"n": 29,
+"k": "fiil",
+"kok": "و ك ل",
+"f": [
+"فَلْيَتَوَكَّلِ",
+"تَوَكَّلْتُ",
+"يَتَوَكَّلُونَ"
+],
+"fo": [
+"felyetevekkeli",
+"tevekkeltü",
+"yetevekkelûne"
+],
+"fm": [
+"(yalnız Allah’a) dayansın",
+"dayandım, güvendim",
+"dayanırlar, tevekkül ederler"
+],
+"nz": 26,
+"b": 356
+},
+{
+"id": "L_3aEaro_24",
+"r": 397,
+"o": 405,
+"ar": "عَرْشْ",
+"tr": "arş",
+"m": "Arş; taht",
+"x": "وَهُوَ رَبُّ الْعَرْشِ الْعَظِيمِ O, büyük Arş’ın Rabbidir · Çoğulu عُرُوشْ (çatılar): خَاوِيَةٌ عَلَى عُرُوشِهَا duvarları çatılarının üstüne çökmüş",
+"n": 29,
+"k": "isim",
+"kok": "ع ر ش",
+"f": [
+"اَلْعَرْشِ",
+"عُرُوشِهَا"
+],
+"fo": [
+"el-arşi",
+"urûşihâ"
+],
+"fm": [
+"Arş(ın)",
+"çatıları(nın üstüne)"
+],
+"nz": 26
+},
+{
+"id": "V_3abSr_3aIV",
+"r": 398,
+"o": 482,
+"ar": "أَبْصَرَ",
+"tr": "ebsara",
+"m": "görmek",
+"x": "فَهُمْ لَا يُبْصِرُونَ artık göremezler · أَفَلَا تُبْصِرُونَ hâlâ görmüyor musunuz? · Kökü ب ص ر; بَصِيرْ her şeyi gören",
+"n": 29,
+"k": "fiil",
+"kok": "ب ص ر",
+"f": [
+"يُبْصِرُونَ",
+"تُبْصِرُونَ"
+],
+"fo": [
+"yubsırûne",
+"tubsırûne"
+],
+"fm": [
+"görürler",
+"görürsünüz"
+],
+"nz": 34,
+"b": 355
+},
+{
+"id": "L_3arajul",
+"r": 399,
+"o": 506,
+"ar": "رَجُلْ",
+"tr": "racül",
+"m": "adam, erkek",
+"x": "وَجَاءَ مِنْ أَقْصَى الْمَدِينَةِ رَجُلٌ يَسْعَى şehrin öbür ucundan koşarak bir adam geldi · Çoğulu رِجَالْ · Dikkat: رِجْلْ ayak",
+"n": 29,
+"k": "isim",
+"kok": "ر ج ل",
+"f": [
+"رَجُلٌ",
+"رَجُلًا"
+],
+"fo": [
+"racülün",
+"racülen"
+],
+"fm": [
+"bir adam",
+"bir adam(ı)"
+],
+"nz": 36
+},
+{
+"id": "L_3ajund",
+"r": 400,
+"o": 516,
+"ar": "جُنْدْ",
+"tr": "cünd",
+"m": "ordu, asker",
+"x": "مِنْ جُنْدٍ مِنَ السَّمَاءِ gökten bir ordu · وَلِلَّهِ جُنُودُ السَّمَاوَاتِ وَالْأَرْضِ göklerin ve yerin orduları Allah’ındır · Çoğulu جُنُودْ",
+"n": 29,
+"k": "isim",
+"kok": "ج ن د",
+"f": [
+"جُنْدٌ",
+"وَجُنُودُهُۥ"
+],
+"fo": [
+"cündün",
+"ve cünûdühû"
+],
+"fm": [
+"bir ordu",
+"ve orduları"
+],
+"nz": 37
+},
+{
+"id": "V_3arHm_3aI",
+"r": 401,
+"o": 363,
+"ar": "رَحِمَ",
+"tr": "rahime",
+"m": "merhamet etmek, acımak",
+"x": "رَبِّ اغْفِرْ وَارْحَمْ Rabbim, bağışla ve merhamet et · وَارْحَمْنَا bize merhamet et · لَعَلَّكُمْ تُرْحَمُونَ umulur ki merhamet olunursunuz · Kökü ر ح م; رَحْمَة rahmet",
+"n": 28,
+"k": "fiil",
+"kok": "ر ح م",
+"f": [
+"تُرْحَمُونَ",
+"رَحِمَ"
+],
+"fo": [
+"turhamûne",
+"rahime"
+],
+"fm": [
+"merhamet olunursunuz",
+"merhamet etti"
+],
+"nz": 15
+},
+{
+"id": "L_3amaSiyr",
+"r": 402,
+"o": 463,
+"ar": "مَصِيرْ",
+"tr": "masîr",
+"m": "varış yeri, dönüş",
+"x": "وَإِلَيْكَ الْمَصِيرُ dönüş yalnız sanadır · وَبِئْسَ الْمَصِيرُ ne kötü bir varış yeri! · Kökü ص ي ر (varmak, olmak)",
+"n": 28,
+"k": "isim",
+"kok": "ص ي ر",
+"f": [
+"اَلْمَصِيرُ",
+"مَصِيرًا"
+],
+"fo": [
+"el-masîru",
+"masîran"
+],
+"fm": [
+"dönüş, varış yeri",
+"bir varış yeri"
+],
+"nz": 33
+},
+{
+"id": "L_3am_7eagofirap",
+"r": 403,
+"o": 486,
+"ar": "مَغْفِرَة",
+"tr": "mağfiret",
+"m": "bağışlanma, mağfiret",
+"x": "فَبَشِّرْهُ بِمَغْفِرَةٍ onu bağışlanmayla müjdele · لَهُمْ مَغْفِرَةٌ وَأَجْرٌ عَظِيمٌ onlar için bağışlanma ve büyük bir mükâfat vardır · Kökü غ ف ر; غَفَرَ bağışladı",
+"n": 28,
+"k": "isim",
+"kok": "غ ف ر",
+"f": [
+"مَغْفِرَةٌ"
+],
+"fo": [
+"mağfiretün"
+],
+"fm": [
+"bir bağışlanma"
+],
+"nz": 34
+},
+{
+"id": "L_3a_3ean_7eaY_60",
+"r": 404,
+"o": 589,
+"ar": "أَنَّى",
+"tr": "ennâ",
+"m": "nasıl? nereden? ne zaman?",
+"x": "فَأَنَّى يُبْصِرُونَ o zaman nasıl görebilirler? · أَنَّى لَكِ هٰذَا bu sana nereden (geldi)? · فَأَنَّى تُؤْفَكُونَ nasıl da (haktan) çevriliyorsunuz?",
+"n": 28,
+"k": "harf",
+"kok": "",
+"f": [
+"أَنَّىٰ"
+],
+"fo": [
+"ennâ"
+],
+"fm": [
+"nasıl? nereden?"
+],
+"nz": 43
+},
+{
+"id": "V_3aEfw_3aI",
+"r": 405,
+"o": 474,
+"ar": "عَفَا",
+"tr": "afâ",
+"m": "affetmek",
+"x": "وَاعْفُ عَنَّا bizi affet · فَاعْفُ عَنْهُمْ وَاسْتَغْفِرْ لَهُمْ onları affet, onlar için bağışlanma dile · Kökü ع ف و; عَفُوّ çok affeden",
+"n": 27,
+"k": "fiil",
+"kok": "ع ف و",
+"f": [
+"عَفَا",
+"وَيَعْفُوا۟"
+],
+"fo": [
+"afâ",
+"ve ya’fû"
+],
+"fm": [
+"affetti",
+"ve affeder"
+],
+"nz": 33
+},
+{
+"id": "L_3aga_60fil",
+"r": 406,
+"o": 392,
+"ar": "غَافِلْ",
+"tr": "ğâfil",
+"m": "gafil, habersiz",
+"x": "فَهُمْ غَافِلُونَ onlar gafildirler · وَمَا اللَّهُ بِغَافِلٍ عَمَّا تَعْمَلُونَ Allah yaptıklarınızdan habersiz değildir",
+"n": 27,
+"k": "isim",
+"kok": "غ ف ل",
+"f": [
+"بِغَٰفِلٍ",
+"غَٰفِلُونَ",
+"غَٰفِلِينَ"
+],
+"fo": [
+"biğâfilin",
+"ğâfilûne",
+"ğâfilîne"
+],
+"fm": [
+"habersiz (değil)",
+"gafildirler, habersizler",
+"gafiller, habersiz"
+],
+"nz": 24
+},
+{
+"id": "L_3asawaA_5e_27",
+"r": 407,
+"o": 483,
+"ar": "سَوَاءْ",
+"tr": "sevâ’",
+"m": "eşit, bir; orta",
+"x": "وَسَوَاءٌ عَلَيْهِمْ onlar için birdir · سَوَاءَ السَّبِيلِ yolun ortası (doğru yol)",
+"n": 27,
+"k": "isim",
+"kok": "س و ي",
+"f": [
+"سَوَآءٌ"
+],
+"fo": [
+"sevâün"
+],
+"fm": [
+"birdir, eşittir"
+],
+"nz": 34
+},
+{
+"id": "V_3aqdm_3aII",
+"r": 408,
+"o": 489,
+"ar": "قَدَّمَ",
+"tr": "kaddeme",
+"m": "önden göndermek, öne geçirmek",
+"x": "وَنَكْتُبُ مَا قَدَّمُوا وَآثَارَهُمْ önden gönderdiklerini ve izlerini yazarız · وَمَا تُقَدِّمُوا لِأَنْفُسِكُمْ مِنْ خَيْرٍ kendiniz için önden gönderdiğiniz her iyilik · Kökü ق د م (önde olmak)",
+"n": 27,
+"k": "fiil",
+"kok": "ق د م",
+"f": [
+"قَدَّمَتْ",
+"تُقَدِّمُوا۟"
+],
+"fo": [
+"kaddemet",
+"tukaddimû"
+],
+"fm": [
+"(o, dişil) önden gönderdi",
+"önden gönderirseniz"
+],
+"nz": 34,
+"b": 353
+},
+{
+"id": "L_3aqamar",
+"r": 409,
+"o": 539,
+"ar": "قَمَرْ",
+"tr": "kamer",
+"m": "ay (gökteki)",
+"x": "وَالْقَمَرَ قَدَّرْنَاهُ مَنَازِلَ aya da konaklar belirledik · وَانْشَقَّ الْقَمَرُ ay yarıldı · Dikkat: شَهْرْ ay (otuz gün)",
+"n": 27,
+"k": "isim",
+"kok": "ق م ر",
+"f": [
+"اَلْقَمَرَ"
+],
+"fo": [
+"el-kamera"
+],
+"fm": [
+"ay(ı)"
+],
+"nz": 39
+},
+{
+"id": "L_3ajaHiym",
+"r": 410,
+"o": 420,
+"ar": "جَحِيمْ",
+"tr": "cehîm",
+"m": "cehennem, alevli ateş",
+"x": "لَتَرَوُنَّ الْجَحِيمَ cehennemi mutlaka göreceksiniz · أَصْحَابُ الْجَحِيمِ cehennemlikler",
+"n": 26,
+"k": "isim",
+"kok": "ج ح م",
+"f": [
+"اَلْجَحِيمِ"
+],
+"fo": [
+"el-cehîmi"
+],
+"fm": [
+"cehennem(in)"
+],
+"nz": 28
+},
+{
+"id": "L_3alisaAn",
+"r": 411,
+"o": 397,
+"ar": "لِسَانْ",
+"tr": "lisân",
+"m": "dil; lisan",
+"x": "وَاحْلُلْ عُقْدَةً مِنْ لِسَانِي dilimden düğümü çöz · بِلِسَانٍ عَرَبِيٍّ مُبِينٍ apaçık Arapça bir dille · Çoğulu أَلْسِنَة",
+"n": 25,
+"k": "isim",
+"kok": "ل س ن",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 25
+},
+{
+"id": "L_3a_27aAdam",
+"r": 412,
+"o": 580,
+"ar": "آدَمْ",
+"tr": "Âdem",
+"m": "Hz. Âdem",
+"x": "يَا بَنِي آدَمَ ey Âdemoğulları! · اُسْجُدُوا لِآدَمَ Âdem’e secde edin · İlk insan ve ilk peygamber",
+"n": 25,
+"k": "ozel",
+"kok": "",
+"f": [
+"ءَادَمَ",
+"لِءَادَمَ",
+"يَٰٓـَٔادَمُ"
+],
+"fo": [
+"âdeme",
+"li’âdeme",
+"yâ âdemü"
+],
+"fm": [
+"Âdem’(i)",
+"Âdem’e",
+"ey Âdem!"
+],
+"nz": 42
+},
+{
+"id": "V_3akwd_3aI",
+"r": 413,
+"o": 377,
+"ar": "كَادَ",
+"tr": "kâde",
+"m": "neredeyse …-ecek olmak",
+"x": "وَإِنْ يَكَادُ الَّذِينَ كَفَرُوا لَيُزْلِقُونَكَ inkâr edenler neredeyse seni (bakışlarıyla) devireceklerdi · يَكَادُ الْبَرْقُ يَخْطَفُ أَبْصَارَهُمْ şimşek neredeyse gözlerini alacak · Ardından şimdiki zaman gelir",
+"n": 24,
+"k": "fiil",
+"kok": "ك و د",
+"f": [
+"يَكَادُ",
+"كَادُوا۟",
+"يَكَادُونَ"
+],
+"fo": [
+"yekâdü",
+"kâdû",
+"yekâdûne"
+],
+"fm": [
+"neredeyse …-ecek",
+"neredeyse …-eceklerdi",
+"neredeyse …-ecekler"
+],
+"nz": 21
+},
+{
+"id": "L_3a_24aha_60dap",
+"r": 414,
+"o": 452,
+"ar": "شَهَادَة",
+"tr": "şehâdet",
+"m": "şahitlik; görünen âlem",
+"x": "عَالِمُ الْغَيْبِ وَالشَّهَادَةِ görülmeyeni de görüleni de bilen · وَلَا تَكْتُمُوا الشَّهَادَةَ şahitliği gizlemeyin · Kökü ش ه د; شَهِيدْ şahit",
+"n": 24,
+"k": "isim",
+"kok": "ش ه د",
+"f": [
+"وَالشَّهَٰدَةِ",
+"شَهَٰدَةً"
+],
+"fo": [
+"veş-şehâdeti",
+"şehâdeten"
+],
+"fm": [
+"ve görüleni (görünen âlemi)",
+"bir şahitlik"
+],
+"nz": 32
+},
+{
+"id": "L_3aqaron",
+"r": 415,
+"o": 524,
+"ar": "قَرْنْ",
+"tr": "karn",
+"m": "nesil, çağ; boynuz",
+"x": "مِنَ الْقُرُونِ nesillerden · Çoğulu قُرُونْ · ذِي الْقَرْنَيْنِ Zülkarneyn (iki boynuzlu)",
+"n": 23,
+"k": "isim",
+"kok": "ق ر ن",
+"f": [
+"اَلْقُرُونِ",
+"قَرْنٍ",
+"اَلْقَرْنَيْنِ"
+],
+"fo": [
+"el-kurûni",
+"karnin",
+"el-karneyni"
+],
+"fm": [
+"nesiller(den)",
+"bir nesil(den)",
+"(Zül)karneyn: iki boynuzlu"
+],
+"nz": 37
+},
+{
+"id": "L_3afulok",
+"r": 416,
+"o": 551,
+"ar": "فُلْكْ",
+"tr": "fülk",
+"m": "gemi, gemiler",
+"x": "فِي الْفُلْكِ الْمَشْحُونِ dolu gemide · وَالْفُلْكِ الَّتِي تَجْرِي فِي الْبَحْرِ denizde akıp giden gemiler · Dikkat: فَلَكْ yörünge",
+"n": 23,
+"k": "isim",
+"kok": "ف ل ك",
+"f": [
+"اَلْفُلْكِ"
+],
+"fo": [
+"el-fülki"
+],
+"fm": [
+"gemi(de), gemiler"
+],
+"nz": 40
+},
+{
+"id": "V_3awhb_3aI",
+"r": 417,
+"o": 371,
+"ar": "وَهَبَ",
+"tr": "vehebe",
+"m": "bağışlamak, hibe etmek",
+"x": "رَبَّنَا هَبْ لَنَا Rabbimiz, bize bağışla · وَوَهَبْنَا لَهُ إِسْحَاقَ وَيَعْقُوبَ ona İshak’ı ve Yakub’u bağışladık · Emri هَبْ: baştaki و düşer",
+"n": 22,
+"k": "fiil",
+"kok": "و ه ب",
+"f": [
+"وَوَهَبْنَا",
+"هَبْ"
+],
+"fo": [
+"ve vehebnâ",
+"heb"
+],
+"fm": [
+"ve bağışladık",
+"bağışla!"
+],
+"nz": 19
+},
+{
+"id": "V_3arfE_3aI",
+"r": 418,
+"o": 445,
+"ar": "رَفَعَ",
+"tr": "rafe’a",
+"m": "yükseltmek, kaldırmak",
+"x": "وَرَفَعْنَا لَكَ ذِكْرَكَ senin şanını yükselttik · وَإِذْ يَرْفَعُ إِبْرَاهِيمُ الْقَوَاعِدَ مِنَ الْبَيْتِ hani İbrâhîm Beyt’in temellerini yükseltiyordu",
+"n": 22,
+"k": "fiil",
+"kok": "ر ف ع",
+"f": [
+"وَرَفَعْنَا"
+],
+"fo": [
+"ve rafa’nâ"
+],
+"fm": [
+"ve yükselttik, kaldırdık"
+],
+"nz": 31
+},
+{
+"id": "L_3abalaY_60",
+"r": 419,
+"o": 614,
+"ar": "بَلَى",
+"tr": "belâ",
+"m": "evet, elbette (olumsuz soruya)",
+"x": "بَلَى وَهُوَ الْخَلَّاقُ الْعَلِيمُ evet! O her şeyi yaratan, her şeyi bilendir · أَلَسْتُ بِرَبِّكُمْ قَالُوا بَلَى “Ben sizin Rabbiniz değil miyim?” “Evet” dediler · Olumsuz soruya “evet” cevabıdır",
+"n": 22,
+"k": "harf",
+"kok": "",
+"f": [
+"بَلَىٰ"
+],
+"fo": [
+"belâ"
+],
+"fm": [
+"evet! elbette"
+],
+"nz": 45
+},
+{
+"id": "L_3aduEaA_5e_27",
+"r": 420,
+"o": 370,
+"ar": "دُعَاءْ",
+"tr": "du’â",
+"m": "dua, çağrı",
+"x": "رَبَّنَا وَتَقَبَّلْ دُعَاءِ Rabbimiz, duamı kabul et · إِنَّكَ سَمِيعُ الدُّعَاءِ şüphesiz sen duayı işitensin · Kökü د ع و; دَعَا dua etti, çağırdı",
+"n": 21,
+"k": "isim",
+"kok": "د ع و",
+"f": [
+"اَلدُّعَآءَ"
+],
+"fo": [
+"ed-du’âe"
+],
+"fm": [
+"duayı, çağrıyı"
+],
+"nz": 18
+},
+{
+"id": "L_3a_24ahor",
+"r": 421,
+"o": 426,
+"ar": "شَهْرْ",
+"tr": "şehr",
+"m": "ay (otuz gün)",
+"x": "مِنْ أَلْفِ شَهْرٍ bin aydan · شَهْرُ رَمَضَانَ Ramazan ayı · Çoğulu أَشْهُرْ · Dikkat: قَمَرْ gökteki ay",
+"n": 21,
+"k": "isim",
+"kok": "ش ه ر",
+"f": [
+"أَشْهُرٍ"
+],
+"fo": [
+"eşhürin"
+],
+"fm": [
+"aylar"
+],
+"nz": 29
+},
+{
+"id": "V_3awDE_3aI",
+"r": 422,
+"o": 441,
+"ar": "وَضَعَ",
+"tr": "vada’a",
+"m": "koymak, bırakmak, indirmek; doğurmak",
+"x": "وَوَضَعْنَا عَنْكَ وِزْرَكَ ağır yükünü senden indirdik · حَتَّى يَضَعْنَ حَمْلَهُنَّ (kadınlar) doğum yapıncaya kadar · Şimdiki zamanda baştaki و düşer: وَيَضَعُ عَنْهُمْ إِصْرَهُمْ onların ağır yüklerini kaldırır",
+"n": 21,
+"k": "fiil",
+"kok": "و ض ع",
+"f": [
+"يَضَعْنَ"
+],
+"fo": [
+"yeda’ne"
+],
+"fm": [
+"(kadınlar) koyarlar; doğururlar"
+],
+"nz": 31
+},
+{
+"id": "V_3aHqq_3aI",
+"r": 423,
+"o": 393,
+"ar": "حَقَّ",
+"tr": "hakka",
+"m": "gerçekleşmek, hak olmak",
+"x": "لَقَدْ حَقَّ الْقَوْلُ عَلَى أَكْثَرِهِمْ andolsun, (azap) sözü çoğunun üzerine hak oldu · حَقَّتْ كَلِمَتُ رَبِّكَ Rabbinin sözü gerçekleşti · Kökü ح ق ق; حَقّ hak, gerçek",
+"n": 21,
+"k": "fiil",
+"kok": "ح ق ق",
+"f": [
+"حَقَّ",
+"حَقَّتْ"
+],
+"fo": [
+"hakka",
+"hakkat"
+],
+"fm": [
+"hak oldu, gerçekleşti",
+"(o, dişil) hak oldu (söz)"
+],
+"nz": 24
+},
+{
+"id": "V_3ahzA_3aX",
+"r": 424,
+"o": 522,
+"ar": "اِسْتَهْزَأَ",
+"tr": "istehzee",
+"m": "alay etmek",
+"x": "كَانُوا بِهِ يَسْتَهْزِءُونَ onunla alay ediyorlardı · وَلَقَدِ اسْتُهْزِئَ بِرُسُلٍ مِنْ قَبْلِكَ andolsun, senden önceki peygamberlerle de alay edildi · Kökü ه ز أ; istihza bu köktendir",
+"n": 21,
+"k": "fiil",
+"kok": "ه ز أ",
+"f": [
+"يَسْتَهْزِءُونَ",
+"اُسْتُهْزِئَ"
+],
+"fo": [
+"yestehziûne",
+"ustühzie"
+],
+"fm": [
+"alay ederler",
+"alay edildi"
+],
+"nz": 37,
+"b": 358
+},
+{
+"id": "L_3akam",
+"r": 425,
+"o": 523,
+"ar": "كَمْ",
+"tr": "kem",
+"m": "nice, ne kadar çok; kaç?",
+"x": "أَلَمْ يَرَوْا كَمْ أَهْلَكْنَا قَبْلَهُمْ مِنَ الْقُرُونِ onlardan önce nice nesilleri helak ettiğimizi görmediler mi? · كَمْ لَبِثْتُمْ kaç (yıl) kaldınız?",
+"n": 21,
+"k": "harf",
+"kok": "",
+"f": [
+"كَمْ"
+],
+"fo": [
+"kem"
+],
+"fm": [
+"nice; kaç?"
+],
+"nz": 37
+},
+{
+"id": "L_3aruwH",
+"r": 426,
+"o": 428,
+"ar": "رُوحْ",
+"tr": "rûh",
+"m": "ruh; Ruh (Cebrail)",
+"x": "تَنَزَّلُ الْمَلَائِكَةُ وَالرُّوحُ melekler ve Ruh (Cebrail) iner · وَنَفَخْتُ فِيهِ مِنْ رُوحِي ona ruhumdan üfledim · اَلرُّوحُ الْأَمِينُ güvenilir Ruh (Cebrail)",
+"n": 20,
+"k": "isim",
+"kok": "ر و ح",
+"f": [
+"بِرُوحِ",
+"اَلرُّوحُ"
+],
+"fo": [
+"birûhi",
+"er-rûhu"
+],
+"fm": [
+"ruhu ile (Ruhu’l-Kudüs ile)",
+"Ruh (Cebrail); ruh"
+],
+"nz": 29
+},
+{
+"id": "V_3asEy_3aI",
+"r": 427,
+"o": 507,
+"ar": "سَعَى",
+"tr": "se’â",
+"m": "koşmak; çalışıp çabalamak",
+"x": "رَجُلٌ يَسْعَى koşarak (gelen) bir adam · وَأَنْ لَيْسَ لِلْإِنْسَانِ إِلَّا مَا سَعَى insan için ancak çalıştığı vardır · Hacdaki sa’y bu köktendir",
+"n": 20,
+"k": "fiil",
+"kok": "س ع ي",
+"f": [
+"يَسْعَىٰ",
+"سَعَىٰ",
+"تَسْعَىٰ"
+],
+"fo": [
+"yes’â",
+"se’â",
+"tes’â"
+],
+"fm": [
+"koşar, çalışır",
+"çalıştı, koştu",
+"(o, dişil) koşar"
+],
+"nz": 36
+},
+{
+"id": "L_3aladay",
+"r": 428,
+"o": 525,
+"ar": "لَدَى",
+"tr": "ledâ",
+"m": "yanında, huzurunda",
+"x": "جَمِيعٌ لَدَيْنَا مُحْضَرُونَ hepsi huzurumuza getirilecek · وَلَدَيْنَا كِتَابٌ يَنْطِقُ بِالْحَقِّ katımızda gerçeği söyleyen bir kitap vardır · Zamir alınca لَدَيْـ olur: لَدَيْهِ yanında",
+"n": 20,
+"k": "harf",
+"kok": "",
+"f": [
+"لَدَيْهِمْ",
+"لَدَىَّ"
+],
+"fo": [
+"ledeyhim",
+"ledeyye"
+],
+"fm": [
+"yanlarında",
+"huzurumda, katımda"
+],
+"nz": 37
+},
+{
+"id": "V_3aklm_3aII",
+"r": 429,
+"o": 584,
+"ar": "كَلَّمَ",
+"tr": "kelleme",
+"m": "konuşmak (biriyle)",
+"x": "وَتُكَلِّمُنَا أَيْدِيهِمْ elleri bizimle konuşur · وَكَلَّمَ اللَّهُ مُوسَى تَكْلِيمًا Allah Mûsâ ile gerçekten konuştu · Kökü ك ل م; كَلِمَة söz",
+"n": 20,
+"k": "fiil",
+"kok": "ك ل م",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 43,
+"b": 353
+},
+{
+"id": "V_3an_24A_3aIV",
+"r": 430,
+"o": 608,
+"ar": "أَنْشَأَ",
+"tr": "enşee",
+"m": "var etmek, (ilk kez) yaratmak",
+"x": "قُلْ يُحْيِيهَا الَّذِي أَنْشَأَهَا أَوَّلَ مَرَّةٍ de ki: onları ilk defa var eden diriltecek · وَهُوَ الَّذِي أَنْشَأَكُمْ مِنْ نَفْسٍ وَاحِدَةٍ sizi tek bir candan var eden O’dur",
+"n": 20,
+"k": "fiil",
+"kok": "ن ش أ",
+"f": [
+"أَنْشَأَكُمْ",
+"أَنْشَأْنَا"
+],
+"fo": [
+"enşeeküm",
+"enşe’nâ"
+],
+"fm": [
+"sizi var etti",
+"var ettik, yarattık"
+],
+"nz": 45,
+"b": 355
+},
+{
+"id": "V_3afqh_3aI",
+"r": 431,
+"o": 398,
+"ar": "فَقِهَ",
+"tr": "fekıhe",
+"m": "anlamak, kavramak",
+"x": "يَفْقَهُوا قَوْلِي sözümü anlasınlar · لَهُمْ قُلُوبٌ لَا يَفْقَهُونَ بِهَا kalpleri vardır, onlarla kavramazlar · Kökü ف ق ه; fıkıh bu köktendir",
+"n": 19,
+"k": "fiil",
+"kok": "ف ق ه",
+"f": [
+"يَفْقَهُونَ",
+"يَفْقَهُوهُ"
+],
+"fo": [
+"yefkahûne",
+"yefkahûhü"
+],
+"fm": [
+"anlarlar, kavrarlar",
+"onu anlamaları"
+],
+"nz": 25
+},
+{
+"id": "L_3am_7euEoriDuwn",
+"r": 432,
+"o": 558,
+"ar": "مُعْرِضُونْ",
+"tr": "mu’ridûn",
+"m": "yüz çevirenler",
+"x": "إِلَّا كَانُوا عَنْهَا مُعْرِضِينَ ondan hep yüz çevirirlerdi · وَهُمْ مُعْرِضُونَ onlar yüz çevirmektedirler · Kökü ع ر ض; أَعْرَضَ yüz çevirdi",
+"n": 19,
+"k": "isim",
+"kok": "ع ر ض",
+"f": [
+"مُعْرِضُونَ",
+"مُعْرِضِينَ"
+],
+"fo": [
+"mu’ridûne",
+"mu’ridîne"
+],
+"fm": [
+"yüz çevirmekteler",
+"yüz çevirenler (olarak)"
+],
+"nz": 41
+},
+{
+"id": "V_3anfx_3aI",
+"r": 433,
+"o": 564,
+"ar": "نَفَخَ",
+"tr": "nefaha",
+"m": "üflemek",
+"x": "وَنُفِخَ فِي الصُّورِ sura üflendi · يَوْمَ يُنْفَخُ فِي الصُّورِ sura üfleneceği gün · وَنَفَخْتُ فِيهِ مِنْ رُوحِي ona ruhumdan üfledim",
+"n": 19,
+"k": "fiil",
+"kok": "ن ف خ",
+"f": [
+"يُنْفَخُ",
+"نُفِخَ"
+],
+"fo": [
+"yünfahu",
+"nüfiha"
+],
+"fm": [
+"üflenir",
+"üflendi"
+],
+"nz": 41
+},
+{
+"id": "L_3amar_7eap",
+"r": 434,
+"o": 609,
+"ar": "مَرَّة",
+"tr": "merre",
+"m": "defa, kez",
+"x": "أَوَّلَ مَرَّةٍ ilk defa · مَرَّتَيْنِ iki kez · Kökü م ر ر (geçmek)",
+"n": 19,
+"k": "isim",
+"kok": "م ر ر",
+"f": [
+"مَرَّةٍ",
+"مَرَّتَيْنِ"
+],
+"fo": [
+"merratin",
+"merrateyni"
+],
+"fm": [
+"defa (ilk defa)",
+"iki defa"
+],
+"nz": 45
+},
+{
+"id": "L_3al_7eadun",
+"r": 435,
+"o": 375,
+"ar": "لَدُنْ",
+"tr": "ledün",
+"m": "kat, huzur",
+"x": "وَهَبْ لَنَا مِنْ لَدُنْكَ رَحْمَةً bize katından bir rahmet bağışla · وَعَلَّمْنَاهُ مِنْ لَدُنَّا عِلْمًا ona katımızdan bir ilim öğrettik · Hep مِنْ ile: مِنْ لَدُنْ katından",
+"n": 18,
+"k": "harf",
+"kok": "ل د ن",
+"f": [
+"لَدُنْكَ",
+"لَدُنَّا"
+],
+"fo": [
+"ledünke",
+"ledünnâ"
+],
+"fm": [
+"katın(dan)",
+"katımız(dan)"
+],
+"nz": 20
+},
+{
+"id": "L_3aEa_60lim",
+"r": 436,
+"o": 451,
+"ar": "عَالِمْ",
+"tr": "âlim",
+"m": "bilen",
+"x": "عَالِمُ الْغَيْبِ وَالشَّهَادَةِ görülmeyeni de görüleni de bilen · Kökü ع ل م; عِلْمْ ilim, عَلِيمْ her şeyi bilen",
+"n": 18,
+"k": "isim",
+"kok": "ع ل م",
+"f": [
+"عَٰلِمُ"
+],
+"fo": [
+"âlimü"
+],
+"fm": [
+"(gaybı) bilen"
+],
+"nz": 32
+},
+{
+"id": "V_3a_2akr_3aII",
+"r": 437,
+"o": 502,
+"ar": "ذَكَّرَ",
+"tr": "zekkera",
+"m": "hatırlatmak, öğüt vermek",
+"x": "أَئِنْ ذُكِّرْتُمْ size öğüt verildi diye mi? · فَذَكِّرْ إِنْ نَفَعَتِ الذِّكْرَى öğüt fayda verirse öğüt ver · ذَكَرَ andı → ذَكَّرَ hatırlattı (فَعَّلَ kalıbı)",
+"n": 18,
+"k": "fiil",
+"kok": "ذ ك ر",
+"f": [
+"ذُكِّرُوا۟",
+"فَذَكِّرْ"
+],
+"fo": [
+"zükkirû",
+"fezekkir"
+],
+"fm": [
+"hatırlatıldılar, öğüt verildi",
+"öğüt ver!"
+],
+"nz": 35,
+"b": 353
+},
+{
+"id": "V_3aEwd_3aI",
+"r": 438,
+"o": 542,
+"ar": "عَادَ",
+"tr": "âde",
+"m": "dönmek, geri dönmek; (bir hale) gelmek",
+"x": "حَتَّى عَادَ كَالْعُرْجُونِ الْقَدِيمِ sonunda eski hurma dalı gibi olur · وَإِنْ عُدْتُمْ عُدْنَا siz dönerseniz biz de döneriz · Kökü ع و د",
+"n": 18,
+"k": "fiil",
+"kok": "ع و د",
+"f": [
+"عَادَ",
+"عُدْنَا"
+],
+"fo": [
+"âde",
+"udnâ"
+],
+"fm": [
+"döndü; (bir hale) geldi",
+"döneriz, dönersek"
+],
+"nz": 39
+},
+{
+"id": "V_3asrr_3aIV",
+"r": 439,
+"o": 603,
+"ar": "أَسَرَّ",
+"tr": "eserra",
+"m": "gizlemek, gizli tutmak",
+"x": "إِنَّا نَعْلَمُ مَا يُسِرُّونَ وَمَا يُعْلِنُونَ biz onların gizlediklerini de açığa vurduklarını da biliriz · يَعْلَمُ مَا تُسِرُّونَ وَمَا تُعْلِنُونَ gizlediğinizi de açığa vurduğunuzu da bilir · Kökü س ر ر; sır bu köktendir",
+"n": 18,
+"k": "fiil",
+"kok": "س ر ر",
+"f": [
+"يُسِرُّونَ",
+"وَأَسَرُّوا۟",
+"تُسِرُّونَ"
+],
+"fo": [
+"yüsirrûne",
+"ve eserrû",
+"tüsirrûne"
+],
+"fm": [
+"gizlerler",
+"ve gizlediler (gizlice konuştular)",
+"gizlersiniz"
+],
+"nz": 44,
+"b": 355
+},
+{
+"id": "L_3anaEiym",
+"r": 440,
+"o": 421,
+"ar": "نَعِيمْ",
+"tr": "ne’îm",
+"m": "nimet, bolluk",
+"x": "ثُمَّ لَتُسْأَلُنَّ يَوْمَئِذٍ عَنِ النَّعِيمِ sonra o gün nimetlerden mutlaka sorguya çekileceksiniz · جَنَّاتِ النَّعِيمِ nimet cennetleri · Aynı kökten: نِعْمَة nimet",
+"n": 17,
+"k": "isim",
+"kok": "ن ع م",
+"f": [
+"اَلنَّعِيمِ",
+"نَعِيمٍ"
+],
+"fo": [
+"en-ne’îmi",
+"ne’îmin"
+],
+"fm": [
+"nimet(ler)(den)",
+"nimet(le dolu)"
+],
+"nz": 28
+},
+{
+"id": "V_3adry_3aIV",
+"r": 441,
+"o": 424,
+"ar": "أَدْرَى",
+"tr": "edrâ",
+"m": "bildirmek",
+"x": "وَمَا أَدْرَاكَ مَا لَيْلَةُ الْقَدْرِ Kadir gecesinin ne olduğunu sana ne bildirdi? (bilir misin?) · وَمَا يُدْرِيكَ sen nereden bileceksin? · Kökü د ر ي (bilmek)",
+"n": 17,
+"k": "fiil",
+"kok": "د ر ي",
+"f": [
+"أَدْرَىٰكَ",
+"يُدْرِيكَ"
+],
+"fo": [
+"edrâke",
+"yüdrîke"
+],
+"fm": [
+"sana bildirdi (bilir misin?)",
+"sana bildirir (nereden bileceksin?)"
+],
+"nz": 29,
+"b": 355
+},
+{
+"id": "L_3aHusonaY_60",
+"r": 442,
+"o": 460,
+"ar": "حُسْنَى",
+"tr": "husnâ",
+"m": "en güzel; en güzel sonuç",
+"x": "لَهُ الْأَسْمَاءُ الْحُسْنَى en güzel isimler O’nundur · Esmâ-i Hüsnâ bu sözden gelir · Kökü ح س ن; حَسَنَة iyilik",
+"n": 17,
+"k": "isim",
+"kok": "ح س ن",
+"f": [
+"اَلْحُسْنَىٰ"
+],
+"fo": [
+"el-husnâ"
+],
+"fm": [
+"en güzel (olanı)"
+],
+"nz": 32
+},
+{
+"id": "L_3am_7euhotaduwn",
+"r": 443,
+"o": 508,
+"ar": "مُهْتَدُونْ",
+"tr": "mühtedûn",
+"m": "doğru yolda olanlar",
+"x": "وَهُمْ مُهْتَدُونَ onlar doğru yoldadırlar · وَهُوَ أَعْلَمُ بِالْمُهْتَدِينَ O, doğru yolda olanları daha iyi bilir · Kökü ه د ي; اِهْتَدَى doğru yolu buldu",
+"n": 17,
+"k": "isim",
+"kok": "ه د ي",
+"f": [
+"مُهْتَدُونَ",
+"بِالْمُهْتَدِينَ",
+"مُهْتَدِينَ"
+],
+"fo": [
+"mühtedûne",
+"bil-mühtedîne",
+"mühtedîne"
+],
+"fm": [
+"doğru yoldadırlar",
+"doğru yolda olanları",
+"doğru yolu bulanlar (olarak)"
+],
+"nz": 36
+},
+{
+"id": "V_3agrq_3aIV",
+"r": 444,
+"o": 554,
+"ar": "أَغْرَقَ",
+"tr": "ağraka",
+"m": "boğmak (suda)",
+"x": "وَإِنْ نَشَأْ نُغْرِقْهُمْ dilesek onları boğarız · وَأَغْرَقْنَا آلَ فِرْعَوْنَ Firavun ailesini boğduk",
+"n": 17,
+"k": "fiil",
+"kok": "غ ر ق",
+"f": [
+"أَغْرَقْنَا",
+"فَأَغْرَقْنَٰهُمْ"
+],
+"fo": [
+"ağraknâ",
+"fe’ağraknâhüm"
+],
+"fm": [
+"boğduk",
+"onları boğduk"
+],
+"nz": 40,
+"b": 355
+},
+{
+"id": "L_3amawolaY_60",
+"r": 445,
+"o": 475,
+"ar": "مَوْلَى",
+"tr": "mevlâ",
+"m": "sahip, yardımcı, dost",
+"x": "أَنْتَ مَوْلَانَا sen bizim Mevlâmızsın · نِعْمَ الْمَوْلَى وَنِعْمَ النَّصِيرُ ne güzel sahip, ne güzel yardımcı · Kökü و ل ي; وَلِيّ dost",
+"n": 16,
+"k": "isim",
+"kok": "و ل ي",
+"f": [
+"مَوْلَىٰكُمْ"
+],
+"fo": [
+"mevlâküm"
+],
+"fm": [
+"Mevlânız, sahibiniz"
+],
+"nz": 33
+},
+{
+"id": "V_3anhy_3aVIII",
+"r": 446,
+"o": 499,
+"ar": "اِنْتَهَى",
+"tr": "intehâ",
+"m": "vazgeçmek, son vermek",
+"x": "لَئِنْ لَمْ تَنْتَهُوا eğer vazgeçmezseniz · فَإِنِ انْتَهَوْا eğer vazgeçerlerse · Kökü ن ه ي; نَهَى yasakladı",
+"n": 16,
+"k": "fiil",
+"kok": "ن ه ي",
+"f": [
+"اِنْتَهَوْا۟",
+"تَنْتَهِ"
+],
+"fo": [
+"intehev",
+"tentehi"
+],
+"fm": [
+"vazgeçtiler; vazgeçerlerse",
+"vazgeç(mezsen)"
+],
+"nz": 35,
+"b": 357
+},
+{
+"id": "V_3anbt_3aIV",
+"r": 447,
+"o": 533,
+"ar": "أَنْبَتَ",
+"tr": "enbete",
+"m": "bitirmek, yetiştirmek (bitki)",
+"x": "مِمَّا تُنْبِتُ الْأَرْضُ yerin bitirdiklerinden · فَأَنْبَتْنَا فِيهَا حَبًّا orada taneler bitirdik · Kökü ن ب ت; نَبَاتْ bitki",
+"n": 16,
+"k": "fiil",
+"kok": "ن ب ت",
+"f": [
+"فَأَنْبَتْنَا",
+"وَأَنْبَتْنَا"
+],
+"fo": [
+"fe’enbetnâ",
+"ve enbetnâ"
+],
+"fm": [
+"derken bitirdik",
+"ve bitirdik"
+],
+"nz": 38,
+"b": 355
+},
+{
+"id": "L_3aSabor",
+"r": 448,
+"o": 385,
+"ar": "صَبْرْ",
+"tr": "sabr",
+"m": "sabır",
+"x": "وَتَوَاصَوْا بِالصَّبْرِ birbirlerine sabrı tavsiye ettiler · رَبَّنَا أَفْرِغْ عَلَيْنَا صَبْرًا Rabbimiz, üzerimize sabır yağdır · Kökü ص ب ر; صَبَرَ sabretti",
+"n": 15,
+"k": "isim",
+"kok": "ص ب ر",
+"f": [
+"صَبْرًا",
+"بِالصَّبْرِ"
+],
+"fo": [
+"sabran",
+"bis-sabri"
+],
+"fm": [
+"bir sabır",
+"sabırla; sabrı"
+],
+"nz": 22
+},
+{
+"id": "L_3atanziyl",
+"r": 449,
+"o": 390,
+"ar": "تَنْزِيلْ",
+"tr": "tenzîl",
+"m": "indirme; indirilmiş (kitap)",
+"x": "تَنْزِيلَ الْعَزِيزِ الرَّحِيمِ (Kur’an) üstün ve merhametli Allah’ın indirmesidir · تَنْزِيلُ الْكِتَابِ لَا رَيْبَ فِيهِ Kitabın indirilişi, onda şüphe yoktur · Kökü ن ز ل; نَزَّلَ indirdi",
+"n": 15,
+"k": "isim",
+"kok": "ن ز ل",
+"f": [
+"تَنْزِيلُ",
+"تَنْزِيلًا"
+],
+"fo": [
+"tenzîlü",
+"tenzîlen"
+],
+"fm": [
+"indirilişi (…’ın)",
+"indirerek, bölüm bölüm"
+],
+"nz": 24
+},
+{
+"id": "L_3amusorif",
+"r": 450,
+"o": 503,
+"ar": "مُسْرِفْ",
+"tr": "müsrif",
+"m": "aşırı giden, israf eden",
+"x": "بَلْ أَنْتُمْ قَوْمٌ مُسْرِفُونَ hayır, siz aşırı giden bir kavimsiniz · إِنَّهُ لَا يُحِبُّ الْمُسْرِفِينَ O, israf edenleri sevmez · Kökü س ر ف; israf bu köktendir",
+"n": 15,
+"k": "isim",
+"kok": "س ر ف",
+"f": [
+"اَلْمُسْرِفِينَ"
+],
+"fo": [
+"el-müsrifîne"
+],
+"fm": [
+"aşırı gidenler(i), israf edenler(i)"
+],
+"nz": 35
+},
+{
+"id": "V_3aqdr_3aII",
+"r": 451,
+"o": 540,
+"ar": "قَدَّرَ",
+"tr": "kaddera",
+"m": "ölçüyle belirlemek, takdir etmek",
+"x": "وَالْقَمَرَ قَدَّرْنَاهُ مَنَازِلَ aya konaklar belirledik · وَخَلَقَ كُلَّ شَيْءٍ فَقَدَّرَهُ تَقْدِيرًا her şeyi yaratıp ona bir ölçü verdi",
+"n": 15,
+"k": "fiil",
+"kok": "ق د ر",
+"f": [
+"قَدَّرَ"
+],
+"fo": [
+"kaddera"
+],
+"fm": [
+"ölçüp belirledi, takdir etti"
+],
+"nz": 39,
+"b": 353
+},
+{
+"id": "V_3aSdq_3aI",
+"r": 452,
+"o": 569,
+"ar": "صَدَقَ",
+"tr": "sadaka",
+"m": "doğru söylemek, sözünde durmak",
+"x": "وَصَدَقَ الْمُرْسَلُونَ peygamberler doğru söylemiş · رِجَالٌ صَدَقُوا مَا عَاهَدُوا اللَّهَ عَلَيْهِ Allah’a verdikleri sözde duran adamlar · Kökü ص د ق; صَادِقْ doğru sözlü",
+"n": 15,
+"k": "fiil",
+"kok": "ص د ق",
+"f": [
+"صَدَقُوا۟"
+],
+"fo": [
+"sadakû"
+],
+"fm": [
+"doğru söylediler; sözlerinde durdular"
+],
+"nz": 41
+},
+{
+"id": "L_3arijol",
+"r": 453,
+"o": 586,
+"ar": "رِجْلْ",
+"tr": "ricl",
+"m": "ayak",
+"x": "وَتَشْهَدُ أَرْجُلُهُمْ ayakları şahitlik eder · وَأَرْجُلَكُمْ إِلَى الْكَعْبَيْنِ ayaklarınızı da topuklara kadar (yıkayın) · Çoğulu أَرْجُلْ · Dikkat: رَجُلْ adam",
+"n": 15,
+"k": "isim",
+"kok": "ر ج ل",
+"f": [
+"وَأَرْجُلَكُمْ"
+],
+"fo": [
+"ve ercüleküm"
+],
+"fm": [
+"ve ayaklarınızı"
+],
+"nz": 43
+},
+{
+"id": "V_3aHll_3aI",
+"r": 454,
+"o": 396,
+"ar": "حَلَّ",
+"tr": "halle",
+"m": "çözmek; helal olmak; inmek",
+"x": "وَاحْلُلْ عُقْدَةً مِنْ لِسَانِي dilimden düğümü çöz · لَا يَحِلُّ لَكُمْ size helal olmaz · Kökü ح ل ل; حَلَالْ helal",
+"n": 14,
+"k": "fiil",
+"kok": "ح ل ل",
+"f": [
+"يَحِلُّ"
+],
+"fo": [
+"yehillü"
+],
+"fm": [
+"helal olur"
+],
+"nz": 25
+},
+{
+"id": "L_3a_3ealof",
+"r": 455,
+"o": 425,
+"ar": "أَلْفْ",
+"tr": "elf",
+"m": "bin",
+"x": "خَيْرٌ مِنْ أَلْفِ شَهْرٍ bin aydan hayırlıdır · أَلْفَ سَنَةٍ bin yıl · Çoğulu أُلُوفْ binler",
+"n": 14,
+"k": "isim",
+"kok": "أ ل ف",
+"f": [
+"أَلْفَ"
+],
+"fo": [
+"elfe"
+],
+"fm": [
+"bin"
+],
+"nz": 29
+},
+{
+"id": "L_3aZahor",
+"r": 456,
+"o": 444,
+"ar": "ظَهْرْ",
+"tr": "zahr",
+"m": "sırt, bel",
+"x": "اَلَّذِي أَنْقَضَ ظَهْرَكَ belini büken · Çoğulu ظُهُورْ: وَرَاءَ ظُهُورِهِمْ arkalarına (atıp)",
+"n": 14,
+"k": "isim",
+"kok": "ظ ه ر",
+"f": [
+"ظُهُورِهِمْ"
+],
+"fo": [
+"zuhûrihim"
+],
+"fm": [
+"sırtları(nın)"
+],
+"nz": 31
+},
+{
+"id": "L_3a_3eavar",
+"r": 457,
+"o": 490,
+"ar": "أَثَرْ",
+"tr": "eser",
+"m": "iz, eser",
+"x": "مَا قَدَّمُوا وَآثَارَهُمْ yaptıklarını ve (geride bıraktıkları) izlerini · Çoğulu آثَارْ: فَهُمْ عَلَى آثَارِهِمْ يُهْرَعُونَ onların izinden koşuyorlar",
+"n": 14,
+"k": "isim",
+"kok": "أ ث ر",
+"f": [
+"ءَاثَٰرِهِمْ"
+],
+"fo": [
+"âsârihim"
+],
+"fm": [
+"izleri(nin)"
+],
+"nz": 34
+},
+{
+"id": "L_3amadiynap",
+"r": 458,
+"o": 505,
+"ar": "مَدِينَة",
+"tr": "medîne",
+"m": "şehir",
+"x": "مِنْ أَقْصَى الْمَدِينَةِ şehrin en uzak ucundan · Çoğulu مَدَائِنْ · Medine şehrinin adı da budur: وَمِنْ أَهْلِ الْمَدِينَةِ Medine halkından",
+"n": 14,
+"k": "isim",
+"kok": "م د ن",
+"f": [
+"اَلْمَدِينَةِ"
+],
+"fo": [
+"el-medîneti"
+],
+"fm": [
+"şehir(in); Medine(nin)"
+],
+"nz": 36
+},
+{
+"id": "L_3alayot",
+"r": 459,
+"o": 514,
+"ar": "لَيْتَ",
+"tr": "leyte",
+"m": "keşke",
+"x": "يَا لَيْتَ قَوْمِي يَعْلَمُونَ keşke kavmim bilseydi! · يَا لَيْتَنِي كُنْتُ تُرَابًا keşke toprak olsaydım!",
+"n": 14,
+"k": "harf",
+"kok": "",
+"f": [
+"يَٰلَيْتَنِى",
+"يَٰلَيْتَ"
+],
+"fo": [
+"yâ leytenî",
+"yâ leyte"
+],
+"fm": [
+"keşke ben",
+"keşke"
+],
+"nz": 37
+},
+{
+"id": "L_3aZil_7e",
+"r": 460,
+"o": 572,
+"ar": "ظِلّ",
+"tr": "zıll",
+"m": "gölge",
+"x": "فِي ظِلَالٍ gölgeliklerde · وَظِلٍّ مَمْدُودٍ yayılmış gölge · Çoğulu ظِلَالْ",
+"n": 14,
+"k": "isim",
+"kok": "ظ ل ل",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 42
+},
+{
+"id": "L_3aqaAdir",
+"r": 461,
+"o": 613,
+"ar": "قَادِرْ",
+"tr": "kâdir",
+"m": "gücü yeten",
+"x": "بِقَادِرٍ عَلَى أَنْ يَخْلُقَ مِثْلَهُمْ onların benzerini yaratmaya gücü yeten · بَلَى قَادِرِينَ evet, gücümüz yeter · Kökü ق د ر; قَدِيرْ her şeye gücü yeten",
+"n": 14,
+"k": "isim",
+"kok": "ق د ر",
+"f": [
+"لَقَٰدِرُونَ"
+],
+"fo": [
+"lekâdirûne"
+],
+"fm": [
+"elbette gücümüz yeter"
+],
+"nz": 45
+},
+{
+"id": "V_3awSf_3aI",
+"r": 462,
+"o": 387,
+"ar": "وَصَفَ",
+"tr": "vasafe",
+"m": "nitelemek, (yalan yere) yakıştırmak",
+"x": "سُبْحَانَ رَبِّكَ رَبِّ الْعِزَّةِ عَمَّا يَصِفُونَ izzet sahibi Rabbin, onların yakıştırdıklarından uzaktır · وَلَكُمُ الْوَيْلُ مِمَّا تَصِفُونَ (Allah’a) yakıştırdıklarınızdan dolayı vay halinize · Şimdiki zamanda baştaki و düşer: يَصِفُونَ yakıştırırlar",
+"n": 13,
+"k": "fiil",
+"kok": "و ص ف",
+"f": [
+"يَصِفُونَ",
+"تَصِفُونَ"
+],
+"fo": [
+"yesıfûne",
+"tesıfûne"
+],
+"fm": [
+"yakıştırırlar, nitelerler",
+"yakıştırırsınız"
+],
+"nz": 23
+},
+{
+"id": "L_3a_7bvonayon",
+"r": 463,
+"o": 492,
+"ar": "اِثْنَانْ",
+"tr": "isnân",
+"m": "iki",
+"x": "إِذْ أَرْسَلْنَا إِلَيْهِمُ اثْنَيْنِ onlara iki (elçi) göndermiştik · اِثْنَا عَشَرَ شَهْرًا on iki ay · Dişili اِثْنَتَانْ",
+"n": 13,
+"k": "isim",
+"kok": "ث ن ي",
+"f": [
+"اِثْنَيْنِ"
+],
+"fo": [
+"isneyni"
+],
+"fm": [
+"iki"
+],
+"nz": 35
+},
+{
+"id": "L_3abala_60g",
+"r": 464,
+"o": 497,
+"ar": "بَلَاغْ",
+"tr": "belâğ",
+"m": "tebliğ, duyurma",
+"x": "وَمَا عَلَيْنَا إِلَّا الْبَلَاغُ الْمُبِينُ bize düşen ancak apaçık tebliğdir · فَإِنَّمَا عَلَيْكَ الْبَلَاغُ sana düşen yalnızca tebliğdir · Kökü ب ل غ (ulaşmak); tebliğ bu köktendir",
+"n": 13,
+"k": "isim",
+"kok": "ب ل غ",
+"f": [
+"اَلْبَلَٰغُ"
+],
+"fo": [
+"el-belâğu"
+],
+"fm": [
+"tebliğ"
+],
+"nz": 35
+},
+{
+"id": "L_3aD_7eur_7e",
+"r": 465,
+"o": 510,
+"ar": "ضُرّ",
+"tr": "durr",
+"m": "zarar, sıkıntı",
+"x": "إِنْ يُرِدْنِ الرَّحْمٰنُ بِضُرٍّ Rahmân bana bir zarar dilerse · أَنِّي مَسَّنِيَ الضُّرُّ bana dert dokundu (Eyyûb’un duası)",
+"n": 13,
+"k": "isim",
+"kok": "ض ر ر",
+"f": [
+"اَلضُّرُّ",
+"بِضُرٍّ"
+],
+"fo": [
+"ed-durru",
+"bidurrin"
+],
+"fm": [
+"zarar, dert",
+"bir zararla"
+],
+"nz": 36
+},
+{
+"id": "L_3a_24afa_60Eap",
+"r": 466,
+"o": 511,
+"ar": "شَفَاعَة",
+"tr": "şefâat",
+"m": "şefaat, aracılık",
+"x": "لَا تُغْنِ عَنِّي شَفَاعَتُهُمْ شَيْئًا onların şefaati bana hiçbir fayda vermez · وَلَا يُقْبَلُ مِنْهَا شَفَاعَةٌ ondan hiçbir şefaat kabul edilmez · Kökü ش ف ع; شَفَعَ şefaat etti",
+"n": 13,
+"k": "isim",
+"kok": "ش ف ع",
+"f": [
+"شَفَٰعَةٌ",
+"اَلشَّفَٰعَةُ"
+],
+"fo": [
+"şefâ’atün",
+"eş-şefâ’atü"
+],
+"fm": [
+"bir şefaat",
+"şefaat"
+],
+"nz": 36
+},
+{
+"id": "L_3aSayoHap",
+"r": 467,
+"o": 518,
+"ar": "صَيْحَة",
+"tr": "sayha",
+"m": "korkunç ses, çığlık",
+"x": "إِنْ كَانَتْ إِلَّا صَيْحَةً وَاحِدَةً sadece tek bir çığlık oldu · فَأَخَذَتْهُمُ الصَّيْحَةُ onları o korkunç ses yakaladı",
+"n": 13,
+"k": "isim",
+"kok": "ص ي ح",
+"f": [
+"اَلصَّيْحَةُ",
+"صَيْحَةً"
+],
+"fo": [
+"es-sayhatü",
+"sayhaten"
+],
+"fm": [
+"korkunç ses",
+"korkunç bir ses, bir çığlık"
+],
+"nz": 37
+},
+{
+"id": "L_3a_3cimaAm",
+"r": 468,
+"o": 373,
+"ar": "إِمَامْ",
+"tr": "imâm",
+"m": "önder; kitap (kayıt)",
+"x": "وَاجْعَلْنَا لِلْمُتَّقِينَ إِمَامًا bizi takva sahiplerine önder kıl · فِي إِمَامٍ مُبِينٍ apaçık bir kitapta (Yâsîn 12) · Çoğulu أَئِمَّة önderler",
+"n": 12,
+"k": "isim",
+"kok": "أ م م",
+"f": [
+"إِمَامًا",
+"أَئِمَّةً"
+],
+"fo": [
+"imâmen",
+"eimmeten"
+],
+"fm": [
+"bir önder",
+"önderler"
+],
+"nz": 19
+},
+{
+"id": "L_3awizor",
+"r": 469,
+"o": 442,
+"ar": "وِزْرْ",
+"tr": "vizr",
+"m": "ağır yük; günah",
+"x": "وَوَضَعْنَا عَنْكَ وِزْرَكَ ağır yükünü senden indirdik · وَلَا تَزِرُ وَازِرَةٌ وِزْرَ أُخْرَى hiçbir günahkâr başkasının günah yükünü taşımaz · vezir (yük taşıyan) bu köktendir",
+"n": 12,
+"k": "isim",
+"kok": "و ز ر",
+"f": [
+"وِزْرَ"
+],
+"fo": [
+"vizra"
+],
+"fm": [
+"(günah) yükü (…’ın)"
+],
+"nz": 31
+},
+{
+"id": "L_3axa_60liq",
+"r": 470,
+"o": 457,
+"ar": "خَالِقْ",
+"tr": "hâlik",
+"m": "yaratan",
+"x": "هُوَ اللَّهُ الْخَالِقُ O, yaratan Allah’tır · خَالِقُ كُلِّ شَيْءٍ her şeyin yaratıcısı · Kökü خ ل ق; خَلَقَ yarattı",
+"n": 12,
+"k": "isim",
+"kok": "خ ل ق",
+"f": [
+"خَٰلِقُ"
+],
+"fo": [
+"hâliku"
+],
+"fm": [
+"yaratıcısı (…’ın)"
+],
+"nz": 32
+},
+{
+"id": "L_3a_3eafowa_60h",
+"r": 471,
+"o": 583,
+"ar": "أَفْوَاهْ",
+"tr": "efvâh",
+"m": "ağızlar",
+"x": "نَخْتِمُ عَلَى أَفْوَاهِهِمْ ağızlarını mühürleriz · يَقُولُونَ بِأَفْوَاهِهِمْ مَا لَيْسَ فِي قُلُوبِهِمْ kalplerinde olmayanı ağızlarıyla söylerler · Tekili فَمْ",
+"n": 12,
+"k": "isim",
+"kok": "ف و ه",
+"f": [
+"بِأَفْوَٰهِهِمْ",
+"أَفْوَٰهِهِمْ"
+],
+"fo": [
+"bi’efvâhihim",
+"efvâhihim"
+],
+"fm": [
+"ağızlarıyla",
+"ağızları(na)"
+],
+"nz": 43
+},
+{
+"id": "V_3aEln_3aIV",
+"r": 472,
+"o": 604,
+"ar": "أَعْلَنَ",
+"tr": "a’lene",
+"m": "açığa vurmak",
+"x": "مَا يُسِرُّونَ وَمَا يُعْلِنُونَ gizlediklerini ve açığa vurduklarını · Karşıtı أَسَرَّ gizledi · Kökü ع ل ن; ilan bu köktendir",
+"n": 12,
+"k": "fiil",
+"kok": "ع ل ن",
+"f": [
+"يُعْلِنُونَ",
+"تُعْلِنُونَ"
+],
+"fo": [
+"yu’linûne",
+"tu’linûne"
+],
+"fm": [
+"açığa vururlar",
+"açığa vurursunuz"
+],
+"nz": 44,
+"b": 355
+},
+{
+"id": "L_3an_7euTofap",
+"r": 473,
+"o": 605,
+"ar": "نُطْفَة",
+"tr": "nutfe",
+"m": "nutfe, (yaratılışın başındaki) az bir su",
+"x": "أَنَّا خَلَقْنَاهُ مِنْ نُطْفَةٍ onu bir nutfeden yarattığımızı · خَلَقَ الْإِنْسَانَ مِنْ نُطْفَةٍ insanı bir nutfeden yarattı",
+"n": 12,
+"k": "isim",
+"kok": "ن ط ف",
+"f": [
+"نُطْفَةٍ"
+],
+"fo": [
+"nutfetin"
+],
+"fm": [
+"bir nutfe(den)"
+],
+"nz": 45
+},
+{
+"id": "L_3amajonuwn",
+"r": 474,
+"o": 380,
+"ar": "مَجْنُونْ",
+"tr": "mecnûn",
+"m": "deli",
+"x": "وَيَقُولُونَ إِنَّهُ لَمَجْنُونٌ “o mutlaka delidir” diyorlar · Kökü ج ن ن (örtmek, gizlemek): جَنَّة cennet ve جِنّ cin de bu köktendir",
+"n": 11,
+"k": "isim",
+"kok": "ج ن ن",
+"f": [
+"لَمَجْنُونٌ",
+"مَجْنُونٌ"
+],
+"fo": [
+"lemecnûnün",
+"mecnûnün"
+],
+"fm": [
+"mutlaka bir deli(dir)",
+"bir deli"
+],
+"nz": 21
+},
+{
+"id": "V_3aysr_3aII",
+"r": 475,
+"o": 395,
+"ar": "يَسَّرَ",
+"tr": "yessera",
+"m": "kolaylaştırmak",
+"x": "وَيَسِّرْ لِي أَمْرِي işimi bana kolaylaştır · وَلَقَدْ يَسَّرْنَا الْقُرْآنَ لِلذِّكْرِ andolsun, Kur’an’ı öğüt almak için kolaylaştırdık · Kökü ي س ر; يُسْرْ kolaylık",
+"n": 11,
+"k": "fiil",
+"kok": "ي س ر",
+"f": [
+"يَسَّرْنَا"
+],
+"fo": [
+"yessernâ"
+],
+"fm": [
+"kolaylaştırdık"
+],
+"nz": 25,
+"b": 353
+},
+{
+"id": "L_3aEiz_7eap",
+"r": 476,
+"o": 386,
+"ar": "عِزَّة",
+"tr": "izzet",
+"m": "izzet, güç, üstünlük",
+"x": "رَبِّ الْعِزَّةِ izzet (güç) sahibi Rab · فَإِنَّ الْعِزَّةَ لِلَّهِ جَمِيعًا izzet bütünüyle Allah’ındır · Kökü ع ز ز; عَزِيزْ üstün, güçlü",
+"n": 11,
+"k": "isim",
+"kok": "ع ز ز",
+"f": [
+"اَلْعِزَّةَ"
+],
+"fo": [
+"el-izzete"
+],
+"fm": [
+"izzet(i), güç"
+],
+"nz": 23
+},
+{
+"id": "L_3ara_27uwf",
+"r": 477,
+"o": 401,
+"ar": "رَءُوفْ",
+"tr": "raûf",
+"m": "çok şefkatli",
+"x": "بِالْمُؤْمِنِينَ رَءُوفٌ رَحِيمٌ müminlere karşı çok şefkatli, çok merhametli · إِنَّ اللَّهَ بِالنَّاسِ لَرَءُوفٌ رَحِيمٌ Allah insanlara karşı çok şefkatli, çok merhametlidir · er-Raûf: Allah’ın adı",
+"n": 11,
+"k": "isim",
+"kok": "ر أ ف",
+"f": [
+"لَرَءُوفٌ",
+"رَءُوفٌ"
+],
+"fo": [
+"leraûfün",
+"raûfün"
+],
+"fm": [
+"elbette çok şefkatli(dir)",
+"çok şefkatli(dir)"
+],
+"nz": 26
+},
+{
+"id": "L_3aHasob",
+"r": 478,
+"o": 403,
+"ar": "حَسْبْ",
+"tr": "hasb",
+"m": "yeter, yeterli",
+"x": "فَقُلْ حَسْبِيَ اللَّهُ de ki: Allah bana yeter · حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ Allah bize yeter, O ne güzel vekildir",
+"n": 11,
+"k": "isim",
+"kok": "ح س ب",
+"f": [
+"حَسْبُنَا"
+],
+"fo": [
+"hasbünâ"
+],
+"fm": [
+"bize yeter"
+],
+"nz": 26
+},
+{
+"id": "V_3anzE_3aI",
+"r": 479,
+"o": 407,
+"ar": "نَزَعَ",
+"tr": "neze’a",
+"m": "çekip almak, söküp çıkarmak",
+"x": "وَتَنْزِعُ الْمُلْكَ مِمَّنْ تَشَاءُ mülkü dilediğinden çekip alırsın · وَنَزَعْنَا مَا فِي صُدُورِهِمْ مِنْ غِلٍّ gönüllerindeki kini söküp çıkardık",
+"n": 11,
+"k": "fiil",
+"kok": "ن ز ع",
+"f": [
+"وَنَزَعْنَا"
+],
+"fo": [
+"ve neza’nâ"
+],
+"fm": [
+"ve söküp çıkardık"
+],
+"nz": 27
+},
+{
+"id": "L_3aEinab",
+"r": 480,
+"o": 529,
+"ar": "عِنَبْ",
+"tr": "ineb",
+"m": "üzüm",
+"x": "مِنْ نَخِيلٍ وَأَعْنَابٍ hurmalıklardan ve üzüm bağlarından · Çoğulu أَعْنَابْ",
+"n": 11,
+"k": "isim",
+"kok": "ع ن ب",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 38
+},
+{
+"id": "L_3afa_60kihap",
+"r": 481,
+"o": 575,
+"ar": "فَاكِهَة",
+"tr": "fâkihe",
+"m": "meyve",
+"x": "لَهُمْ فِيهَا فَاكِهَةٌ orada onlar için meyve vardır · وَفَاكِهَةٍ كَثِيرَةٍ bol meyve · Çoğulu فَوَاكِهْ",
+"n": 11,
+"k": "isim",
+"kok": "ف ك ه",
+"f": [
+"فَٰكِهَةٌ"
+],
+"fo": [
+"fâkihetün"
+],
+"fm": [
+"meyve"
+],
+"nz": 42
+},
+{
+"id": "L_3am_7euqiym",
+"r": 482,
+"o": 368,
+"ar": "مُقِيمْ",
+"tr": "mukîm",
+"m": "dosdoğru kılan; kalıcı",
+"x": "رَبِّ اجْعَلْنِي مُقِيمَ الصَّلَاةِ Rabbim, beni namazı dosdoğru kılan yap · عَذَابٌ مُقِيمٌ kalıcı bir azap · Kökü ق و م; أَقَامَ dosdoğru kıldı",
+"n": 10,
+"k": "isim",
+"kok": "ق و م",
+"f": [
+"مُقِيمٌ"
+],
+"fo": [
+"mukîmün"
+],
+"fm": [
+"kalıcı"
+],
+"nz": 18
+},
+{
+"id": "V_3awlj_3aIV",
+"r": 483,
+"o": 411,
+"ar": "أَوْلَجَ",
+"tr": "evlece",
+"m": "sokmak, içine geçirmek",
+"x": "تُولِجُ اللَّيْلَ فِي النَّهَارِ وَتُولِجُ النَّهَارَ فِي اللَّيْلِ geceyi gündüze, gündüzü geceye geçirirsin · Kökü و ل ج (girmek); şimdiki zamanda و uzatma harfi olur: يُولِجُ",
+"n": 10,
+"k": "fiil",
+"kok": "و ل ج",
+"f": [
+"يُولِجُ"
+],
+"fo": [
+"yûlicü"
+],
+"fm": [
+"sokar, geçirir"
+],
+"nz": 27,
+"b": 355
+},
+{
+"id": "V_3aHSy_3aIV",
+"r": 484,
+"o": 491,
+"ar": "أَحْصَى",
+"tr": "ahsâ",
+"m": "tek tek saymak, kaydetmek",
+"x": "وَكُلَّ شَيْءٍ أَحْصَيْنَاهُ فِي إِمَامٍ مُبِينٍ her şeyi apaçık bir kitapta tek tek kaydettik · وَإِنْ تَعُدُّوا نِعْمَتَ اللَّهِ لَا تُحْصُوهَا Allah’ın nimetini saymaya kalksanız sayamazsınız",
+"n": 10,
+"k": "fiil",
+"kok": "ح ص ي",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 34,
+"b": 355
+},
+{
+"id": "V_3afTr_3aI",
+"r": 485,
+"o": 509,
+"ar": "فَطَرَ",
+"tr": "fatara",
+"m": "yoktan yaratmak",
+"x": "وَمَا لِيَ لَا أَعْبُدُ الَّذِي فَطَرَنِي beni yaratana neden kulluk etmeyeyim? · فَاطِرِ السَّمَاوَاتِ وَالْأَرْضِ gökleri ve yeri yoktan yaratan · fıtrat bu köktendir",
+"n": 10,
+"k": "fiil",
+"kok": "ف ط ر",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 36
+},
+{
+"id": "L_3am_7euHoDar",
+"r": 486,
+"o": 526,
+"ar": "مُحْضَرْ",
+"tr": "muhdar",
+"m": "hazır edilmiş, getirilmiş",
+"x": "جَمِيعٌ لَدَيْنَا مُحْضَرُونَ hepsi huzurumuza getirilmiş olacaklar · Kökü ح ض ر (hazır olmak)",
+"n": 10,
+"k": "isim",
+"kok": "ح ض ر",
+"f": [
+"مُحْضَرُونَ"
+],
+"fo": [
+"muhdarûne"
+],
+"fm": [
+"getirilmiş olacaklar, hazır edilecekler"
+],
+"nz": 37
+},
+{
+"id": "L_3amusotaqar_7e",
+"r": 487,
+"o": 537,
+"ar": "مُسْتَقَرّ",
+"tr": "müstakarr",
+"m": "durak; kalınacak yer",
+"x": "تَجْرِي لِمُسْتَقَرٍّ لَهَا kendi durağına doğru akıp gider · وَلَكُمْ فِي الْأَرْضِ مُسْتَقَرٌّ yeryüzünde sizin için bir kalma yeri vardır · Kökü ق ر ر (durmak, yerleşmek)",
+"n": 10,
+"k": "isim",
+"kok": "ق ر ر",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 39
+},
+{
+"id": "L_3aS_7euwr",
+"r": 488,
+"o": 565,
+"ar": "صُورْ",
+"tr": "sûr",
+"m": "sur (kıyamette üflenecek boru)",
+"x": "وَنُفِخَ فِي الصُّورِ sura üflendi · Dikkat: صُورَة şekil",
+"n": 10,
+"k": "isim",
+"kok": "ص و ر",
+"f": [
+"اَلصُّورِ"
+],
+"fo": [
+"es-sûri"
+],
+"fm": [
+"sur(a)"
+],
+"nz": 41
+},
+{
+"id": "V_3aqbl_3aV",
+"r": 489,
+"o": 366,
+"ar": "تَقَبَّلَ",
+"tr": "tekabbele",
+"m": "kabul etmek (razı olarak)",
+"x": "رَبَّنَا تَقَبَّلْ مِنَّا Rabbimiz, bizden kabul et · رَبَّنَا وَتَقَبَّلْ دُعَاءِ Rabbimiz, duamı kabul et · فَتُقُبِّلَ مِنْ أَحَدِهِمَا birinden (kurbanı) kabul edildi",
+"n": 9,
+"k": "fiil",
+"kok": "ق ب ل",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 17,
+"b": 356
+},
+{
+"id": "L_3ajab_7eaAr",
+"r": 490,
+"o": 455,
+"ar": "جَبَّارْ",
+"tr": "cebbâr",
+"m": "iradesini her şeye geçiren; (insan için) zorba",
+"x": "اَلْعَزِيزُ الْجَبَّارُ güçlü, iradesini her şeye geçiren (Allah’ın adları) · وَخَابَ كُلُّ جَبَّارٍ عَنِيدٍ her inatçı zorba hüsrana uğradı",
+"n": 9,
+"k": "isim",
+"kok": "ج ب ر",
+"f": [
+"جَبَّارٍ",
+"جَبَّارًا"
+],
+"fo": [
+"cebbârin",
+"cebbâran"
+],
+"fm": [
+"zorba",
+"zorba (olarak)"
+],
+"nz": 32
+},
+{
+"id": "V_3afrq_3aII",
+"r": 491,
+"o": 461,
+"ar": "فَرَّقَ",
+"tr": "ferraka",
+"m": "ayırmak, ayrım yapmak",
+"x": "لَا نُفَرِّقُ بَيْنَ أَحَدٍ مِنْ رُسُلِهِ peygamberlerinden hiçbiri arasında ayrım yapmayız · Kökü ف ر ق; فُرْقَانْ (hakla batılı) ayıran",
+"n": 9,
+"k": "fiil",
+"kok": "ف ر ق",
+"f": [
+"نُفَرِّقُ"
+],
+"fo": [
+"nüferriku"
+],
+"fm": [
+"ayrım yap(mayız)"
+],
+"nz": 33,
+"b": 353
+},
+{
+"id": "V_3aAx_2a_3aIII",
+"r": 492,
+"o": 467,
+"ar": "آخَذَ",
+"tr": "âhaze",
+"m": "sorumlu tutmak, hesaba çekmek",
+"x": "رَبَّنَا لَا تُؤَاخِذْنَا إِنْ نَسِينَا أَوْ أَخْطَأْنَا Rabbimiz, unutur ya da yanılırsak bizi sorumlu tutma · لَا يُؤَاخِذُكُمُ اللَّهُ بِاللَّغْوِ فِي أَيْمَانِكُمْ Allah sizi rastgele yeminlerinizden sorumlu tutmaz · Kökü أ خ ذ; أَخَذَ aldı, yakaladı",
+"n": 9,
+"k": "fiil",
+"kok": "أ خ ذ",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 33,
+"b": 354
+},
+{
+"id": "L_3aEunuq",
+"r": 493,
+"o": 476,
+"ar": "عُنُقْ",
+"tr": "unuk",
+"m": "boyun",
+"x": "إِنَّا جَعَلْنَا فِي أَعْنَاقِهِمْ أَغْلَالًا boyunlarına demir halkalar geçirdik · Çoğulu أَعْنَاقْ",
+"n": 9,
+"k": "isim",
+"kok": "ع ن ق",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 34
+},
+{
+"id": "L_3agil_7e",
+"r": 494,
+"o": 477,
+"ar": "أَغْلَالْ",
+"tr": "ağlâl",
+"m": "boyun halkaları, zincirler; kin",
+"x": "فِي أَعْنَاقِهِمْ أَغْلَالًا boyunlarına demir halkalar · Tekili غُلّ · Esreli غِلّ ise kin demektir: وَلَا تَجْعَلْ فِي قُلُوبِنَا غِلًّا kalplerimizde (müminlere karşı) kin bırakma",
+"n": 9,
+"k": "isim",
+"kok": "غ ل ل",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 34
+},
+{
+"id": "V_3arkb_3aI",
+"r": 495,
+"o": 553,
+"ar": "رَكِبَ",
+"tr": "rakibe",
+"m": "binmek",
+"x": "مِنْ مِثْلِهِ مَا يَرْكَبُونَ onun benzerinden binecekleri şeyler · فَإِذَا رَكِبُوا فِي الْفُلْكِ gemiye bindiklerinde · Kökü ر ك ب; رَكُوبْ binek",
+"n": 9,
+"k": "fiil",
+"kok": "ر ك ب",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 40
+},
+{
+"id": "L_3amataY_60",
+"r": 496,
+"o": 559,
+"ar": "مَتَى",
+"tr": "metâ",
+"m": "ne zaman?",
+"x": "مَتَى هٰذَا الْوَعْدُ bu tehdit ne zaman? · مَتَى نَصْرُ اللَّهِ Allah’ın yardımı ne zaman?",
+"n": 9,
+"k": "harf",
+"kok": "",
+"f": [
+"مَتَىٰ"
+],
+"fo": [
+"metâ"
+],
+"fm": [
+"ne zaman?"
+],
+"nz": 41
+},
+{
+"id": "L_3ayaqiyn",
+"r": 497,
+"o": 419,
+"ar": "يَقِينْ",
+"tr": "yekîn",
+"m": "kesin bilgi; ölüm",
+"x": "لَوْ تَعْلَمُونَ عِلْمَ الْيَقِينِ kesin bir bilgiyle bilseydiniz · عَيْنَ الْيَقِينِ gözünüzle görerek, kesin olarak · حَتَّى يَأْتِيَكَ الْيَقِينُ sana kesin olan (ölüm) gelinceye kadar",
+"n": 8,
+"k": "isim",
+"kok": "ي ق ن",
+"f": [
+"اَلْيَقِينِ"
+],
+"fo": [
+"el-yekîni"
+],
+"fm": [
+"kesin bilgi; kesin olan (ölüm)"
+],
+"nz": 28
+},
+{
+"id": "L_3alayolap",
+"r": 498,
+"o": 422,
+"ar": "لَيْلَة",
+"tr": "leyle",
+"m": "gece (bir gece)",
+"x": "فِي لَيْلَةِ الْقَدْرِ Kadir gecesinde · أَرْبَعِينَ لَيْلَةً kırk gece · Aynı kökten: لَيْلْ gece",
+"n": 8,
+"k": "isim",
+"kok": "ل ي ل",
+"f": [
+"لَيْلَةً"
+],
+"fo": [
+"leyleten"
+],
+"fm": [
+"gece (… gece)"
+],
+"nz": 29
+},
+{
+"id": "L_3amivoqaAl",
+"r": 499,
+"o": 439,
+"ar": "مِثْقَالْ",
+"tr": "miskâl",
+"m": "ağırlık, (bir şeyin ağırlığı) kadar",
+"x": "فَمَنْ يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَرَهُ kim zerre ağırlığınca bir hayır işlerse onu görür · Kökü ث ق ل (ağır olmak)",
+"n": 8,
+"k": "isim",
+"kok": "ث ق ل",
+"f": [
+"مِثْقَالَ"
+],
+"fo": [
+"miskâle"
+],
+"fm": [
+"ağırlığınca, … kadar"
+],
+"nz": 30
+},
+{
+"id": "V_3axSm_3aVIII",
+"r": 500,
+"o": 561,
+"ar": "اِخْتَصَمَ",
+"tr": "ihtasame",
+"m": "tartışmak, çekişmek",
+"x": "وَهُمْ يَخِصِّمُونَ onlar çekişip dururken · إِذْ يَخْتَصِمُونَ onlar tartışırken · يَخِصِّمُونَ = يَخْتَصِمُونَ (araya giren ت ile ص kaynaşmış)",
+"n": 8,
+"k": "fiil",
+"kok": "خ ص م",
+"f": [
+"يَخْتَصِمُونَ"
+],
+"fo": [
+"yahtasımûne"
+],
+"fm": [
+"tartışırlar, çekişirler"
+],
+"nz": 41,
+"b": 357
+},
+{
+"id": "L_3amut_7eaki_5f_23iyn",
+"r": 501,
+"o": 574,
+"ar": "مُتَّكِئِينْ",
+"tr": "müttekiîn",
+"m": "yaslananlar",
+"x": "عَلَى الْأَرَائِكِ مُتَّكِئُونَ koltuklar üzerine yaslanmışlardır · مُتَّكِئِينَ فِيهَا عَلَى الْأَرَائِكِ orada koltuklara yaslanarak · Kökü و ك أ",
+"n": 8,
+"k": "isim",
+"kok": "و ك أ",
+"f": [
+"مُتَّكِـِٔينَ"
+],
+"fo": [
+"müttekiîne"
+],
+"fm": [
+"yaslanarak, yaslanmış olarak"
+],
+"nz": 42
+},
+{
+"id": "L_3amana_60fiE",
+"r": 502,
+"o": 600,
+"ar": "مَنَافِعْ",
+"tr": "menâfi’",
+"m": "faydalar, menfaatler",
+"x": "وَلَهُمْ فِيهَا مَنَافِعُ onlarda kendileri için faydalar var · وَمَنَافِعُ لِلنَّاسِ insanlar için faydalar · Kökü ن ف ع; menfaat bu köktendir",
+"n": 8,
+"k": "isim",
+"kok": "ن ف ع",
+"f": [
+"مَنَٰفِعُ"
+],
+"fo": [
+"menâfi’u"
+],
+"fm": [
+"faydalar"
+],
+"nz": 44
+},
+{
+"id": "L_3aqador",
+"r": 503,
+"o": 423,
+"ar": "قَدْرْ",
+"tr": "kadr",
+"m": "kadir, değer; ölçü",
+"x": "إِنَّا أَنْزَلْنَاهُ فِي لَيْلَةِ الْقَدْرِ biz onu Kadir gecesinde indirdik · وَمَا قَدَرُوا اللَّهَ حَقَّ قَدْرِهِ Allah’ın kadrini gereği gibi bilemediler",
+"n": 7,
+"k": "isim",
+"kok": "ق د ر",
+"f": [
+"اَلْقَدْرِ"
+],
+"fo": [
+"el-kadri"
+],
+"fm": [
+"kadir (gecesi)"
+],
+"nz": 29
+},
+{
+"id": "L_3ayusor",
+"r": 504,
+"o": 447,
+"ar": "يُسْرْ",
+"tr": "yüsr",
+"m": "kolaylık",
+"x": "إِنَّ مَعَ الْعُسْرِ يُسْرًا zorlukla beraber bir kolaylık vardır · سَيَجْعَلُ اللَّهُ بَعْدَ عُسْرٍ يُسْرًا Allah bir zorluğun ardından bir kolaylık verecektir · Kökü ي س ر; يَسَّرَ kolaylaştırdı",
+"n": 7,
+"k": "isim",
+"kok": "ي س ر",
+"f": [
+"يُسْرًا"
+],
+"fo": [
+"yüsran"
+],
+"fm": [
+"bir kolaylık"
+],
+"nz": 31
+},
+{
+"id": "L_3amutakab_7eir",
+"r": 505,
+"o": 456,
+"ar": "مُتَكَبِّرْ",
+"tr": "mütekebbir",
+"m": "büyüklükte eşsiz; (insan için) kibirlenen",
+"x": "اَلْجَبَّارُ الْمُتَكَبِّرُ iradesini geçiren, büyüklükte eşsiz · فَبِئْسَ مَثْوَى الْمُتَكَبِّرِينَ büyüklük taslayanların yeri ne kötüdür · Kökü ك ب ر; تَفَعَّلَ kalıbı",
+"n": 7,
+"k": "isim",
+"kok": "ك ب ر",
+"f": [
+"اَلْمُتَكَبِّرِينَ"
+],
+"fo": [
+"el-mütekebbirîne"
+],
+"fm": [
+"büyüklük taslayanlar(ın)"
+],
+"nz": 32
+},
+{
+"id": "V_3aklf_3aII",
+"r": 506,
+"o": 464,
+"ar": "كَلَّفَ",
+"tr": "kellefe",
+"m": "yükümlü tutmak, (sorumluluk) yüklemek",
+"x": "لَا يُكَلِّفُ اللَّهُ نَفْسًا إِلَّا وُسْعَهَا Allah kimseye gücünün yettiğinden fazlasını yüklemez · teklif ve mükellef bu köktendir",
+"n": 7,
+"k": "fiil",
+"kok": "ك ل ف",
+"f": [
+"نُكَلِّفُ"
+],
+"fo": [
+"nükellifü"
+],
+"fm": [
+"yükle(meyiz)"
+],
+"nz": 33,
+"b": 353
+},
+{
+"id": "L_3aHasorap",
+"r": 507,
+"o": 521,
+"ar": "حَسْرَة",
+"tr": "hasret",
+"m": "pişmanlık, yazıklanma",
+"x": "يَا حَسْرَةً عَلَى الْعِبَادِ yazıklar olsun o kullara! · يَا حَسْرَتَنَا vah bize, yazıklar olsun bize!",
+"n": 7,
+"k": "isim",
+"kok": "ح س ر",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 37
+},
+{
+"id": "L_3aHab_7e",
+"r": 508,
+"o": 527,
+"ar": "حَبّ",
+"tr": "habb",
+"m": "tane, tohum",
+"x": "وَأَخْرَجْنَا مِنْهَا حَبًّا ondan taneler çıkardık · إِنَّ اللَّهَ فَالِقُ الْحَبِّ وَالنَّوَى taneyi ve çekirdeği yaran Allah’tır",
+"n": 7,
+"k": "isim",
+"kok": "ح ب ب",
+"f": [
+"حَبًّا"
+],
+"fo": [
+"habben"
+],
+"fm": [
+"taneler"
+],
+"nz": 38
+},
+{
+"id": "L_3an_7eaxiyl",
+"r": 509,
+"o": 528,
+"ar": "نَخِيلْ",
+"tr": "nehîl",
+"m": "hurma ağaçları",
+"x": "جَنَّاتٍ مِنْ نَخِيلٍ وَأَعْنَابٍ hurmalıklardan ve üzüm bağlarından bahçeler · Tekili نَخْلَة hurma ağacı",
+"n": 7,
+"k": "isim",
+"kok": "ن خ ل",
+"f": [
+"نَخِيلٍ"
+],
+"fo": [
+"nehîlin"
+],
+"fm": [
+"hurmalıklar(dan)"
+],
+"nz": 38
+},
+{
+"id": "L_3asaAbiq",
+"r": 510,
+"o": 548,
+"ar": "سَابِقْ",
+"tr": "sâbik",
+"m": "öne geçen, önde giden",
+"x": "وَلَا اللَّيْلُ سَابِقُ النَّهَارِ gece de gündüzü geçemez · وَالسَّابِقُونَ السَّابِقُونَ (hayırda) önde olanlar, (ahirette de) öndedirler · Kökü س ب ق",
+"n": 7,
+"k": "isim",
+"kok": "س ب ق",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 39
+},
+{
+"id": "L_3a_24ajar",
+"r": 511,
+"o": 610,
+"ar": "شَجَرْ",
+"tr": "şecer",
+"m": "ağaç, ağaçlar",
+"x": "مِنَ الشَّجَرِ الْأَخْضَرِ نَارًا yeşil ağaçtan ateş · Tekili شَجَرَة: وَلَا تَقْرَبَا هٰذِهِ الشَّجَرَةَ şu ağaca yaklaşmayın",
+"n": 7,
+"k": "isim",
+"kok": "ش ج ر",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 45
+},
+{
+"id": "V_3aslm_3aII",
+"r": 512,
+"o": 361,
+"ar": "سَلَّمَ",
+"tr": "selleme",
+"m": "selam vermek; teslim etmek",
+"x": "صَلُّوا عَلَيْهِ وَسَلِّمُوا تَسْلِيمًا ona salât edin ve tam bir teslimiyetle selam verin · فَسَلِّمُوا عَلَى أَنْفُسِكُمْ (evlere girince) birbirinize selam verin · Kökü س ل م; سَلَامْ selam",
+"n": 6,
+"k": "fiil",
+"kok": "س ل م",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 14,
+"b": 353
+},
+{
+"id": "L_3ar_7ea_60Himiyn",
+"r": 513,
+"o": 364,
+"ar": "رَاحِمِينْ",
+"tr": "râhimîn",
+"m": "merhamet edenler",
+"x": "وَأَنْتَ خَيْرُ الرَّاحِمِينَ sen merhamet edenlerin en hayırlısısın · وَأَنْتَ أَرْحَمُ الرَّاحِمِينَ sen merhametlilerin en merhametlisisin · Tekili رَاحِمْ",
+"n": 6,
+"k": "isim",
+"kok": "ر ح م",
+"f": [
+"اَلرَّٰحِمِينَ"
+],
+"fo": [
+"er-râhimîne"
+],
+"fm": [
+"merhamet edenler(in)"
+],
+"nz": 15
+},
+{
+"id": "V_3anzl_3aV",
+"r": 514,
+"o": 427,
+"ar": "تَنَزَّلَ",
+"tr": "tenezzele",
+"m": "inmek (bölük bölük)",
+"x": "تَنَزَّلُ الْمَلَائِكَةُ وَالرُّوحُ melekler ve Ruh iner · Aslı تَتَنَزَّلُ: تَتَنَزَّلُ عَلَيْهِمُ الْمَلَائِكَةُ onların üzerine melekler iner · Kökü ن ز ل",
+"n": 6,
+"k": "fiil",
+"kok": "ن ز ل",
+"f": [
+"تَنَزَّلُ"
+],
+"fo": [
+"tenezzelü"
+],
+"fm": [
+"iner(ler)"
+],
+"nz": 29,
+"b": 356
+},
+{
+"id": "L_3afajor",
+"r": 515,
+"o": 430,
+"ar": "فَجْرْ",
+"tr": "fecr",
+"m": "tan yeri, sabah",
+"x": "حَتَّى مَطْلَعِ الْفَجْرِ tan yerinin ağarmasına kadar · وَالْفَجْرِ fecre (tan yerine) andolsun · وَقُرْآنَ الْفَجْرِ sabah namazındaki okuyuşu (da)",
+"n": 6,
+"k": "isim",
+"kok": "ف ج ر",
+"f": [
+"اَلْفَجْرِ"
+],
+"fo": [
+"el-fecri"
+],
+"fm": [
+"fecr(in), tan yeri"
+],
+"nz": 29
+},
+{
+"id": "L_3av_7eaqalaAn",
+"r": 516,
+"o": 433,
+"ar": "أَثْقَالْ",
+"tr": "eskâl",
+"m": "ağırlıklar, yükler",
+"x": "وَأَخْرَجَتِ الْأَرْضُ أَثْقَالَهَا yer ağırlıklarını dışarı çıkardı · وَتَحْمِلُ أَثْقَالَكُمْ yüklerinizi taşır · Kökü ث ق ل (ağır olmak); مِثْقَالْ ağırlık · Sayıya اَلثَّقَلَانِ insanlar ve cinler (Rahmân 31) de girer",
+"n": 6,
+"k": "isim",
+"kok": "ث ق ل",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 30
+},
+{
+"id": "L_3a_2aar_7eap",
+"r": 517,
+"o": 440,
+"ar": "ذَرَّة",
+"tr": "zerre",
+"m": "zerre, en küçük parça",
+"x": "مِثْقَالَ ذَرَّةٍ zerre ağırlığınca · إِنَّ اللَّهَ لَا يَظْلِمُ مِثْقَالَ ذَرَّةٍ Allah zerre kadar haksızlık etmez",
+"n": 6,
+"k": "isim",
+"kok": "ذ ر ر",
+"f": [
+"ذَرَّةٍ"
+],
+"fo": [
+"zerratin"
+],
+"fm": [
+"zerre(nin)"
+],
+"nz": 30
+},
+{
+"id": "V_3afjr_3aII",
+"r": 518,
+"o": 530,
+"ar": "فَجَّرَ",
+"tr": "feccera",
+"m": "fışkırtmak, yarıp akıtmak",
+"x": "وَفَجَّرْنَا فِيهَا مِنَ الْعُيُونِ orada pınarlar fışkırttık · وَفَجَّرْنَا الْأَرْضَ عُيُونًا yeri pınarlar halinde fışkırttık · Kökü ف ج ر (yarmak); فَجْرْ tan yeri",
+"n": 6,
+"k": "fiil",
+"kok": "ف ج ر",
+"f": [
+"وَفَجَّرْنَا"
+],
+"fo": [
+"ve feccernâ"
+],
+"fm": [
+"ve fışkırttık"
+],
+"nz": 38,
+"b": 353
+},
+{
+"id": "V_3abgy_3aVII",
+"r": 519,
+"o": 546,
+"ar": "اِنْبَغَى",
+"tr": "inbağâ",
+"m": "uygun olmak, yakışmak",
+"x": "لَا الشَّمْسُ يَنْبَغِي لَهَا أَنْ تُدْرِكَ الْقَمَرَ ne güneşin aya yetişmesi ona uygun düşer · وَمَا يَنْبَغِي لِلرَّحْمٰنِ أَنْ يَتَّخِذَ وَلَدًا çocuk edinmek Rahmân’a yakışmaz · Kur’an’da hep يَنْبَغِي şekliyle geçer",
+"n": 6,
+"k": "fiil",
+"kok": "ب غ ي",
+"f": [
+"يَنْبَغِى"
+],
+"fo": [
+"yenbağî"
+],
+"fm": [
+"uygun olur, yakışır"
+],
+"nz": 39,
+"b": 615
+},
+{
+"id": "V_3adrk_3aIV",
+"r": 520,
+"o": 547,
+"ar": "أَدْرَكَ",
+"tr": "edrake",
+"m": "yetişmek, erişmek",
+"x": "أَنْ تُدْرِكَ الْقَمَرَ aya yetişmesi · أَيْنَمَا تَكُونُوا يُدْرِكْكُمُ الْمَوْتُ nerede olursanız olun, ölüm size yetişir · Kökü د ر ك; idrak bu köktendir",
+"n": 6,
+"k": "fiil",
+"kok": "د ر ك",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 39,
+"b": 355
+},
+{
+"id": "V_3aEhd_3aI",
+"r": 521,
+"o": 579,
+"ar": "عَهِدَ",
+"tr": "ahide",
+"m": "ahit vermek, emretmek",
+"x": "أَلَمْ أَعْهَدْ إِلَيْكُمْ يَا بَنِي آدَمَ ey Âdemoğulları, size ahit vermedim mi? · وَلَقَدْ عَهِدْنَا إِلَى آدَمَ andolsun, Âdem’e ahit vermiştik · Kökü ع ه د; عَهْدْ ahit, söz",
+"n": 6,
+"k": "fiil",
+"kok": "ع ه د",
+"f": [
+"عَهِدَ"
+],
+"fo": [
+"ahide"
+],
+"fm": [
+"ahit verdi, emretti"
+],
+"nz": 42
+},
+{
+"id": "V_3a_24rH_3aI",
+"r": 522,
+"o": 394,
+"ar": "شَرَحَ",
+"tr": "şeraha",
+"m": "açmak, genişletmek (göğsü)",
+"x": "رَبِّ اشْرَحْ لِي صَدْرِي Rabbim, göğsümü genişlet · أَلَمْ نَشْرَحْ لَكَ صَدْرَكَ senin göğsünü açıp genişletmedik mi? (İnşirâh)",
+"n": 5,
+"k": "fiil",
+"kok": "ش ر ح",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 25
+},
+{
+"id": "L_3aEusor",
+"r": 523,
+"o": 446,
+"ar": "عُسْرْ",
+"tr": "usr",
+"m": "zorluk, güçlük",
+"x": "فَإِنَّ مَعَ الْعُسْرِ يُسْرًا şüphesiz zorlukla beraber bir kolaylık vardır · يُرِيدُ اللَّهُ بِكُمُ الْيُسْرَ وَلَا يُرِيدُ بِكُمُ الْعُسْرَ Allah sizin için kolaylık ister, zorluk istemez",
+"n": 5,
+"k": "isim",
+"kok": "ع س ر",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 31
+},
+{
+"id": "L_3awusoE",
+"r": 524,
+"o": 465,
+"ar": "وُسْعْ",
+"tr": "vus’",
+"m": "gücün yettiği ölçü",
+"x": "إِلَّا وُسْعَهَا ancak gücünün yettiği kadar · لَا نُكَلِّفُ نَفْسًا إِلَّا وُسْعَهَا kimseye gücünün yettiğinden fazlasını yüklemeyiz · Kökü و س ع (genişlik)",
+"n": 5,
+"k": "isim",
+"kok": "و س ع",
+"f": [
+"وُسْعَهَا"
+],
+"fo": [
+"vus’ahâ"
+],
+"fm": [
+"gücünün yettiği (kadar)"
+],
+"nz": 33
+},
+{
+"id": "V_3aksb_3aVIII",
+"r": 525,
+"o": 466,
+"ar": "اِكْتَسَبَ",
+"tr": "iktesebe",
+"m": "kazanmak; (kötülük) işlemek",
+"x": "لَهَا مَا كَسَبَتْ وَعَلَيْهَا مَا اكْتَسَبَتْ kazandığı (iyilik) lehine, işlediği (kötülük) aleyhinedir · Kökü ك س ب; كَسَبَ kazandı",
+"n": 5,
+"k": "fiil",
+"kok": "ك س ب",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 33,
+"b": 357
+},
+{
+"id": "V_3aHml_3aII",
+"r": 526,
+"o": 472,
+"ar": "حَمَّلَ",
+"tr": "hammele",
+"m": "yüklemek, taşıtmak",
+"x": "وَلَا تُحَمِّلْنَا مَا لَا طَاقَةَ لَنَا بِهِ gücümüzün yetmediği şeyi bize taşıtma · حَمَلَ taşıdı → حَمَّلَ taşıttı (فَعَّلَ kalıbı)",
+"n": 5,
+"k": "fiil",
+"kok": "ح م ل",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 33,
+"b": 353
+},
+{
+"id": "V_3arjm_3aI",
+"r": 527,
+"o": 500,
+"ar": "رَجَمَ",
+"tr": "raceme",
+"m": "taşlamak",
+"x": "لَنَرْجُمَنَّكُمْ sizi mutlaka taşlarız · Aynı kökten: اَلشَّيْطَانِ الرَّجِيمِ kovulmuş (taşlanmış) şeytan",
+"n": 5,
+"k": "fiil",
+"kok": "ر ج م",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 35
+},
+{
+"id": "L_3aTa_60_5e_7dir",
+"r": 528,
+"o": 501,
+"ar": "طَائِرْ",
+"tr": "tâir",
+"m": "kuş; uğur sayılan şey, talih",
+"x": "طَائِرُكُمْ مَعَكُمْ uğursuzluğunuz kendinizdendir (sizinle beraberdir) · وَلَا طَائِرٍ يَطِيرُ بِجَنَاحَيْهِ iki kanadıyla uçan hiçbir kuş · Kökü ط ي ر (uçmak)",
+"n": 5,
+"k": "isim",
+"kok": "ط ي ر",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 35
+},
+{
+"id": "L_3am_7eukoramuwn",
+"r": 529,
+"o": 515,
+"ar": "مُكْرَمُونْ",
+"tr": "mükramûn",
+"m": "ikram edilenler, değerli kılınanlar",
+"x": "وَجَعَلَنِي مِنَ الْمُكْرَمِينَ beni ikram edilenlerden kıldı · بَلْ عِبَادٌ مُكْرَمُونَ bilakis (melekler) değerli kılınmış kullardır · Kökü ك ر م; كَرِيمْ cömert, değerli",
+"n": 5,
+"k": "isim",
+"kok": "ك ر م",
+"f": [
+"مُكْرَمُونَ"
+],
+"fo": [
+"mükramûne"
+],
+"fm": [
+"ikram görürler, değerli kılınmışlardır"
+],
+"nz": 37
+},
+{
+"id": "L_3amunziliyn",
+"r": 530,
+"o": 517,
+"ar": "مُنْزِلِينْ",
+"tr": "münzilîn",
+"m": "indirenler",
+"x": "وَمَا كُنَّا مُنْزِلِينَ (ordu) indirecek de değildik · أَمْ نَحْنُ الْمُنْزِلُونَ yoksa indiren biz miyiz? · Kökü ن ز ل; أَنْزَلَ indirdi",
+"n": 5,
+"k": "isim",
+"kok": "ن ز ل",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 37
+},
+{
+"id": "L_3avamar",
+"r": 531,
+"o": 531,
+"ar": "ثَمَرْ",
+"tr": "semer",
+"m": "meyve, ürün",
+"x": "لِيَأْكُلُوا مِنْ ثَمَرِهِ onun ürününden yesinler diye · Çoğulu ثَمَرَاتْ: مِنَ الثَّمَرَاتِ meyvelerden",
+"n": 5,
+"k": "isim",
+"kok": "ث م ر",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 38
+},
+{
+"id": "L_3ataqodiyr",
+"r": 532,
+"o": 538,
+"ar": "تَقْدِيرْ",
+"tr": "takdîr",
+"m": "takdir, ölçüyle belirleme",
+"x": "ذٰلِكَ تَقْدِيرُ الْعَزِيزِ الْعَلِيمِ bu, üstün ve her şeyi bilen Allah’ın takdiridir · Kökü ق د ر; قَدَّرَ ölçüyle belirledi",
+"n": 5,
+"k": "isim",
+"kok": "ق د ر",
+"f": [
+"تَقْدِيرُ"
+],
+"fo": [
+"takdîru"
+],
+"fm": [
+"takdiri (…’ın)"
+],
+"nz": 39
+},
+{
+"id": "L_3a_3earaA_5e_7dik",
+"r": 533,
+"o": 573,
+"ar": "أَرَائِكْ",
+"tr": "erâik",
+"m": "koltuklar, süslü tahtlar",
+"x": "عَلَى الْأَرَائِكِ مُتَّكِئُونَ koltuklar üzerine yaslanmışlardır · Tekili أَرِيكَة",
+"n": 5,
+"k": "isim",
+"kok": "أ ر ك",
+"f": [
+"اَلْأَرَآئِكِ"
+],
+"fo": [
+"el-erâiki"
+],
+"fm": [
+"koltuklar(ın üstünde)"
+],
+"nz": 42
+},
+{
+"id": "V_3axtm_3aI",
+"r": 534,
+"o": 582,
+"ar": "خَتَمَ",
+"tr": "hateme",
+"m": "mühürlemek",
+"x": "اَلْيَوْمَ نَخْتِمُ عَلَى أَفْوَاهِهِمْ bugün ağızlarını mühürleriz · خَتَمَ اللَّهُ عَلَى قُلُوبِهِمْ Allah onların kalplerini mühürledi · Aynı kökten: خَاتَمَ النَّبِيِّينَ peygamberlerin sonuncusu",
+"n": 5,
+"k": "fiil",
+"kok": "خ ت م",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 43
+},
+{
+"id": "V_3aTms_3aI",
+"r": 535,
+"o": 587,
+"ar": "طَمَسَ",
+"tr": "tamese",
+"m": "silmek, izini yok etmek",
+"x": "وَلَوْ نَشَاءُ لَطَمَسْنَا عَلَى أَعْيُنِهِمْ dileseydik gözlerini silip kör ederdik · فَإِذَا النُّجُومُ طُمِسَتْ yıldızların ışığı söndürüldüğü zaman",
+"n": 5,
+"k": "fiil",
+"kok": "ط م س",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 43
+},
+{
+"id": "V_3asbq_3aVIII",
+"r": 536,
+"o": 588,
+"ar": "اِسْتَبَقَ",
+"tr": "istebaka",
+"m": "yarışmak, öne geçmeye çalışmak",
+"x": "فَاسْتَبَقُوا الصِّرَاطَ yola koşuşurlardı · فَاسْتَبِقُوا الْخَيْرَاتِ hayırlarda yarışın · Kökü س ب ق: ilk harften sonra تَـ gelmiş (اِفْتَعَلَ kalıbı)",
+"n": 5,
+"k": "fiil",
+"kok": "س ب ق",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 43,
+"b": 357
+},
+{
+"id": "L_3amakaAnat",
+"r": 537,
+"o": 591,
+"ar": "مَكَانَة",
+"tr": "mekâne",
+"m": "yer; durum",
+"x": "عَلَى مَكَانَتِهِمْ oldukları yerde · اِعْمَلُوا عَلَى مَكَانَتِكُمْ durumunuza göre (elinizden geleni) yapın · Kökü ك و ن; مَكَانْ yer",
+"n": 5,
+"k": "isim",
+"kok": "ك و ن",
+"f": [
+"مَكَانَتِكُمْ"
+],
+"fo": [
+"mekânetiküm"
+],
+"fm": [
+"durumunuz(a göre)"
+],
+"nz": 43
+},
+{
+"id": "V_3aEmr_3aII",
+"r": 538,
+"o": 593,
+"ar": "عَمَّرَ",
+"tr": "ammera",
+"m": "uzun ömür vermek",
+"x": "وَمَنْ نُعَمِّرْهُ نُنَكِّسْهُ فِي الْخَلْقِ kime uzun ömür verirsek yaratılışta onu tersine çeviririz · أَوَلَمْ نُعَمِّرْكُمْ size (öğüt alacak kadar) ömür vermedik mi? · Kökü ع م ر; عُمْرْ ömür",
+"n": 5,
+"k": "fiil",
+"kok": "ع م ر",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 43,
+"b": 353
+},
+{
+"id": "L_3axaSiym",
+"r": 539,
+"o": 606,
+"ar": "خَصِيمْ",
+"tr": "hasîm",
+"m": "hasım, çekişen",
+"x": "فَإِذَا هُوَ خَصِيمٌ مُبِينٌ bir de bakarsın apaçık bir hasım kesilmiş · Kökü خ ص م; hasım bu köktendir",
+"n": 5,
+"k": "isim",
+"kok": "خ ص م",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 45
+},
+{
+"id": "V_3awqd_3aIV",
+"r": 540,
+"o": 612,
+"ar": "أَوْقَدَ",
+"tr": "evkade",
+"m": "yakmak, tutuşturmak",
+"x": "فَإِذَا أَنْتُمْ مِنْهُ تُوقِدُونَ ondan (ateş) yakıverirsiniz · كُلَّمَا أَوْقَدُوا نَارًا لِلْحَرْبِ ne zaman savaş için bir ateş yaksalar · Kökü و ق د; وَقُودْ yakıt",
+"n": 5,
+"k": "fiil",
+"kok": "و ق د",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 45,
+"b": 355
+},
+{
+"id": "V_3alhw_3aIV",
+"r": 541,
+"o": 413,
+"ar": "أَلْهَى",
+"tr": "elhâ",
+"m": "oyalamak, meşgul edip alıkoymak",
+"x": "أَلْهَاكُمُ التَّكَاثُرُ çoklukla övünmek sizi oyaladı · لَا تُلْهِكُمْ أَمْوَالُكُمْ وَلَا أَوْلَادُكُمْ عَنْ ذِكْرِ اللَّهِ mallarınız ve çocuklarınız sizi Allah’ı anmaktan alıkoymasın · Kökü ل ه و; لَهْوْ oyun, eğlence",
+"n": 4,
+"k": "fiil",
+"kok": "ل ه و",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 28,
+"b": 355
+},
+{
+"id": "V_3argb_3aI",
+"r": 542,
+"o": 450,
+"ar": "رَغِبَ",
+"tr": "rağibe",
+"m": "rağbet etmek, yönelmek; yüz çevirmek",
+"x": "وَإِلَى رَبِّكَ فَارْغَبْ ve yalnız Rabbine yönel · وَمَنْ يَرْغَبُ عَنْ مِلَّةِ إِبْرَاهِيمَ İbrâhîm’in dininden kim yüz çevirir? · إِلَى ile yönelmek, عَنْ ile yüz çevirmek",
+"n": 4,
+"k": "fiil",
+"kok": "ر غ ب",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 31
+},
+{
+"id": "L_3asad_7e",
+"r": 543,
+"o": 480,
+"ar": "سَدّ",
+"tr": "sedd",
+"m": "set, engel",
+"x": "مِنْ بَيْنِ أَيْدِيهِمْ سَدًّا وَمِنْ خَلْفِهِمْ سَدًّا önlerine bir set, arkalarına bir set · Kökü س د د",
+"n": 4,
+"k": "isim",
+"kok": "س د د",
+"f": [
+"سَدًّا"
+],
+"fo": [
+"sedden"
+],
+"fm": [
+"bir set"
+],
+"nz": 34
+},
+{
+"id": "V_3anq_2a_3aIV",
+"r": 544,
+"o": 512,
+"ar": "أَنْقَذَ",
+"tr": "enkaze",
+"m": "kurtarmak",
+"x": "وَلَا يُنْقِذُونِ ve beni kurtaramazlar · فَأَنْقَذَكُمْ مِنْهَا sizi ondan kurtardı · Sondaki نِ “beni” demektir; ي yazılmaz",
+"n": 4,
+"k": "fiil",
+"kok": "ن ق ذ",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 36,
+"b": 355
+},
+{
+"id": "V_3asbH_3aI",
+"r": 545,
+"o": 550,
+"ar": "سَبَحَ",
+"tr": "sebeha",
+"m": "yüzmek, akıp gitmek",
+"x": "وَكُلٌّ فِي فَلَكٍ يَسْبَحُونَ her biri bir yörüngede yüzüp gider · Aynı kökten: سَبَّحَ tesbih etti (فَعَّلَ kalıbı), سُبْحَانَ",
+"n": 4,
+"k": "fiil",
+"kok": "س ب ح",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 39
+},
+{
+"id": "L_3amalakuwt",
+"r": 546,
+"o": 616,
+"ar": "مَلَكُوتْ",
+"tr": "melekût",
+"m": "hükümranlık (görünmeyen âlem dahil)",
+"x": "فَسُبْحَانَ الَّذِي بِيَدِهِ مَلَكُوتُ كُلِّ شَيْءٍ her şeyin hükümranlığı elinde olan Allah her eksiklikten uzaktır · مَلَكُوتَ السَّمَاوَاتِ وَالْأَرْضِ göklerin ve yerin hükümranlığı · Kökü م ل ك; مُلْكْ mülk",
+"n": 4,
+"k": "isim",
+"kok": "م ل ك",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 45
+},
+{
+"id": "L_3atasoliym",
+"r": 547,
+"o": 362,
+"ar": "تَسْلِيمْ",
+"tr": "teslîm",
+"m": "selam verme; teslim olma",
+"x": "وَسَلِّمُوا تَسْلِيمًا tam bir teslimiyetle selam verin · وَمَا زَادَهُمْ إِلَّا إِيمَانًا وَتَسْلِيمًا bu, onların ancak imanını ve teslimiyetini artırdı · سَلَّمَ fiilinin mastarıdır",
+"n": 3,
+"k": "isim",
+"kok": "س ل م",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 14
+},
+{
+"id": "L_3awah_7eaAb",
+"r": 548,
+"o": 376,
+"ar": "وَهَّابْ",
+"tr": "vehhâb",
+"m": "karşılıksız çok veren",
+"x": "إِنَّكَ أَنْتَ الْوَهَّابُ şüphesiz sen karşılıksız çok verensin · el-Vehhâb: Allah’ın adı · Kökü و ه ب; وَهَبَ bağışladı",
+"n": 3,
+"k": "isim",
+"kok": "و ه ب",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 20
+},
+{
+"id": "L_3aqur_7eap",
+"r": 549,
+"o": 372,
+"ar": "قُرَّة",
+"tr": "kurre",
+"m": "aydınlık, sevinç (göz aydınlığı)",
+"x": "قُرَّةَ أَعْيُنٍ gözlerin aydınlığı, sevinç kaynağı · قُرَّتُ عَيْنٍ لِي وَلَكَ bana da sana da göz aydınlığı (Firavun’un karısı, Mûsâ için)",
+"n": 3,
+"k": "isim",
+"kok": "ق ر ر",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 19
+},
+{
+"id": "V_3awSy_3aVI",
+"r": 550,
+"o": 384,
+"ar": "تَوَاصَى",
+"tr": "tevâsâ",
+"m": "birbirine tavsiye etmek",
+"x": "وَتَوَاصَوْا بِالْحَقِّ وَتَوَاصَوْا بِالصَّبْرِ birbirlerine hakkı tavsiye ettiler, birbirlerine sabrı tavsiye ettiler · Kökü و ص ي; tavsiye ve vasiyet bu köktendir",
+"n": 3,
+"k": "fiil",
+"kok": "و ص ي",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 22,
+"b": 614
+},
+{
+"id": "V_3azlzl_3aII",
+"r": 551,
+"o": 431,
+"ar": "زَلْزَلَ",
+"tr": "zelzele",
+"m": "şiddetle sarsmak",
+"x": "إِذَا زُلْزِلَتِ الْأَرْضُ زِلْزَالَهَا yer şiddetli sarsıntısıyla sarsıldığında · وَزُلْزِلُوا زِلْزَالًا شَدِيدًا şiddetli bir sarsıntıyla sarsıldılar · Kökü dört harflidir: ز ل ز ل",
+"n": 3,
+"k": "fiil",
+"kok": "ز ل ز ل",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 30
+},
+{
+"id": "L_3a_3eaxobaAr",
+"r": 552,
+"o": 435,
+"ar": "أَخْبَارْ",
+"tr": "ahbâr",
+"m": "haberler",
+"x": "تُحَدِّثُ أَخْبَارَهَا haberlerini anlatır · Tekili خَبَرْ haber · Aynı kökten: خَبِيرْ her şeyden haberdar",
+"n": 3,
+"k": "isim",
+"kok": "خ ب ر",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 30
+},
+{
+"id": "V_3aEnt_3aI",
+"r": 553,
+"o": 399,
+"ar": "عَنِتَ",
+"tr": "anite",
+"m": "sıkıntıya düşmek",
+"x": "عَزِيزٌ عَلَيْهِ مَا عَنِتُّمْ sıkıntıya düşmeniz ona ağır gelir · وَدُّوا مَا عَنِتُّمْ sıkıntıya düşmenizi isterler",
+"n": 3,
+"k": "fiil",
+"kok": "ع ن ت",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 26
+},
+{
+"id": "L_3abaAri_7d",
+"r": 554,
+"o": 458,
+"ar": "بَارِئْ",
+"tr": "bâri’",
+"m": "kusursuz var eden",
+"x": "اَلْخَالِقُ الْبَارِئُ الْمُصَوِّرُ yaratan, kusursuz var eden, şekil veren · فَتُوبُوا إِلَى بَارِئِكُمْ yaratıcınıza tövbe edin",
+"n": 3,
+"k": "isim",
+"kok": "ب ر أ",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 32
+},
+{
+"id": "L_3a_3ciSor",
+"r": 555,
+"o": 471,
+"ar": "إِصْرْ",
+"tr": "isr",
+"m": "ağır yük",
+"x": "وَلَا تَحْمِلْ عَلَيْنَا إِصْرًا üzerimize ağır yük yükleme · وَيَضَعُ عَنْهُمْ إِصْرَهُمْ onların ağır yüklerini kaldırır",
+"n": 3,
+"k": "isim",
+"kok": "أ ص ر",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 33
+},
+{
+"id": "L_3a_3ea_2aoqaAn",
+"r": 556,
+"o": 478,
+"ar": "أَذْقَانْ",
+"tr": "ezkân",
+"m": "çeneler",
+"x": "فَهِيَ إِلَى الْأَذْقَانِ (halkalar) çenelerine kadardır · يَخِرُّونَ لِلْأَذْقَانِ سُجَّدًا çeneleri üstü secdeye kapanırlar · Tekili ذَقَنْ",
+"n": 3,
+"k": "isim",
+"kok": "ذ ق ن",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 34
+},
+{
+"id": "V_3aTyr_3aV",
+"r": 557,
+"o": 498,
+"ar": "تَطَيَّرَ",
+"tr": "tatayyera",
+"m": "uğursuz saymak",
+"x": "إِنَّا تَطَيَّرْنَا بِكُمْ biz sizi uğursuz sayıyoruz · Kökü ط ي ر (uçmak): Araplar kuşun uçuşundan uğur ya da uğursuzluk çıkarırdı",
+"n": 3,
+"k": "fiil",
+"kok": "ط ي ر",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 35,
+"b": 356
+},
+{
+"id": "L_3a_3eaqoSaA",
+"r": 558,
+"o": 504,
+"ar": "أَقْصَى",
+"tr": "aksâ",
+"m": "en uzak",
+"x": "وَجَاءَ مِنْ أَقْصَى الْمَدِينَةِ رَجُلٌ şehrin en uzak ucundan bir adam geldi · اَلْمَسْجِدِ الْأَقْصَى Mescid-i Aksâ (en uzak mescit) · Mushaf yazımında أَقْصَا",
+"n": 3,
+"k": "isim",
+"kok": "ق ص و",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 36
+},
+{
+"id": "L_3aqadiym",
+"r": 559,
+"o": 544,
+"ar": "قَدِيمْ",
+"tr": "kadîm",
+"m": "eski",
+"x": "كَالْعُرْجُونِ الْقَدِيمِ eski hurma salkımı sapı gibi · إِنَّكَ لَفِي ضَلَالِكَ الْقَدِيمِ sen hâlâ eski yanılgındasın · Kökü ق د م",
+"n": 3,
+"k": "isim",
+"kok": "ق د م",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 39
+},
+{
+"id": "L_3ama_24oHuwn",
+"r": 560,
+"o": 552,
+"ar": "مَشْحُونْ",
+"tr": "meşhûn",
+"m": "dolu, yüklü",
+"x": "فِي الْفُلْكِ الْمَشْحُونِ dolu (yüklü) gemide · إِذْ أَبَقَ إِلَى الْفُلْكِ الْمَشْحُونِ hani dolu gemiye kaçmıştı (Yûnus)",
+"n": 3,
+"k": "isim",
+"kok": "ش ح ن",
+"f": [
+"اَلْمَشْحُونِ"
+],
+"fo": [
+"el-meşhûni"
+],
+"fm": [
+"dolu, yüklü (gemi)"
+],
+"nz": 40
+},
+{
+"id": "L_3a_3eajodaAv",
+"r": 561,
+"o": 566,
+"ar": "أَجْدَاثْ",
+"tr": "ecdâs",
+"m": "kabirler",
+"x": "فَإِذَا هُمْ مِنَ الْأَجْدَاثِ إِلَى رَبِّهِمْ يَنْسِلُونَ hemen kabirlerinden Rablerine koşarlar · يَخْرُجُونَ مِنَ الْأَجْدَاثِ kabirlerden çıkarlar · Tekili جَدَثْ",
+"n": 3,
+"k": "isim",
+"kok": "ج د ث",
+"f": [
+"اَلْأَجْدَاثِ"
+],
+"fo": [
+"el-ecdâsi"
+],
+"fm": [
+"kabirler(den)"
+],
+"nz": 41
+},
+{
+"id": "L_3afa_60kihiyn",
+"r": 562,
+"o": 571,
+"ar": "فَاكِهِينْ",
+"tr": "fâkihîn",
+"m": "neşeli, safa sürenler",
+"x": "فِي شُغُلٍ فَاكِهُونَ meşguliyet içinde safa sürerler · فَاكِهِينَ بِمَا آتَاهُمْ رَبُّهُمْ Rablerinin verdikleriyle neşelenerek · Dikkat: فَاكِهَة meyve",
+"n": 3,
+"k": "isim",
+"kok": "ف ك ه",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 42
+},
+{
+"id": "V_3adEw_3aVIII",
+"r": 563,
+"o": 576,
+"ar": "اِدَّعَى",
+"tr": "idde’â",
+"m": "istemek; iddia etmek",
+"x": "وَلَهُمْ مَا يَدَّعُونَ istedikleri her şey onlarındır · وَلَكُمْ فِيهَا مَا تَدَّعُونَ orada istediğiniz her şey sizindir · Kökü د ع و; دَعَا çağırdı; iddia bu köktendir",
+"n": 3,
+"k": "fiil",
+"kok": "د ع و",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 42,
+"b": 357
+},
+{
+"id": "L_3am_7ea_24orab",
+"r": 564,
+"o": 601,
+"ar": "مَشْرَبْ",
+"tr": "meşrab",
+"m": "içecek; içilecek yer",
+"x": "وَمَشَارِبُ ve içecekler · قَدْ عَلِمَ كُلُّ أُنَاسٍ مَشْرَبَهُمْ her topluluk su içeceği yeri bildi · Kökü ش ر ب (içmek)",
+"n": 3,
+"k": "isim",
+"kok": "ش ر ب",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 44
+},
+{
+"id": "V_3azyg_3aIV",
+"r": 565,
+"o": 374,
+"ar": "أَزَاغَ",
+"tr": "ezâğa",
+"m": "eğriltmek, saptırmak",
+"x": "رَبَّنَا لَا تُزِغْ قُلُوبَنَا Rabbimiz, kalplerimizi eğriltme · فَلَمَّا زَاغُوا أَزَاغَ اللَّهُ قُلُوبَهُمْ onlar eğrilince Allah da kalplerini eğriltti · Kökü ز ي غ (eğrilmek)",
+"n": 2,
+"k": "fiil",
+"kok": "ز ي غ",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 20,
+"b": 355
+},
+{
+"id": "L_3axusor",
+"r": 566,
+"o": 382,
+"ar": "خُسْرْ",
+"tr": "husr",
+"m": "ziyan, hüsran",
+"x": "إِنَّ الْإِنْسَانَ لَفِي خُسْرٍ insan gerçekten ziyan içindedir · Aynı kökten: خَاسِرِينْ kaybedenler",
+"n": 2,
+"k": "isim",
+"kok": "خ س ر",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 22
+},
+{
+"id": "L_3at_7eakaAvur",
+"r": 567,
+"o": 414,
+"ar": "تَكَاثُرْ",
+"tr": "tekâsür",
+"m": "çoklukla övünme, çokluk yarışı",
+"x": "أَلْهَاكُمُ التَّكَاثُرُ çoklukla övünmek sizi oyaladı · وَتَكَاثُرٌ فِي الْأَمْوَالِ وَالْأَوْلَادِ mallarda ve çocuklarda çokluk yarışı · تَفَاعَلَ kalıbının mastarı (birbiriyle yarışma) · Kökü ك ث ر; كَثِيرْ çok",
+"n": 2,
+"k": "isim",
+"kok": "ك ث ر",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 28
+},
+{
+"id": "L_3amaToliE",
+"r": 568,
+"o": 429,
+"ar": "مَطْلَعْ",
+"tr": "matla’",
+"m": "doğuş (yeri, vakti)",
+"x": "سَلَامٌ هِيَ حَتَّى مَطْلَعِ الْفَجْرِ o gece, tan yerinin ağarmasına kadar esenliktir · حَتَّى إِذَا بَلَغَ مَطْلِعَ الشَّمْسِ güneşin doğduğu yere varınca (Kehf 90) · Kökü ط ل ع (doğmak)",
+"n": 2,
+"k": "isim",
+"kok": "ط ل ع",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 29
+},
+{
+"id": "L_3azilozaAl",
+"r": 569,
+"o": 432,
+"ar": "زِلْزَالْ",
+"tr": "zilzâl",
+"m": "sarsıntı, deprem",
+"x": "زُلْزِلَتِ الْأَرْضُ زِلْزَالَهَا yer o büyük sarsıntısıyla sarsıldı · زِلْزَالًا شَدِيدًا şiddetli bir sarsıntı · Zilzâl suresi adını buradan alır",
+"n": 2,
+"k": "isim",
+"kok": "ز ل ز ل",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 30
+},
+{
+"id": "V_3aHdv_3aII",
+"r": 570,
+"o": 434,
+"ar": "حَدَّثَ",
+"tr": "haddese",
+"m": "anlatmak, haber vermek",
+"x": "يَوْمَئِذٍ تُحَدِّثُ أَخْبَارَهَا o gün (yer) haberlerini anlatır · وَأَمَّا بِنِعْمَةِ رَبِّكَ فَحَدِّثْ Rabbinin nimetini ise anlat · Kökü ح د ث; حَدِيثْ söz, haber",
+"n": 2,
+"k": "fiil",
+"kok": "ح د ث",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 30,
+"b": 353
+},
+{
+"id": "L_3a_3ea_24otaAt",
+"r": 571,
+"o": 437,
+"ar": "أَشْتَاتْ",
+"tr": "eştât",
+"m": "bölük bölük, dağınık",
+"x": "يَصْدُرُ النَّاسُ أَشْتَاتًا insanlar bölük bölük döner · جَمِيعًا أَوْ أَشْتَاتًا topluca ya da ayrı ayrı · Kökü ش ت ت (dağılmak)",
+"n": 2,
+"k": "isim",
+"kok": "ش ت ت",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 30
+},
+{
+"id": "V_3afrg_3aI",
+"r": 572,
+"o": 448,
+"ar": "فَرَغَ",
+"tr": "ferağa",
+"m": "boşalmak; (işini) bitirmek",
+"x": "فَإِذَا فَرَغْتَ فَانْصَبْ bir işi bitirince (diğerine) koyul · Kökü ف ر غ (boş olmak)",
+"n": 2,
+"k": "fiil",
+"kok": "ف ر غ",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 31
+},
+{
+"id": "V_3anSb_3aI",
+"r": 573,
+"o": 449,
+"ar": "نَصِبَ",
+"tr": "nasıbe",
+"m": "yorulmak, (işe) koyulmak; dikmek",
+"x": "فَإِذَا فَرَغْتَ فَانْصَبْ bir işi bitirince (diğerine) koyul, yorul · وَإِلَى الْجِبَالِ كَيْفَ نُصِبَتْ dağlara, nasıl dikildiğine (bakmazlar mı?)",
+"n": 2,
+"k": "fiil",
+"kok": "ن ص ب",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 31
+},
+{
+"id": "L_3aqud_7euws",
+"r": 574,
+"o": 453,
+"ar": "قُدُّوسْ",
+"tr": "kuddûs",
+"m": "her eksiklikten arınmış, çok kutsal",
+"x": "اَلْمَلِكُ الْقُدُّوسُ hükümran, çok kutsal · el-Kuddûs: Allah’ın adı · Kökü ق د س (temiz olmak); Kudüs ve mukaddes bu köktendir",
+"n": 2,
+"k": "isim",
+"kok": "ق د س",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 32
+},
+{
+"id": "L_3amuhayomin",
+"r": 575,
+"o": 454,
+"ar": "مُهَيْمِنْ",
+"tr": "müheymin",
+"m": "gözetip koruyan",
+"x": "اَلْمُؤْمِنُ الْمُهَيْمِنُ güven veren, gözetip koruyan (Allah’ın adları) · وَمُهَيْمِنًا عَلَيْهِ (Kur’an) onu (önceki kitapları) gözetip koruyan",
+"n": 2,
+"k": "isim",
+"kok": "ه م ن",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 32
+},
+{
+"id": "V_3axTA_3aIV",
+"r": 576,
+"o": 469,
+"ar": "أَخْطَأَ",
+"tr": "ahtae",
+"m": "yanılmak, hata etmek",
+"x": "إِنْ نَسِينَا أَوْ أَخْطَأْنَا unutur ya da yanılırsak · Kökü خ ط أ; hata bu köktendir",
+"n": 2,
+"k": "fiil",
+"kok": "خ ط أ",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 33,
+"b": 355
+},
+{
+"id": "L_3aTaAqap",
+"r": 577,
+"o": 473,
+"ar": "طَاقَة",
+"tr": "tâkat",
+"m": "güç, takat",
+"x": "مَا لَا طَاقَةَ لَنَا بِهِ gücümüzün yetmediği şey · لَا طَاقَةَ لَنَا الْيَوْمَ بِجَالُوتَ وَجُنُودِهِ bugün bizim Câlût’a ve ordusuna gücümüz yetmez",
+"n": 2,
+"k": "isim",
+"kok": "ط و ق",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 33
+},
+{
+"id": "L_3avaAliv",
+"r": 578,
+"o": 494,
+"ar": "ثَالِثْ",
+"tr": "sâlis",
+"m": "üçüncü",
+"x": "فَعَزَّزْنَا بِثَالِثٍ bir üçüncüsüyle destekledik · Kökü ث ل ث; ثَلَاثَة üç",
+"n": 2,
+"k": "isim",
+"kok": "ث ل ث",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 35
+},
+{
+"id": "L_3axa_60midiyn",
+"r": 579,
+"o": 520,
+"ar": "خَامِدِينْ",
+"tr": "hâmidîn",
+"m": "sönüp gidenler",
+"x": "فَإِذَا هُمْ خَامِدُونَ hemen sönüp gittiler · حَصِيدًا خَامِدِينَ biçilmiş, sönmüş (hale getirdik)",
+"n": 2,
+"k": "isim",
+"kok": "خ م د",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 37
+},
+{
+"id": "L_3amuZolim",
+"r": 580,
+"o": 535,
+"ar": "مُظْلِمْ",
+"tr": "muzlim",
+"m": "karanlıkta kalan; karanlık",
+"x": "فَإِذَا هُمْ مُظْلِمُونَ bir de bakarsın karanlıkta kalmışlar · Kökü ظ ل م; ظُلُمَاتْ karanlıklar",
+"n": 2,
+"k": "isim",
+"kok": "ظ ل م",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 39
+},
+{
+"id": "L_3amanaAzil",
+"r": 581,
+"o": 541,
+"ar": "مَنَازِلْ",
+"tr": "menâzil",
+"m": "konaklar, duraklar",
+"x": "قَدَّرْنَاهُ مَنَازِلَ ona konaklar belirledik · Tekili مَنْزِلْ · Kökü ن ز ل (inmek, konaklamak)",
+"n": 2,
+"k": "isim",
+"kok": "ن ز ل",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 39
+},
+{
+"id": "L_3afalak",
+"r": 582,
+"o": 549,
+"ar": "فَلَكْ",
+"tr": "felek",
+"m": "yörünge, felek",
+"x": "وَكُلٌّ فِي فَلَكٍ يَسْبَحُونَ her biri bir yörüngede yüzüp gider · Dikkat: فُلْكْ gemi, فَلَقْ tan yeri",
+"n": 2,
+"k": "isim",
+"kok": "ف ل ك",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 39
+},
+{
+"id": "V_3ansl_3aI",
+"r": 583,
+"o": 567,
+"ar": "نَسَلَ",
+"tr": "nesele",
+"m": "akın akın koşmak",
+"x": "إِلَى رَبِّهِمْ يَنْسِلُونَ Rablerine koşarak çıkarlar · وَهُمْ مِنْ كُلِّ حَدَبٍ يَنْسِلُونَ her tepeden akın ederler",
+"n": 2,
+"k": "fiil",
+"kok": "ن س ل",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 41
+},
+{
+"id": "L_3ajibil_7eap",
+"r": 584,
+"o": 581,
+"ar": "جِبِلّ",
+"tr": "cibill",
+"m": "nesil, kalabalık topluluk",
+"x": "وَلَقَدْ أَضَلَّ مِنْكُمْ جِبِلًّا كَثِيرًا andolsun, (şeytan) sizden pek çok nesli saptırdı · وَالْجِبِلَّةَ الْأَوَّلِينَ ve önceki nesilleri (yaratan)",
+"n": 2,
+"k": "isim",
+"kok": "ج ب ل",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 42
+},
+{
+"id": "L_3a_24_7eiEor",
+"r": 585,
+"o": 596,
+"ar": "شِعْرْ",
+"tr": "şi’r",
+"m": "şiir",
+"x": "وَمَا عَلَّمْنَاهُ الشِّعْرَ وَمَا يَنْبَغِي لَهُ ona şiir öğretmedik, (bu) ona yakışmaz da · Aynı kökten: شَاعِرْ şair: بَلْ هُوَ شَاعِرٌ hayır, o bir şairdir (dediler) · Sayıya giren öbür yer başka bir kelimedir: وَأَشْعَارِهَا ve (davarların) kıllarından (Nahl 80)",
+"n": 2,
+"k": "isim",
+"kok": "ش ع ر",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 44
+},
+{
+"id": "V_3a_2all_3aII",
+"r": 586,
+"o": 598,
+"ar": "ذَلَّلَ",
+"tr": "zellele",
+"m": "boyun eğdirmek, (hizmete) amade kılmak",
+"x": "وَذَلَّلْنَاهَا لَهُمْ onları kendilerine boyun eğdirdik · وَذُلِّلَتْ قُطُوفُهَا تَذْلِيلًا meyveleri iyice (toplanmaya) amade kılınmıştır · Kökü ذ ل ل; أَذَلَّ alçalttı",
+"n": 2,
+"k": "fiil",
+"kok": "ذ ل ل",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 44,
+"b": 353
+},
+{
+"id": "L_3aramiym",
+"r": 587,
+"o": 607,
+"ar": "رَمِيمْ",
+"tr": "ramîm",
+"m": "çürümüş, ufalanmış",
+"x": "مَنْ يُحْيِي الْعِظَامَ وَهِيَ رَمِيمٌ çürümüşken kemikleri kim diriltecek? · إِلَّا جَعَلَتْهُ كَالرَّمِيمِ onu çürümüş bir şey gibi yapmadan (bırakmıyordu)",
+"n": 2,
+"k": "isim",
+"kok": "ر م م",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 45
+},
+{
+"id": "L_3axal_7ea_60q",
+"r": 588,
+"o": 615,
+"ar": "خَلَّاقْ",
+"tr": "hallâk",
+"m": "her şeyi yaratan",
+"x": "وَهُوَ الْخَلَّاقُ الْعَلِيمُ O her şeyi yaratan, her şeyi bilendir · إِنَّ رَبَّكَ هُوَ الْخَلَّاقُ الْعَلِيمُ şüphesiz Rabbin her şeyi yaratan, her şeyi bilendir",
+"n": 2,
+"k": "isim",
+"kok": "خ ل ق",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 45
+},
+{
+"id": "V_3azlq_3aIV",
+"r": 589,
+"o": 378,
+"ar": "أَزْلَقَ",
+"tr": "ezlaka",
+"m": "kaydırıp devirmek",
+"x": "لَيُزْلِقُونَكَ بِأَبْصَارِهِمْ seni bakışlarıyla (neredeyse) kaydırıp devireceklerdi · Bu fiil Kur’an’da yalnız burada geçer",
+"n": 1,
+"k": "fiil",
+"kok": "ز ل ق",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 21,
+"b": 355
+},
+{
+"id": "L_3aEaSor",
+"r": 590,
+"o": 381,
+"ar": "عَصْرْ",
+"tr": "asr",
+"m": "asır, çağ; ikindi vakti",
+"x": "وَالْعَصْرِ asra (zamana) andolsun · Sure adını buradan alır; bu kelime Kur’an’da yalnız burada geçer",
+"n": 1,
+"k": "isim",
+"kok": "ع ص ر",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 22
+},
+{
+"id": "V_3azwr_3aI",
+"r": 591,
+"o": 415,
+"ar": "زَارَ",
+"tr": "zâra",
+"m": "ziyaret etmek",
+"x": "حَتَّى زُرْتُمُ الْمَقَابِرَ ta kabirleri ziyaret edinceye (kabre girinceye) kadar · Bu fiil Kur’an’da yalnız burada geçer",
+"n": 1,
+"k": "fiil",
+"kok": "ز و ر",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 28
+},
+{
+"id": "L_3amaqaAbir",
+"r": 592,
+"o": 416,
+"ar": "مَقَابِرْ",
+"tr": "mekâbir",
+"m": "mezarlıklar, kabirler",
+"x": "حَتَّى زُرْتُمُ الْمَقَابِرَ kabirleri ziyaret edinceye kadar · Kökü ق ب ر; قَبْرْ kabir",
+"n": 1,
+"k": "isim",
+"kok": "ق ب ر",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 28
+},
+{
+"id": "V_3aSdr_3aI",
+"r": 593,
+"o": 436,
+"ar": "صَدَرَ",
+"tr": "sadera",
+"m": "dönmek, (bir yerden) çıkıp gelmek",
+"x": "يَوْمَئِذٍ يَصْدُرُ النَّاسُ أَشْتَاتًا o gün insanlar bölük bölük döner · Bu fiil (I. kalıp) Kur’an’da yalnız burada geçer · Aynı kökten: صَدْرْ göğüs",
+"n": 1,
+"k": "fiil",
+"kok": "ص د ر",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 30
+},
+{
+"id": "V_3anqD_3aIV",
+"r": 594,
+"o": 443,
+"ar": "أَنْقَضَ",
+"tr": "enkada",
+"m": "belini bükmek (ağırlığıyla)",
+"x": "اَلَّذِي أَنْقَضَ ظَهْرَكَ belini büken (yükü) · Bu fiil Kur’an’da yalnız burada geçer",
+"n": 1,
+"k": "fiil",
+"kok": "ن ق ض",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 31,
+"b": 355
+},
+{
+"id": "L_3aHariyS",
+"r": 595,
+"o": 400,
+"ar": "حَرِيصْ",
+"tr": "harîs",
+"m": "düşkün, çok istekli",
+"x": "حَرِيصٌ عَلَيْكُمْ size çok düşkün · Bu kelime Kur’an’da yalnız burada geçer; hırs aynı köktendir",
+"n": 1,
+"k": "isim",
+"kok": "ح ر ص",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 26
+},
+{
+"id": "V_3aEzz_3aIV",
+"r": 596,
+"o": 408,
+"ar": "أَعَزَّ",
+"tr": "e’azze",
+"m": "aziz kılmak, güçlü kılmak",
+"x": "وَتُعِزُّ مَنْ تَشَاءُ dilediğini aziz kılarsın · Kökü ع ز ز; عِزَّة izzet · Bu fiil Kur’an’da yalnız burada geçer",
+"n": 1,
+"k": "fiil",
+"kok": "ع ز ز",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 27,
+"b": 355
+},
+{
+"id": "V_3a_2all_3aIV",
+"r": 597,
+"o": 409,
+"ar": "أَذَلَّ",
+"tr": "ezelle",
+"m": "zelil kılmak, alçaltmak",
+"x": "وَتُذِلُّ مَنْ تَشَاءُ dilediğini alçaltırsın · Karşıtı: وَتُعِزُّ مَنْ تَشَاءُ dilediğini aziz kılarsın · Kökü ذ ل ل (boyun eğmek); zillet bu köktendir",
+"n": 1,
+"k": "fiil",
+"kok": "ذ ل ل",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 27,
+"b": 355
+},
+{
+"id": "L_3amuSaw_7eir",
+"r": 598,
+"o": 459,
+"ar": "مُصَوِّرْ",
+"tr": "musavvir",
+"m": "şekil veren",
+"x": "اَلْبَارِئُ الْمُصَوِّرُ var eden, şekil veren · وَصَوَّرَكُمْ فَأَحْسَنَ صُوَرَكُمْ size şekil verdi, şeklinizi de güzel yaptı · Bu kelime Kur’an’da yalnız burada geçer",
+"n": 1,
+"k": "isim",
+"kok": "ص و ر",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 32
+},
+{
+"id": "L_3aguforaAn",
+"r": 599,
+"o": 462,
+"ar": "غُفْرَانْ",
+"tr": "ğufrân",
+"m": "bağışlama, mağfiret",
+"x": "غُفْرَانَكَ رَبَّنَا Rabbimiz, senden bağışlama dileriz · Bu kelime Kur’an’da yalnız burada geçer · Kökü غ ف ر; غَفَرَ bağışladı",
+"n": 1,
+"k": "isim",
+"kok": "غ ف ر",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 33
+},
+{
+"id": "L_3am_7euqomaHuwn",
+"r": 600,
+"o": 479,
+"ar": "مُقْمَحُونْ",
+"tr": "mukmehûn",
+"m": "başları yukarı kalkık (kıpırdayamaz)",
+"x": "فَهُمْ مُقْمَحُونَ başları yukarı kalkık kalmıştır · Bu kelime Kur’an’da yalnız burada geçer",
+"n": 1,
+"k": "isim",
+"kok": "ق م ح",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 34
+},
+{
+"id": "V_3ag_24w_3aIV",
+"r": 601,
+"o": 481,
+"ar": "أَغْشَى",
+"tr": "ağşâ",
+"m": "örtmek, perdelemek",
+"x": "فَأَغْشَيْنَاهُمْ فَهُمْ لَا يُبْصِرُونَ gözlerini perdeledik, artık göremezler · Kökü غ ش و; غِشَاوَة perde · Bu fiil Kur’an’da yalnız burada geçer",
+"n": 1,
+"k": "fiil",
+"kok": "غ ش و",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 34,
+"b": 355
+},
+{
+"id": "V_3aEzz_3aII",
+"r": 602,
+"o": 493,
+"ar": "عَزَّزَ",
+"tr": "azzeze",
+"m": "güçlendirmek, desteklemek",
+"x": "فَعَزَّزْنَا بِثَالِثٍ bir üçüncüsüyle destekledik · Kökü ع ز ز; عِزَّة güç · Bu fiil Kur’an’da yalnız burada geçer",
+"n": 1,
+"k": "fiil",
+"kok": "ع ز ز",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 35,
+"b": 353
+},
+{
+"id": "V_3aslx_3aI",
+"r": 603,
+"o": 534,
+"ar": "سَلَخَ",
+"tr": "selaha",
+"m": "sıyırmak, soymak",
+"x": "نَسْلَخُ مِنْهُ النَّهَارَ gündüzü ondan sıyırırız · Bu fiil (I. kalıp) Kur’an’da yalnız burada geçer",
+"n": 1,
+"k": "fiil",
+"kok": "س ل خ",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 39
+},
+{
+"id": "L_3aEurojuwn",
+"r": 604,
+"o": 543,
+"ar": "عُرْجُونْ",
+"tr": "urcûn",
+"m": "hurma salkımının sapı",
+"x": "كَالْعُرْجُونِ الْقَدِيمِ eskimiş (kurumuş, eğrilmiş) hurma salkımı sapı gibi · Bu kelime Kur’an’da yalnız burada geçer",
+"n": 1,
+"k": "isim",
+"kok": "ع ر ج",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 39
+},
+{
+"id": "L_3aSariyx",
+"r": 605,
+"o": 555,
+"ar": "صَرِيخْ",
+"tr": "sarîh",
+"m": "imdada yetişen",
+"x": "فَلَا صَرِيخَ لَهُمْ onların imdadına yetişen olmaz · Bu kelime Kur’an’da yalnız burada geçer · Kökü ص ر خ (feryat etmek)",
+"n": 1,
+"k": "isim",
+"kok": "ص ر خ",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 40
+},
+{
+"id": "L_3atawoSiyap",
+"r": 606,
+"o": 563,
+"ar": "تَوْصِيَة",
+"tr": "tevsıye",
+"m": "vasiyet, tavsiye",
+"x": "فَلَا يَسْتَطِيعُونَ تَوْصِيَةً vasiyet bile edemezler · Bu kelime Kur’an’da yalnız burada geçer · Aynı kökten: وَتَوَاصَوْا birbirlerine tavsiye ettiler (Asr)",
+"n": 1,
+"k": "isim",
+"kok": "و ص ي",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 41
+},
+{
+"id": "L_3am_7earoqad",
+"r": 607,
+"o": 568,
+"ar": "مَرْقَدْ",
+"tr": "markad",
+"m": "uyku yeri, yatak",
+"x": "مَنْ بَعَثَنَا مِنْ مَرْقَدِنَا bizi yattığımız yerden kim kaldırdı? · Bu kelime Kur’an’da yalnız burada geçer · Kökü ر ق د (uyumak)",
+"n": 1,
+"k": "isim",
+"kok": "ر ق د",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 41
+},
+{
+"id": "L_3a_24ugul",
+"r": 608,
+"o": 570,
+"ar": "شُغُلْ",
+"tr": "şuğul",
+"m": "meşguliyet, iş",
+"x": "فِي شُغُلٍ فَاكِهُونَ meşguliyet içinde safa sürerler · Bu kelime Kur’an’da yalnız burada geçer; meşgul aynı köktendir",
+"n": 1,
+"k": "isim",
+"kok": "ش غ ل",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 42
+},
+{
+"id": "V_3amyz_3aVIII",
+"r": 609,
+"o": 577,
+"ar": "اِمْتَازَ",
+"tr": "imtâze",
+"m": "ayrılmak",
+"x": "وَامْتَازُوا الْيَوْمَ أَيُّهَا الْمُجْرِمُونَ ey suçlular, bugün (müminlerden) ayrılın! · Bu fiil Kur’an’da yalnız burada geçer · Aynı kökten: حَتَّى يَمِيزَ الْخَبِيثَ مِنَ الطَّيِّبِ kötüyü iyiden ayırıncaya kadar",
+"n": 1,
+"k": "fiil",
+"kok": "م ي ز",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 42,
+"b": 357
+},
+{
+"id": "V_3amsx_3aI",
+"r": 610,
+"o": 590,
+"ar": "مَسَخَ",
+"tr": "mesaha",
+"m": "başka bir şekle sokmak",
+"x": "لَمَسَخْنَاهُمْ عَلَى مَكَانَتِهِمْ onları yerlerinde başka bir şekle sokardık (dondururduk) · Bu fiil Kur’an’da yalnız burada geçer",
+"n": 1,
+"k": "fiil",
+"kok": "م س خ",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 43
+},
+{
+"id": "L_3amuDiy_7e",
+"r": 611,
+"o": 592,
+"ar": "مُضِيّ",
+"tr": "mudıyy",
+"m": "ileri gitme",
+"x": "فَمَا اسْتَطَاعُوا مُضِيًّا وَلَا يَرْجِعُونَ ne ileri gidebilirler ne geri dönebilirlerdi · Bu kelime Kur’an’da yalnız burada geçer · Kökü م ض ي (geçip gitmek)",
+"n": 1,
+"k": "isim",
+"kok": "م ض ي",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 43
+},
+{
+"id": "V_3anks_3aII",
+"r": 612,
+"o": 594,
+"ar": "نَكَّسَ",
+"tr": "nekkese",
+"m": "tersine çevirmek",
+"x": "نُنَكِّسْهُ فِي الْخَلْقِ onu yaratılışta tersine çeviririz (gücünü geri alırız) · Bu fiil Kur’an’da yalnız burada geçer",
+"n": 1,
+"k": "fiil",
+"kok": "ن ك س",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 43,
+"b": 353
+},
+{
+"id": "L_3arakuwb",
+"r": 613,
+"o": 599,
+"ar": "رَكُوبْ",
+"tr": "rakûb",
+"m": "binek",
+"x": "فَمِنْهَا رَكُوبُهُمْ onlardan binekleri vardır · Bu kelime Kur’an’da yalnız burada geçer · Kökü ر ك ب; رَكِبَ bindi",
+"n": 1,
+"k": "isim",
+"kok": "ر ك ب",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 44
+},
+{
+"id": "L_3a_3eaxoDar",
+"r": 614,
+"o": 611,
+"ar": "أَخْضَرْ",
+"tr": "ahdar",
+"m": "yeşil",
+"x": "مِنَ الشَّجَرِ الْأَخْضَرِ yeşil ağaçtan · Bu kelime Kur’an’da yalnız burada geçer; çoğulu خُضْرْ: ثِيَابًا خُضْرًا yeşil elbiseler",
+"n": 1,
+"k": "isim",
+"kok": "خ ض ر",
+"f": [],
+"fo": [],
+"fm": [],
+"nz": 45
+},
+{
+"id": "B_3aVI",
+"r": 615,
+"o": 383,
+"ar": "تَفَاعَلَ",
+"tr": "tefâ’ale",
+"m": "karşılıklı (birbirine)",
+"x": "Başa تَـ gelir, ilk harften sonra uzatma elifi gelir. İşin birden çok kişi arasında karşılıklı yapıldığını gösterir: سَأَلَ sordu → يَتَسَاءَلُونَ birbirlerine soruyorlar · وَتَوَاصَوْا بِالْحَقِّ birbirlerine hakkı tavsiye ettiler. Bazen karşılıklılık yoktur: تَبَارَكَ yücedir, hayrı boldur. Mastarı تَفَاعُلْ: اَلتَّكَاثُرُ çoklukta yarışma",
+"n": 0,
+"k": "kalip",
+"kok": "",
+"f": [
+"يَتَسَآءَلُونَ",
+"تَبَارَكَ"
+],
+"fo": [
+"yetesâelûne",
+"tebârake"
+],
+"fm": [
+"birbirlerine sorarlar",
+"yücedir, hayrı boldur"
+],
+"nz": 22,
+"nf": 69
+},
+{
+"id": "B_3aVII",
+"r": 616,
+"o": 545,
+"ar": "اِنْفَعَلَ",
+"tr": "infe’ale",
+"m": "kendiliğinden olma (edilgen)",
+"x": "Başa اِنْـ gelir. İş, bir yapan olmadan kendiliğinden olur gibi anlatılır, anlam çoğu zaman edilgendir: شَقَّ yardı → اِنْشَقَّ yarıldı: وَانْشَقَّ الْقَمَرُ ay yarıldı. Bazı fiillerde anlam ayrıdır: يَنْبَغِي uygun olur, yakışır · فَانْطَلَقَا (ikisi) yola koyuldular. Şimdiki zamanda: يَنْبَغِي",
+"n": 0,
+"k": "kalip",
+"kok": "",
+"f": [
+"يَنْبَغِى",
+"فَانْطَلَقَا"
+],
+"fo": [
+"yenbağî",
+"fentalakâ"
+],
+"fm": [
+"uygun olur, yakışır",
+"derken (ikisi) yola koyuldular"
+],
+"nz": 39,
+"nf": 48
 }
 ],
 "notOkunus": {
@@ -9263,6 +14663,263 @@
 "تَفَعَّلَ": "tefa’’ale",
 "اِفْتَعَلَ": "ifte’ale",
 "اِسْتَفْعَلَ": "istef’ale",
+"وَعْدْ": "va’d",
+"بَصَرْ": "basar",
+"مُلْكْ": "mülk",
+"سَمِيعْ": "semî’",
+"شَكَرَ": "şekera",
+"قَدِيرْ": "kadîr",
+"مَيِّتْ": "meyyit",
+"شَهِدَ": "şehide",
+"سَلَامْ": "selâm",
+"سَوْفَ": "sevfe",
+"كَذَبَ": "kezebe",
+"اِسْتَطَاعَ": "istatâ’a",
+"سُبْحَانْ": "subhân",
+"حَمَلَ": "hamele",
+"عَلَّمَ": "alleme",
+"أَنْذَرَ": "enzera",
+"خَشِيَ": "haşiye",
+"أَحْيَا": "ahyâ",
+"أَيّ": "eyy",
+"أَرَى": "erâ",
+"بَشَّرَ": "beşşera",
+"ضَلَالْ": "dalâl",
+"بَشَرْ": "beşer",
+"حَزِنَ": "hazine",
+"نَسِيَ": "nesiye",
+"مَتَاعْ": "metâ’",
+"حِينْ": "hîn",
+"مُرْسَلْ": "mürsel",
+"خَاسِرِينْ": "hâsirîn",
+"كَلَّا": "kellâ",
+"شَمْسْ": "şems",
+"أَنْعَامْ": "en’âm",
+"ذُرِّيَّة": "zürriyyet",
+"تَوَلَّى": "tevellâ",
+"وَاحِدَة": "vâhide",
+"كَرِيمْ": "kerîm",
+"تَوَكَّلَ": "tevekkele",
+"عَرْشْ": "arş",
+"أَبْصَرَ": "ebsara",
+"رَجُلْ": "racül",
+"جُنْدْ": "cünd",
+"رَحِمَ": "rahime",
+"مَصِيرْ": "masîr",
+"مَغْفِرَة": "mağfiret",
+"أَنَّى": "ennâ",
+"عَفَا": "afâ",
+"غَافِلْ": "ğâfil",
+"سَوَاءْ": "sevâ’",
+"قَدَّمَ": "kaddeme",
+"قَمَرْ": "kamer",
+"جَحِيمْ": "cehîm",
+"لِسَانْ": "lisân",
+"آدَمْ": "Âdem",
+"كَادَ": "kâde",
+"شَهَادَة": "şehâdet",
+"قَرْنْ": "karn",
+"فُلْكْ": "fülk",
+"وَهَبَ": "vehebe",
+"رَفَعَ": "rafe’a",
+"بَلَى": "belâ",
+"دُعَاءْ": "du’â",
+"شَهْرْ": "şehr",
+"وَضَعَ": "vada’a",
+"حَقَّ": "hakka",
+"اِسْتَهْزَأَ": "istehzee",
+"كَمْ": "kem",
+"رُوحْ": "rûh",
+"سَعَى": "se’â",
+"لَدَى": "ledâ",
+"كَلَّمَ": "kelleme",
+"أَنْشَأَ": "enşee",
+"فَقِهَ": "fekıhe",
+"مُعْرِضُونْ": "mu’ridûn",
+"نَفَخَ": "nefaha",
+"مَرَّة": "merre",
+"لَدُنْ": "ledün",
+"عَالِمْ": "âlim",
+"ذَكَّرَ": "zekkera",
+"عَادَ": "âde",
+"أَسَرَّ": "eserra",
+"نَعِيمْ": "ne’îm",
+"أَدْرَى": "edrâ",
+"حُسْنَى": "husnâ",
+"مُهْتَدُونْ": "mühtedûn",
+"أَغْرَقَ": "ağraka",
+"مَوْلَى": "mevlâ",
+"اِنْتَهَى": "intehâ",
+"أَنْبَتَ": "enbete",
+"صَبْرْ": "sabr",
+"تَنْزِيلْ": "tenzîl",
+"مُسْرِفْ": "müsrif",
+"قَدَّرَ": "kaddera",
+"صَدَقَ": "sadaka",
+"رِجْلْ": "ricl",
+"حَلَّ": "halle",
+"أَلْفْ": "elf",
+"ظَهْرْ": "zahr",
+"أَثَرْ": "eser",
+"مَدِينَة": "medîne",
+"لَيْتَ": "leyte",
+"ظِلّ": "zıll",
+"قَادِرْ": "kâdir",
+"وَصَفَ": "vasafe",
+"اِثْنَانْ": "isnân",
+"بَلَاغْ": "belâğ",
+"ضُرّ": "durr",
+"شَفَاعَة": "şefâat",
+"صَيْحَة": "sayha",
+"إِمَامْ": "imâm",
+"وِزْرْ": "vizr",
+"خَالِقْ": "hâlik",
+"أَفْوَاهْ": "efvâh",
+"أَعْلَنَ": "a’lene",
+"نُطْفَة": "nutfe",
+"مَجْنُونْ": "mecnûn",
+"يَسَّرَ": "yessera",
+"عِزَّة": "izzet",
+"رَءُوفْ": "raûf",
+"حَسْبْ": "hasb",
+"نَزَعَ": "neze’a",
+"عِنَبْ": "ineb",
+"فَاكِهَة": "fâkihe",
+"مُقِيمْ": "mukîm",
+"أَوْلَجَ": "evlece",
+"أَحْصَى": "ahsâ",
+"فَطَرَ": "fatara",
+"مُحْضَرْ": "muhdar",
+"مُسْتَقَرّ": "müstakarr",
+"صُورْ": "sûr",
+"تَقَبَّلَ": "tekabbele",
+"جَبَّارْ": "cebbâr",
+"فَرَّقَ": "ferraka",
+"آخَذَ": "âhaze",
+"عُنُقْ": "unuk",
+"أَغْلَالْ": "ağlâl",
+"رَكِبَ": "rakibe",
+"مَتَى": "metâ",
+"يَقِينْ": "yekîn",
+"لَيْلَة": "leyle",
+"مِثْقَالْ": "miskâl",
+"اِخْتَصَمَ": "ihtasame",
+"مُتَّكِئِينْ": "müttekiîn",
+"مَنَافِعْ": "menâfi’",
+"قَدْرْ": "kadr",
+"يُسْرْ": "yüsr",
+"مُتَكَبِّرْ": "mütekebbir",
+"كَلَّفَ": "kellefe",
+"حَسْرَة": "hasret",
+"حَبّ": "habb",
+"نَخِيلْ": "nehîl",
+"سَابِقْ": "sâbik",
+"شَجَرْ": "şecer",
+"سَلَّمَ": "selleme",
+"رَاحِمِينْ": "râhimîn",
+"تَنَزَّلَ": "tenezzele",
+"فَجْرْ": "fecr",
+"أَثْقَالْ": "eskâl",
+"ذَرَّة": "zerre",
+"فَجَّرَ": "feccera",
+"اِنْبَغَى": "inbağâ",
+"أَدْرَكَ": "edrake",
+"عَهِدَ": "ahide",
+"شَرَحَ": "şeraha",
+"عُسْرْ": "usr",
+"وُسْعْ": "vus’",
+"اِكْتَسَبَ": "iktesebe",
+"حَمَّلَ": "hammele",
+"رَجَمَ": "raceme",
+"طَائِرْ": "tâir",
+"مُكْرَمُونْ": "mükramûn",
+"مُنْزِلِينْ": "münzilîn",
+"ثَمَرْ": "semer",
+"تَقْدِيرْ": "takdîr",
+"أَرَائِكْ": "erâik",
+"خَتَمَ": "hateme",
+"طَمَسَ": "tamese",
+"اِسْتَبَقَ": "istebaka",
+"مَكَانَة": "mekâne",
+"عَمَّرَ": "ammera",
+"خَصِيمْ": "hasîm",
+"أَوْقَدَ": "evkade",
+"أَلْهَى": "elhâ",
+"رَغِبَ": "rağibe",
+"سَدّ": "sedd",
+"أَنْقَذَ": "enkaze",
+"سَبَحَ": "sebeha",
+"مَلَكُوتْ": "melekût",
+"تَسْلِيمْ": "teslîm",
+"وَهَّابْ": "vehhâb",
+"قُرَّة": "kurre",
+"تَوَاصَى": "tevâsâ",
+"زَلْزَلَ": "zelzele",
+"أَخْبَارْ": "ahbâr",
+"عَنِتَ": "anite",
+"بَارِئْ": "bâri’",
+"إِصْرْ": "isr",
+"أَذْقَانْ": "ezkân",
+"تَطَيَّرَ": "tatayyera",
+"أَقْصَى": "aksâ",
+"قَدِيمْ": "kadîm",
+"مَشْحُونْ": "meşhûn",
+"أَجْدَاثْ": "ecdâs",
+"فَاكِهِينْ": "fâkihîn",
+"اِدَّعَى": "idde’â",
+"مَشْرَبْ": "meşrab",
+"أَزَاغَ": "ezâğa",
+"خُسْرْ": "husr",
+"تَكَاثُرْ": "tekâsür",
+"مَطْلَعْ": "matla’",
+"زِلْزَالْ": "zilzâl",
+"حَدَّثَ": "haddese",
+"أَشْتَاتْ": "eştât",
+"فَرَغَ": "ferağa",
+"نَصِبَ": "nasıbe",
+"قُدُّوسْ": "kuddûs",
+"مُهَيْمِنْ": "müheymin",
+"أَخْطَأَ": "ahtae",
+"طَاقَة": "tâkat",
+"ثَالِثْ": "sâlis",
+"خَامِدِينْ": "hâmidîn",
+"مُظْلِمْ": "muzlim",
+"مَنَازِلْ": "menâzil",
+"فَلَكْ": "felek",
+"نَسَلَ": "nesele",
+"جِبِلّ": "cibill",
+"شِعْرْ": "şi’r",
+"ذَلَّلَ": "zellele",
+"رَمِيمْ": "ramîm",
+"خَلَّاقْ": "hallâk",
+"أَزْلَقَ": "ezlaka",
+"عَصْرْ": "asr",
+"زَارَ": "zâra",
+"مَقَابِرْ": "mekâbir",
+"صَدَرَ": "sadera",
+"أَنْقَضَ": "enkada",
+"حَرِيصْ": "harîs",
+"أَعَزَّ": "e’azze",
+"أَذَلَّ": "ezelle",
+"مُصَوِّرْ": "musavvir",
+"غُفْرَانْ": "ğufrân",
+"مُقْمَحُونْ": "mukmehûn",
+"أَغْشَى": "ağşâ",
+"عَزَّزَ": "azzeze",
+"سَلَخَ": "selaha",
+"عُرْجُونْ": "urcûn",
+"صَرِيخْ": "sarîh",
+"تَوْصِيَة": "tevsıye",
+"مَرْقَدْ": "markad",
+"شُغُلْ": "şuğul",
+"اِمْتَازَ": "imtâze",
+"مَسَخَ": "mesaha",
+"مُضِيّ": "mudıyy",
+"نَكَّسَ": "nekkese",
+"رَكُوبْ": "rakûb",
+"أَخْضَرْ": "ahdar",
+"تَفَاعَلَ": "tefâ’ale",
+"اِنْفَعَلَ": "infe’ale",
 "وَقَالَ": "ve kâle",
 "وَاللَّيْلِ": "vel-leyli",
 "ـهُمْ": "-hüm",
@@ -9482,7 +15139,6 @@
 "كِتَابٌ مُبِينٌ": "kitâbün mübînün",
 "عَدُوٌّ مُبِينٌ": "adüvvün mübînün",
 "سَيَقُولُونَ": "seyekûlûne",
-"سَوْفَ": "sevfe",
 "غَفُورٌ رَحِيمٌ": "ğafûrun rahîmün",
 "بِالْآخِرَةِ": "bil-âhireti",
 "اَلدُّنْيَا وَالْآخِرَةِ": "ed-dünyâ vel-âhireti",
@@ -9817,8 +15473,6 @@
 "أَعُوذُ": "e’ûzü",
 "أَعْلَمُ": "a’lemü",
 "أُرِيدُ": "ürîdü",
-"عَلَّمَ": "alleme",
-"كَذَبَ": "kezebe",
 "يُكَذِّبُ": "yükezzibü",
 "يُرَاءُونَ": "yürâûne",
 "يُقَاتِلُونَ": "yukâtilûne",
@@ -9836,6 +15490,537 @@
 "اِسْتَقَامَ": "istakâme",
 "اِسْتَكْبَرَ": "istekbera",
 "اَلْمُسْتَقِيمَ": "el-müstakîme",
+"مَتَى هٰذَا الْوَعْدُ": "metâ hâzel-va’dü",
+"إِنَّ وَعْدَ اللَّهِ حَقٌّ": "inne va’dallâhi hakkun",
+"بِأَبْصَارِهِمْ": "bi’ebsârihim",
+"أَبْصَارْ": "ebsâr",
+"إِنَّ فِي ذٰلِكَ لَعِبْرَةً لِأُولِي الْأَبْصَارِ": "inne fî zâlike le’ibraten li’ülil-ebsâri",
+"مَالِكَ الْمُلْكِ": "mâlikel-mülki",
+"لَهُ مُلْكُ السَّمَاوَاتِ وَالْأَرْضِ": "lehü mülküs-semâvâti vel-ardı",
+"إِنَّكَ أَنْتَ السَّمِيعُ الْعَلِيمُ": "inneke entes-semî’ul-alîmü",
+"إِنَّ اللَّهَ سَمِيعٌ بَصِيرٌ": "innallâhe semî’un basîrun",
+"أَفَلَا يَشْكُرُونَ": "efelâ yeşkürûne",
+"لَعَلَّكُمْ تَشْكُرُونَ": "le’alleküm teşkürûne",
+"وَاشْكُرُوا لِي وَلَا تَكْفُرُونِ": "veşkürû lî ve lâ tekfürûni",
+"إِنَّكَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ": "inneke alâ külli şey’in kadîrun",
+"إِنَّ اللَّهَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ": "innallâhe alâ külli şey’in kadîrun",
+"وَتُخْرِجُ الْحَيَّ مِنَ الْمَيِّتِ": "ve tuhricül-hayye minel-meyyiti",
+"اَلْأَرْضُ الْمَيْتَةُ": "el-ardul-meytetü",
+"مَوْتَى": "mevtâ",
+"نُحْيِي الْمَوْتَى": "nuhyil-mevtâ",
+"وَتَشْهَدُ أَرْجُلُهُمْ": "ve teşhedü ercülühüm",
+"شَهِدَ اللَّهُ أَنَّهُ لَا إِلٰهَ إِلَّا هُوَ": "şehidallâhü ennehü lâ ilâhe illâ hüve",
+"فَمَنْ شَهِدَ مِنْكُمُ الشَّهْرَ": "femen şehide minkümüş-şehra",
+"وَسَلَامٌ عَلَى الْمُرْسَلِينَ": "ve selâmün alel-mürselîne",
+"سَلَامٌ عَلَيْكُمْ": "selâmün aleyküm",
+"اَلسَّلَامُ": "es-selâmü",
+"كَلَّا سَوْفَ تَعْلَمُونَ": "kellâ sevfe ta’lemûne",
+"سَـ": "se-",
+"إِنْ أَنْتُمْ إِلَّا تَكْذِبُونَ": "in entüm illâ tekzibûne",
+"كَذِبْ": "kezib",
+"فَلَا يَسْتَطِيعُونَ تَوْصِيَةً": "felâ yestatî’ûne tevsıyeten",
+"مَنِ اسْتَطَاعَ إِلَيْهِ سَبِيلًا": "menistatâ’a ileyhi sebîlen",
+"لَا إِلٰهَ إِلَّا أَنْتَ سُبْحَانَكَ": "lâ ilâhe illâ ente subhâneke",
+"سُبْحَانَهُ": "subhânehü",
+"وَلَا تَحْمِلْ عَلَيْنَا إِصْرًا كَمَا حَمَلْتَهُ عَلَى الَّذِينَ مِنْ قَبْلِنَا": "ve lâ tahmil aleynâ isran kemâ hameltehü alellezîne min kablinâ",
+"أَنَّا حَمَلْنَا ذُرِّيَّتَهُمْ فِي الْفُلْكِ الْمَشْحُونِ": "ennâ hamelnâ zürriyyetehüm fil-fülkil-meşhûni",
+"وَمَا عَلَّمْنَاهُ الشِّعْرَ": "ve mâ allemnâhüş-şi’ra",
+"وَعَلَّمَ آدَمَ الْأَسْمَاءَ كُلَّهَا": "ve alleme âdemel-esmâe küllehâ",
+"عَلَّمَ الْقُرْآنَ": "allemel-kur’âne",
+"لِتُنْذِرَ قَوْمًا": "litünzire kavmen",
+"سَوَاءٌ عَلَيْهِمْ أَأَنْذَرْتَهُمْ أَمْ لَمْ تُنْذِرْهُمْ": "sevâün aleyhim eenzertehüm em lem tünzirhüm",
+"وَخَشِيَ الرَّحْمٰنَ بِالْغَيْبِ": "ve haşiyer-rahmâne bil-ğaybi",
+"وَلَا يَخْشَوْنَ أَحَدًا إِلَّا اللَّهَ": "ve lâ yahşevne ehaden illallâhe",
+"إِنَّا نَحْنُ نُحْيِي الْمَوْتَى": "innâ nahnü nuhyil-mevtâ",
+"يُحْيِي وَيُمِيتُ": "yuhyî ve yümîtü",
+"أَيُّهَا الْمُجْرِمُونَ": "eyyühel-mücrimûne",
+"فَبِأَيِّ آلَاءِ رَبِّكُمَا تُكَذِّبَانِ": "febi’eyyi âlâi rabbikümâ tükezzibâni",
+"لِنَبْلُوَهُمْ أَيُّهُمْ أَحْسَنُ عَمَلًا": "lineblüvehüm eyyühüm ahsenü amelen",
+"لِيُرَوْا أَعْمَالَهُمْ": "liyürav a’mâlehüm",
+"وَإِمَّا نُرِيَنَّكَ بَعْضَ الَّذِي نَعِدُهُمْ": "ve immâ nüriyenneke ba’dallezî ne’idühüm",
+"فَبَشِّرْهُ بِمَغْفِرَةٍ وَأَجْرٍ كَرِيمٍ": "febeşşirhü bimağfiretin ve ecrin kerîmin",
+"وَبَشِّرِ الصَّابِرِينَ": "ve beşşiris-sâbirîne",
+"بُشْرَى": "büşrâ",
+"إِنِّي إِذًا لَفِي ضَلَالٍ مُبِينٍ": "innî izen lefî dalâlin mübînin",
+"فَقَدْ ضَلَّ ضَلَالًا بَعِيدًا": "fekad dalle dalâlen be’îden",
+"مَا أَنْتُمْ إِلَّا بَشَرٌ مِثْلُنَا": "mâ entüm illâ beşerun mislünâ",
+"قُلْ إِنَّمَا أَنَا بَشَرٌ مِثْلُكُمْ": "kul innemâ ene beşerun mislüküm",
+"فَلَا يَحْزُنْكَ قَوْلُهُمْ": "felâ yahzünke kavlühüm",
+"وَلَا هُمْ يَحْزَنُونَ": "ve lâ hüm yahzenûne",
+"لَا تَحْزَنْ إِنَّ اللَّهَ مَعَنَا": "lâ tahzen innallâhe me’anâ",
+"إِنْ نَسِينَا أَوْ أَخْطَأْنَا": "in nesînâ ev ahta’nâ",
+"نَسُوا اللَّهَ فَنَسِيَهُمْ": "nesullâhe fenesiyehüm",
+"وَنَسِيَ خَلْقَهُ": "ve nesiye halkahü",
+"وَمَتَاعًا إِلَى حِينٍ": "ve metâ’an ilâ hînin",
+"وَمَا الْحَيَاةُ الدُّنْيَا إِلَّا مَتَاعُ الْغُرُورِ": "ve mel-hayâtüd-dünyâ illâ metâ’ul-ğurûri",
+"إِلَى حِينٍ": "ilâ hînin",
+"حِينَ تُمْسُونَ وَحِينَ تُصْبِحُونَ": "hîne tümsûne ve hîne tusbihûne",
+"إِنَّكَ لَمِنَ الْمُرْسَلِينَ": "inneke leminel-mürselîne",
+"لَنَكُونَنَّ مِنَ الْخَاسِرِينَ": "lenekûnenne minel-hâsirîne",
+"أُولٰئِكَ هُمُ الْخَاسِرُونَ": "ülâike hümül-hâsirûne",
+"خَاسِرْ": "hâsir",
+"وَالشَّمْسُ تَجْرِي لِمُسْتَقَرٍّ لَهَا": "veş-şemsü tecrî limüstakarrin lehâ",
+"وَسَخَّرَ الشَّمْسَ وَالْقَمَرَ": "ve sahharaş-şemse vel-kamera",
+"أَنَّا خَلَقْنَا لَهُمْ مِمَّا عَمِلَتْ أَيْدِينَا أَنْعَامًا": "ennâ halaknâ lehüm mimmâ amilet eydînâ en’âmen",
+"نَعَمْ": "ne’am",
+"وَمِنْ ذُرِّيَّتِي": "ve min zürriyyetî",
+"هَبْ لِي مِنْ لَدُنْكَ ذُرِّيَّةً طَيِّبَةً": "heb lî min ledünke zürriyyeten tayyibeten",
+"ذُرِّيَّاتْ": "zürriyyât",
+"وَذُرِّيَّاتِنَا": "ve zürriyyâtinâ",
+"فَإِنْ تَوَلَّوْا": "fe’in tevellev",
+"وَمَنْ يَتَوَلَّ اللَّهَ وَرَسُولَهُ": "ve men yetevellallâhe ve resûlehü",
+"صَيْحَةً وَاحِدَةً": "sayhaten vâhideten",
+"خَلَقَكُمْ مِنْ نَفْسٍ وَاحِدَةٍ": "halakaküm min nefsin vâhidetin",
+"وَاحِدْ": "vâhid",
+"إِلٰهٌ وَاحِدٌ": "ilâhün vâhidün",
+"وَأَجْرٍ كَرِيمٍ": "ve ecrin kerîmin",
+"إِنَّهُ لَقُرْآنٌ كَرِيمٌ": "innehü lekur’ânün kerîmün",
+"أَكْرَمْ": "ekram",
+"عَلَيْهِ تَوَكَّلْتُ": "aleyhi tevekkeltü",
+"وَعَلَى اللَّهِ فَلْيَتَوَكَّلِ الْمُؤْمِنُونَ": "ve alallâhi felyetevekkelil-mü’minûne",
+"وَكِيلْ": "vekîl",
+"وَهُوَ رَبُّ الْعَرْشِ الْعَظِيمِ": "ve hüve rabbül-arşil-azîmi",
+"عُرُوشْ": "urûş",
+"خَاوِيَةٌ عَلَى عُرُوشِهَا": "hâviyetün alâ urûşihâ",
+"فَهُمْ لَا يُبْصِرُونَ": "fehüm lâ yubsırûne",
+"أَفَلَا تُبْصِرُونَ": "efelâ tubsırûne",
+"وَجَاءَ مِنْ أَقْصَى الْمَدِينَةِ رَجُلٌ يَسْعَى": "ve câe min aksal-medîneti racülün yes’â",
+"رِجَالْ": "ricâl",
+"مِنْ جُنْدٍ مِنَ السَّمَاءِ": "min cündin mines-semâi",
+"وَلِلَّهِ جُنُودُ السَّمَاوَاتِ وَالْأَرْضِ": "ve lillâhi cünûdüs-semâvâti vel-ardı",
+"جُنُودْ": "cünûd",
+"رَبِّ اغْفِرْ وَارْحَمْ": "rabbiğfir verham",
+"وَارْحَمْنَا": "verhamnâ",
+"لَعَلَّكُمْ تُرْحَمُونَ": "le’alleküm turhamûne",
+"وَإِلَيْكَ الْمَصِيرُ": "ve ileykel-masîru",
+"وَبِئْسَ الْمَصِيرُ": "ve bi’sel-masîru",
+"فَبَشِّرْهُ بِمَغْفِرَةٍ": "febeşşirhü bimağfiretin",
+"لَهُمْ مَغْفِرَةٌ وَأَجْرٌ عَظِيمٌ": "lehüm mağfiretün ve ecrun azîmün",
+"فَأَنَّى يُبْصِرُونَ": "feennâ yubsırûne",
+"أَنَّى لَكِ هٰذَا": "ennâ leki hâzâ",
+"فَأَنَّى تُؤْفَكُونَ": "feennâ tü’fekûne",
+"وَاعْفُ عَنَّا": "ve’fü annâ",
+"فَاعْفُ عَنْهُمْ وَاسْتَغْفِرْ لَهُمْ": "fe’fü anhüm vestağfir lehüm",
+"عَفُوّ": "afüvv",
+"فَهُمْ غَافِلُونَ": "fehüm ğâfilûne",
+"وَمَا اللَّهُ بِغَافِلٍ عَمَّا تَعْمَلُونَ": "ve mallâhü biğâfilin ammâ ta’melûne",
+"وَسَوَاءٌ عَلَيْهِمْ": "ve sevâün aleyhim",
+"سَوَاءَ السَّبِيلِ": "sevâes-sebîli",
+"وَنَكْتُبُ مَا قَدَّمُوا وَآثَارَهُمْ": "ve nektübü mâ kaddemû ve âsârahüm",
+"وَمَا تُقَدِّمُوا لِأَنْفُسِكُمْ مِنْ خَيْرٍ": "ve mâ tukaddimû li’enfüsiküm min hayrin",
+"وَالْقَمَرَ قَدَّرْنَاهُ مَنَازِلَ": "vel-kamera kaddernâhü menâzile",
+"وَانْشَقَّ الْقَمَرُ": "venşakkal-kameru",
+"لَتَرَوُنَّ الْجَحِيمَ": "leteravünnel-cehîme",
+"أَصْحَابُ الْجَحِيمِ": "ashâbül-cehîmi",
+"وَاحْلُلْ عُقْدَةً مِنْ لِسَانِي": "vehlül ukdeten min lisânî",
+"بِلِسَانٍ عَرَبِيٍّ مُبِينٍ": "bilisânin arabiyyin mübînin",
+"أَلْسِنَة": "elsineh",
+"يَا بَنِي آدَمَ": "yâ benî âdeme",
+"اُسْجُدُوا لِآدَمَ": "uscüdû li’âdeme",
+"وَإِنْ يَكَادُ الَّذِينَ كَفَرُوا لَيُزْلِقُونَكَ": "ve in yekâdüllezîne keferû leyüzlikûneke",
+"يَكَادُ الْبَرْقُ يَخْطَفُ أَبْصَارَهُمْ": "yekâdül-barku yahtafü ebsârahüm",
+"عَالِمُ الْغَيْبِ وَالشَّهَادَةِ": "âlimül-ğaybi veş-şehâdeti",
+"وَلَا تَكْتُمُوا الشَّهَادَةَ": "ve lâ tektümüş-şehâdete",
+"مِنَ الْقُرُونِ": "minel-kurûni",
+"قُرُونْ": "kurûn",
+"ذِي الْقَرْنَيْنِ": "zil-karneyni",
+"فِي الْفُلْكِ الْمَشْحُونِ": "fil-fülkil-meşhûni",
+"وَالْفُلْكِ الَّتِي تَجْرِي فِي الْبَحْرِ": "vel-fülkilletî tecrî fil-bahri",
+"رَبَّنَا هَبْ لَنَا": "rabbenâ heb lenâ",
+"وَوَهَبْنَا لَهُ إِسْحَاقَ وَيَعْقُوبَ": "ve vehebnâ lehü ishâka ve ya’kûbe",
+"هَبْ": "heb",
+"وَرَفَعْنَا لَكَ ذِكْرَكَ": "ve rafa’nâ leke zikrake",
+"وَإِذْ يَرْفَعُ إِبْرَاهِيمُ الْقَوَاعِدَ مِنَ الْبَيْتِ": "ve iz yerfe’u ibrâhîmül-kavâ’ide minel-beyti",
+"بَلَى وَهُوَ الْخَلَّاقُ الْعَلِيمُ": "belâ ve hüvel-hallâkul-alîmü",
+"أَلَسْتُ بِرَبِّكُمْ قَالُوا بَلَى": "elestü birabbiküm kâlû belâ",
+"رَبَّنَا وَتَقَبَّلْ دُعَاءِ": "rabbenâ ve tekabbel du’âi",
+"إِنَّكَ سَمِيعُ الدُّعَاءِ": "inneke semî’ud-du’âi",
+"مِنْ أَلْفِ شَهْرٍ": "min elfi şehrin",
+"شَهْرُ رَمَضَانَ": "şehru ramadâne",
+"أَشْهُرْ": "eşhür",
+"وَوَضَعْنَا عَنْكَ وِزْرَكَ": "ve vada’nâ anke vizrake",
+"حَتَّى يَضَعْنَ حَمْلَهُنَّ": "hattâ yeda’ne hamlehünne",
+"وَيَضَعُ عَنْهُمْ إِصْرَهُمْ": "ve yeda’u anhüm israhüm",
+"لَقَدْ حَقَّ الْقَوْلُ عَلَى أَكْثَرِهِمْ": "lekad hakkal-kavlü alâ ekserihim",
+"حَقَّتْ كَلِمَتُ رَبِّكَ": "hakkat kelimetü rabbike",
+"كَانُوا بِهِ يَسْتَهْزِءُونَ": "kânû bihi yestehziûne",
+"وَلَقَدِ اسْتُهْزِئَ بِرُسُلٍ مِنْ قَبْلِكَ": "ve lekadistühzie birusülin min kablike",
+"أَلَمْ يَرَوْا كَمْ أَهْلَكْنَا قَبْلَهُمْ مِنَ الْقُرُونِ": "elem yerav kem ehleknâ kablehüm minel-kurûni",
+"كَمْ لَبِثْتُمْ": "kem lebistüm",
+"تَنَزَّلُ الْمَلَائِكَةُ وَالرُّوحُ": "tenezzelül-melâiketü ver-rûhu",
+"وَنَفَخْتُ فِيهِ مِنْ رُوحِي": "ve nefahtü fîhi min rûhî",
+"اَلرُّوحُ الْأَمِينُ": "er-rûhul-emînü",
+"رَجُلٌ يَسْعَى": "racülün yes’â",
+"وَأَنْ لَيْسَ لِلْإِنْسَانِ إِلَّا مَا سَعَى": "ve en leyse lil-insâni illâ mâ se’â",
+"جَمِيعٌ لَدَيْنَا مُحْضَرُونَ": "cemî’un ledeynâ muhdarûne",
+"وَلَدَيْنَا كِتَابٌ يَنْطِقُ بِالْحَقِّ": "ve ledeynâ kitâbün yentıku bil-hakkı",
+"لَدَيْـ": "ledey-",
+"لَدَيْهِ": "ledeyhi",
+"وَتُكَلِّمُنَا أَيْدِيهِمْ": "ve tükellimünâ eydîhim",
+"وَكَلَّمَ اللَّهُ مُوسَى تَكْلِيمًا": "ve kellemallâhü mûsâ teklîmen",
+"كَلِمَة": "kelimeh",
+"قُلْ يُحْيِيهَا الَّذِي أَنْشَأَهَا أَوَّلَ مَرَّةٍ": "kul yuhyîhellezî enşeehâ evvele merratin",
+"وَهُوَ الَّذِي أَنْشَأَكُمْ مِنْ نَفْسٍ وَاحِدَةٍ": "ve hüvellezî enşeeküm min nefsin vâhidetin",
+"يَفْقَهُوا قَوْلِي": "yefkahû kavlî",
+"لَهُمْ قُلُوبٌ لَا يَفْقَهُونَ بِهَا": "lehüm kulûbün lâ yefkahûne bihâ",
+"إِلَّا كَانُوا عَنْهَا مُعْرِضِينَ": "illâ kânû anhâ mu’ridîne",
+"وَهُمْ مُعْرِضُونَ": "ve hüm mu’ridûne",
+"أَعْرَضَ": "a’rada",
+"وَنُفِخَ فِي الصُّورِ": "ve nüfiha fis-sûri",
+"يَوْمَ يُنْفَخُ فِي الصُّورِ": "yevme yünfahu fis-sûri",
+"أَوَّلَ مَرَّةٍ": "evvele merratin",
+"مَرَّتَيْنِ": "merrateyni",
+"وَهَبْ لَنَا مِنْ لَدُنْكَ رَحْمَةً": "ve heb lenâ min ledünke rahmeten",
+"وَعَلَّمْنَاهُ مِنْ لَدُنَّا عِلْمًا": "ve allemnâhü min ledünnâ ilmen",
+"مِنْ لَدُنْ": "min ledün",
+"أَئِنْ ذُكِّرْتُمْ": "e’in zükkirtüm",
+"فَذَكِّرْ إِنْ نَفَعَتِ الذِّكْرَى": "fezekkir in nefe’atiz-zikrâ",
+"حَتَّى عَادَ كَالْعُرْجُونِ الْقَدِيمِ": "hattâ âde kel-urcûnil-kadîmi",
+"وَإِنْ عُدْتُمْ عُدْنَا": "ve in udtüm udnâ",
+"إِنَّا نَعْلَمُ مَا يُسِرُّونَ وَمَا يُعْلِنُونَ": "innâ na’lemü mâ yüsirrûne ve mâ yu’linûne",
+"يَعْلَمُ مَا تُسِرُّونَ وَمَا تُعْلِنُونَ": "ya’lemü mâ tüsirrûne ve mâ tu’linûne",
+"ثُمَّ لَتُسْأَلُنَّ يَوْمَئِذٍ عَنِ النَّعِيمِ": "sümme letüs’elünne yevmeizin anin-ne’îmi",
+"جَنَّاتِ النَّعِيمِ": "cennâtin-ne’îmi",
+"وَمَا أَدْرَاكَ مَا لَيْلَةُ الْقَدْرِ": "ve mâ edrâke mâ leyletül-kadri",
+"وَمَا يُدْرِيكَ": "ve mâ yüdrîke",
+"لَهُ الْأَسْمَاءُ الْحُسْنَى": "lehül-esmâül-husnâ",
+"وَهُمْ مُهْتَدُونَ": "ve hüm mühtedûne",
+"وَهُوَ أَعْلَمُ بِالْمُهْتَدِينَ": "ve hüve a’lemü bil-mühtedîne",
+"اِهْتَدَى": "ihtedâ",
+"وَإِنْ نَشَأْ نُغْرِقْهُمْ": "ve in neşe’ nuğrikhüm",
+"وَأَغْرَقْنَا آلَ فِرْعَوْنَ": "ve ağraknâ âle fir’avne",
+"أَنْتَ مَوْلَانَا": "ente mevlânâ",
+"نِعْمَ الْمَوْلَى وَنِعْمَ النَّصِيرُ": "ni’mel-mevlâ ve ni’men-nasîru",
+"لَئِنْ لَمْ تَنْتَهُوا": "le’in lem tentehû",
+"فَإِنِ انْتَهَوْا": "fe’inintehev",
+"نَهَى": "nehâ",
+"مِمَّا تُنْبِتُ الْأَرْضُ": "mimmâ tünbitül-ardu",
+"فَأَنْبَتْنَا فِيهَا حَبًّا": "fe’enbetnâ fîhâ habben",
+"نَبَاتْ": "nebât",
+"وَتَوَاصَوْا بِالصَّبْرِ": "ve tevâsav bis-sabri",
+"رَبَّنَا أَفْرِغْ عَلَيْنَا صَبْرًا": "rabbenâ efriğ aleynâ sabran",
+"تَنْزِيلَ الْعَزِيزِ الرَّحِيمِ": "tenzîlel-azîzir-rahîmi",
+"تَنْزِيلُ الْكِتَابِ لَا رَيْبَ فِيهِ": "tenzîlül-kitâbi lâ raybe fîhi",
+"بَلْ أَنْتُمْ قَوْمٌ مُسْرِفُونَ": "bel entüm kavmün müsrifûne",
+"إِنَّهُ لَا يُحِبُّ الْمُسْرِفِينَ": "innehü lâ yuhibbül-müsrifîne",
+"وَخَلَقَ كُلَّ شَيْءٍ فَقَدَّرَهُ تَقْدِيرًا": "ve halaka külle şey’in fekadderahü takdîran",
+"وَصَدَقَ الْمُرْسَلُونَ": "ve sadakal-mürselûne",
+"رِجَالٌ صَدَقُوا مَا عَاهَدُوا اللَّهَ عَلَيْهِ": "ricâlün sadakû mâ âhedullâhe aleyhi",
+"وَأَرْجُلَكُمْ إِلَى الْكَعْبَيْنِ": "ve ercüleküm ilel-ka’beyni",
+"أَرْجُلْ": "ercül",
+"لَا يَحِلُّ لَكُمْ": "lâ yehillü leküm",
+"حَلَالْ": "halâl",
+"خَيْرٌ مِنْ أَلْفِ شَهْرٍ": "hayrun min elfi şehrin",
+"أَلْفَ سَنَةٍ": "elfe senetin",
+"أُلُوفْ": "ülûf",
+"اَلَّذِي أَنْقَضَ ظَهْرَكَ": "ellezî enkada zahrake",
+"ظُهُورْ": "zuhûr",
+"وَرَاءَ ظُهُورِهِمْ": "verâe zuhûrihim",
+"مَا قَدَّمُوا وَآثَارَهُمْ": "mâ kaddemû ve âsârahüm",
+"آثَارْ": "âsâr",
+"فَهُمْ عَلَى آثَارِهِمْ يُهْرَعُونَ": "fehüm alâ âsârihim yühra’ûne",
+"مِنْ أَقْصَى الْمَدِينَةِ": "min aksal-medîneti",
+"مَدَائِنْ": "medâin",
+"وَمِنْ أَهْلِ الْمَدِينَةِ": "ve min ehlil-medîneti",
+"يَا لَيْتَ قَوْمِي يَعْلَمُونَ": "yâ leyte kavmî ya’lemûne",
+"يَا لَيْتَنِي كُنْتُ تُرَابًا": "yâ leytenî küntü türâben",
+"فِي ظِلَالٍ": "fî zılâlin",
+"وَظِلٍّ مَمْدُودٍ": "ve zıllin memdûdin",
+"ظِلَالْ": "zılâl",
+"بِقَادِرٍ عَلَى أَنْ يَخْلُقَ مِثْلَهُمْ": "bikâdirin alâ en yahluka mislehüm",
+"بَلَى قَادِرِينَ": "belâ kâdirîne",
+"سُبْحَانَ رَبِّكَ رَبِّ الْعِزَّةِ عَمَّا يَصِفُونَ": "subhâne rabbike rabbil-izzeti ammâ yesıfûne",
+"وَلَكُمُ الْوَيْلُ مِمَّا تَصِفُونَ": "ve lekümül-veylü mimmâ tesıfûne",
+"يَصِفُونَ": "yesıfûne",
+"إِذْ أَرْسَلْنَا إِلَيْهِمُ اثْنَيْنِ": "iz erselnâ ileyhimüsneyni",
+"اِثْنَا عَشَرَ شَهْرًا": "isnâ aşera şehran",
+"اِثْنَتَانْ": "isnetân",
+"وَمَا عَلَيْنَا إِلَّا الْبَلَاغُ الْمُبِينُ": "ve mâ aleynâ illel-belâğul-mübînü",
+"فَإِنَّمَا عَلَيْكَ الْبَلَاغُ": "fe’innemâ aleykel-belâğu",
+"إِنْ يُرِدْنِ الرَّحْمٰنُ بِضُرٍّ": "in yüridnir-rahmânü bidurrin",
+"أَنِّي مَسَّنِيَ الضُّرُّ": "ennî messeniyad-durru",
+"لَا تُغْنِ عَنِّي شَفَاعَتُهُمْ شَيْئًا": "lâ tuğni annî şefâ’atühüm şey’en",
+"وَلَا يُقْبَلُ مِنْهَا شَفَاعَةٌ": "ve lâ yukbelü minhâ şefâ’atün",
+"إِنْ كَانَتْ إِلَّا صَيْحَةً وَاحِدَةً": "in kânet illâ sayhaten vâhideten",
+"فَأَخَذَتْهُمُ الصَّيْحَةُ": "fe’ehazethümüs-sayhatü",
+"وَاجْعَلْنَا لِلْمُتَّقِينَ إِمَامًا": "vec’alnâ lil-müttekîne imâmen",
+"فِي إِمَامٍ مُبِينٍ": "fî imâmin mübînin",
+"أَئِمَّة": "eimmeh",
+"وَلَا تَزِرُ وَازِرَةٌ وِزْرَ أُخْرَى": "ve lâ teziru vâziretün vizra uhrâ",
+"هُوَ اللَّهُ الْخَالِقُ": "hüvallâhül-hâliku",
+"خَالِقُ كُلِّ شَيْءٍ": "hâliku külli şey’in",
+"نَخْتِمُ عَلَى أَفْوَاهِهِمْ": "nahtimü alâ efvâhihim",
+"يَقُولُونَ بِأَفْوَاهِهِمْ مَا لَيْسَ فِي قُلُوبِهِمْ": "yekûlûne bi’efvâhihim mâ leyse fî kulûbihim",
+"فَمْ": "fem",
+"مَا يُسِرُّونَ وَمَا يُعْلِنُونَ": "mâ yüsirrûne ve mâ yu’linûne",
+"أَنَّا خَلَقْنَاهُ مِنْ نُطْفَةٍ": "ennâ halaknâhü min nutfetin",
+"خَلَقَ الْإِنْسَانَ مِنْ نُطْفَةٍ": "halakal-insâne min nutfetin",
+"وَيَقُولُونَ إِنَّهُ لَمَجْنُونٌ": "ve yekûlûne innehü lemecnûnün",
+"جِنّ": "cinn",
+"وَيَسِّرْ لِي أَمْرِي": "ve yessir lî emrî",
+"وَلَقَدْ يَسَّرْنَا الْقُرْآنَ لِلذِّكْرِ": "ve lekad yessernel-kur’âne liz-zikri",
+"رَبِّ الْعِزَّةِ": "rabbil-izzeti",
+"فَإِنَّ الْعِزَّةَ لِلَّهِ جَمِيعًا": "fe’innel-izzete lillâhi cemî’an",
+"بِالْمُؤْمِنِينَ رَءُوفٌ رَحِيمٌ": "bil-mü’minîne raûfün rahîmün",
+"إِنَّ اللَّهَ بِالنَّاسِ لَرَءُوفٌ رَحِيمٌ": "innallâhe bin-nâsi leraûfün rahîmün",
+"فَقُلْ حَسْبِيَ اللَّهُ": "fekul hasbiyallâhü",
+"حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ": "hasbünallâhü ve ni’mel-vekîlü",
+"وَتَنْزِعُ الْمُلْكَ مِمَّنْ تَشَاءُ": "ve tenzi’ul-mülke mimmen teşâü",
+"وَنَزَعْنَا مَا فِي صُدُورِهِمْ مِنْ غِلٍّ": "ve neza’nâ mâ fî sudûrihim min ğillin",
+"مِنْ نَخِيلٍ وَأَعْنَابٍ": "min nehîlin ve a’nâbin",
+"أَعْنَابْ": "a’nâb",
+"لَهُمْ فِيهَا فَاكِهَةٌ": "lehüm fîhâ fâkihetün",
+"وَفَاكِهَةٍ كَثِيرَةٍ": "ve fâkihetin kesîretin",
+"فَوَاكِهْ": "fevâkih",
+"رَبِّ اجْعَلْنِي مُقِيمَ الصَّلَاةِ": "rabbic’alnî mukîmas-salâti",
+"عَذَابٌ مُقِيمٌ": "azâbün mukîmün",
+"تُولِجُ اللَّيْلَ فِي النَّهَارِ وَتُولِجُ النَّهَارَ فِي اللَّيْلِ": "tûlicül-leyle fin-nehâri ve tûlicün-nehâra fil-leyli",
+"يُولِجُ": "yûlicü",
+"وَكُلَّ شَيْءٍ أَحْصَيْنَاهُ فِي إِمَامٍ مُبِينٍ": "ve külle şey’in ahsaynâhü fî imâmin mübînin",
+"وَإِنْ تَعُدُّوا نِعْمَتَ اللَّهِ لَا تُحْصُوهَا": "ve in te’uddû ni’metallâhi lâ tuhsûhâ",
+"وَمَا لِيَ لَا أَعْبُدُ الَّذِي فَطَرَنِي": "ve mâ liye lâ a’büdüllezî fataranî",
+"فَاطِرِ السَّمَاوَاتِ وَالْأَرْضِ": "fâtıris-semâvâti vel-ardı",
+"تَجْرِي لِمُسْتَقَرٍّ لَهَا": "tecrî limüstakarrin lehâ",
+"وَلَكُمْ فِي الْأَرْضِ مُسْتَقَرٌّ": "ve leküm fil-ardı müstakarrun",
+"صُورَة": "sûrah",
+"رَبَّنَا تَقَبَّلْ مِنَّا": "rabbenâ tekabbel minnâ",
+"فَتُقُبِّلَ مِنْ أَحَدِهِمَا": "fetukubbile min ehadihimâ",
+"اَلْعَزِيزُ الْجَبَّارُ": "el-azîzül-cebbâru",
+"وَخَابَ كُلُّ جَبَّارٍ عَنِيدٍ": "ve hâbe küllü cebbârin anîdin",
+"لَا نُفَرِّقُ بَيْنَ أَحَدٍ مِنْ رُسُلِهِ": "lâ nüferriku beyne ehadin min rusülihi",
+"فُرْقَانْ": "furkân",
+"رَبَّنَا لَا تُؤَاخِذْنَا إِنْ نَسِينَا أَوْ أَخْطَأْنَا": "rabbenâ lâ tüâhiznâ in nesînâ ev ahta’nâ",
+"لَا يُؤَاخِذُكُمُ اللَّهُ بِاللَّغْوِ فِي أَيْمَانِكُمْ": "lâ yüâhizükümullâhü bil-lağvi fî eymâniküm",
+"إِنَّا جَعَلْنَا فِي أَعْنَاقِهِمْ أَغْلَالًا": "innâ ce’alnâ fî a’nâkıhim ağlâlen",
+"أَعْنَاقْ": "a’nâk",
+"فِي أَعْنَاقِهِمْ أَغْلَالًا": "fî a’nâkıhim ağlâlen",
+"غُلّ": "ğull",
+"غِلّ": "ğill",
+"وَلَا تَجْعَلْ فِي قُلُوبِنَا غِلًّا": "ve lâ tec’al fî kulûbinâ ğillen",
+"مِنْ مِثْلِهِ مَا يَرْكَبُونَ": "min mislihi mâ yerkebûne",
+"فَإِذَا رَكِبُوا فِي الْفُلْكِ": "fe’izâ rakibû fil-fülki",
+"مَتَى نَصْرُ اللَّهِ": "metâ nasrullâhi",
+"لَوْ تَعْلَمُونَ عِلْمَ الْيَقِينِ": "lev ta’lemûne ilmel-yekîni",
+"عَيْنَ الْيَقِينِ": "aynel-yekîni",
+"حَتَّى يَأْتِيَكَ الْيَقِينُ": "hattâ ye’tiyekel-yekînü",
+"فِي لَيْلَةِ الْقَدْرِ": "fî leyletil-kadri",
+"أَرْبَعِينَ لَيْلَةً": "erbe’îne leyleten",
+"فَمَنْ يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَرَهُ": "femen ya’mel miskâle zerratin hayran yerahü",
+"وَهُمْ يَخِصِّمُونَ": "ve hüm yehissımûne",
+"إِذْ يَخْتَصِمُونَ": "iz yahtasımûne",
+"يَخِصِّمُونَ": "yehissımûne",
+"يَخْتَصِمُونَ": "yahtasımûne",
+"عَلَى الْأَرَائِكِ مُتَّكِئُونَ": "alel-erâiki müttekiûne",
+"مُتَّكِئِينَ فِيهَا عَلَى الْأَرَائِكِ": "müttekiîne fîhâ alel-erâiki",
+"وَلَهُمْ فِيهَا مَنَافِعُ": "ve lehüm fîhâ menâfi’u",
+"وَمَنَافِعُ لِلنَّاسِ": "ve menâfi’u lin-nâsi",
+"إِنَّا أَنْزَلْنَاهُ فِي لَيْلَةِ الْقَدْرِ": "innâ enzelnâhü fî leyletil-kadri",
+"وَمَا قَدَرُوا اللَّهَ حَقَّ قَدْرِهِ": "ve mâ kaderullâhe hakka kadrihi",
+"إِنَّ مَعَ الْعُسْرِ يُسْرًا": "inne me’al-usri yüsran",
+"سَيَجْعَلُ اللَّهُ بَعْدَ عُسْرٍ يُسْرًا": "seyec’alullâhü ba’de usrin yüsran",
+"اَلْجَبَّارُ الْمُتَكَبِّرُ": "el-cebbârul-mütekebbiru",
+"فَبِئْسَ مَثْوَى الْمُتَكَبِّرِينَ": "febi’se mesvel-mütekebbirîne",
+"لَا يُكَلِّفُ اللَّهُ نَفْسًا إِلَّا وُسْعَهَا": "lâ yükellifullâhü nefsen illâ vus’ahâ",
+"يَا حَسْرَةً عَلَى الْعِبَادِ": "yâ hasraten alel-ibâdi",
+"يَا حَسْرَتَنَا": "yâ hasratenâ",
+"وَأَخْرَجْنَا مِنْهَا حَبًّا": "ve ahracnâ minhâ habben",
+"إِنَّ اللَّهَ فَالِقُ الْحَبِّ وَالنَّوَى": "innallâhe fâlikul-habbi ven-nevâ",
+"جَنَّاتٍ مِنْ نَخِيلٍ وَأَعْنَابٍ": "cennâtin min nehîlin ve a’nâbin",
+"نَخْلَة": "nahleh",
+"وَلَا اللَّيْلُ سَابِقُ النَّهَارِ": "ve lel-leylü sâbikun-nehâri",
+"وَالسَّابِقُونَ السَّابِقُونَ": "ves-sâbikûnes-sâbikûne",
+"مِنَ الشَّجَرِ الْأَخْضَرِ نَارًا": "mineş-şeceril-ahdari nâran",
+"شَجَرَة": "şecerah",
+"وَلَا تَقْرَبَا هٰذِهِ الشَّجَرَةَ": "ve lâ takrabâ hâzihiş-şecerate",
+"صَلُّوا عَلَيْهِ وَسَلِّمُوا تَسْلِيمًا": "sallû aleyhi ve sellimû teslîmen",
+"فَسَلِّمُوا عَلَى أَنْفُسِكُمْ": "fesellimû alâ enfüsiküm",
+"وَأَنْتَ خَيْرُ الرَّاحِمِينَ": "ve ente hayrur-râhimîne",
+"وَأَنْتَ أَرْحَمُ الرَّاحِمِينَ": "ve ente erhamür-râhimîne",
+"رَاحِمْ": "râhim",
+"تَتَنَزَّلُ": "tetenezzelü",
+"تَتَنَزَّلُ عَلَيْهِمُ الْمَلَائِكَةُ": "tetenezzelü aleyhimül-melâiketü",
+"حَتَّى مَطْلَعِ الْفَجْرِ": "hattâ matle’il-fecri",
+"وَالْفَجْرِ": "vel-fecri",
+"وَقُرْآنَ الْفَجْرِ": "ve kur’ânel-fecri",
+"وَأَخْرَجَتِ الْأَرْضُ أَثْقَالَهَا": "ve ahracetil-ardu eskâlehâ",
+"وَتَحْمِلُ أَثْقَالَكُمْ": "ve tahmilü eskâleküm",
+"اَلثَّقَلَانِ": "es-sekalâni",
+"مِثْقَالَ ذَرَّةٍ": "miskâle zerratin",
+"إِنَّ اللَّهَ لَا يَظْلِمُ مِثْقَالَ ذَرَّةٍ": "innallâhe lâ yazlimü miskâle zerratin",
+"وَفَجَّرْنَا فِيهَا مِنَ الْعُيُونِ": "ve feccernâ fîhâ minel-uyûni",
+"وَفَجَّرْنَا الْأَرْضَ عُيُونًا": "ve feccernel-arda uyûnen",
+"لَا الشَّمْسُ يَنْبَغِي لَهَا أَنْ تُدْرِكَ الْقَمَرَ": "leş-şemsü yenbağî lehâ en tüdrikel-kamera",
+"وَمَا يَنْبَغِي لِلرَّحْمٰنِ أَنْ يَتَّخِذَ وَلَدًا": "ve mâ yenbağî lir-rahmâni en yettehize veleden",
+"يَنْبَغِي": "yenbağî",
+"أَنْ تُدْرِكَ الْقَمَرَ": "en tüdrikel-kamera",
+"أَيْنَمَا تَكُونُوا يُدْرِكْكُمُ الْمَوْتُ": "eynemâ tekûnû yüdrikkümül-mevtü",
+"أَلَمْ أَعْهَدْ إِلَيْكُمْ يَا بَنِي آدَمَ": "elem a’hed ileyküm yâ benî âdeme",
+"وَلَقَدْ عَهِدْنَا إِلَى آدَمَ": "ve lekad ahidnâ ilâ âdeme",
+"عَهْدْ": "ahd",
+"رَبِّ اشْرَحْ لِي صَدْرِي": "rabbişrah lî sadrî",
+"أَلَمْ نَشْرَحْ لَكَ صَدْرَكَ": "elem neşrah leke sadrake",
+"فَإِنَّ مَعَ الْعُسْرِ يُسْرًا": "fe’inne me’al-usri yüsran",
+"يُرِيدُ اللَّهُ بِكُمُ الْيُسْرَ وَلَا يُرِيدُ بِكُمُ الْعُسْرَ": "yürîdullâhü bikümül-yüsra ve lâ yürîdü bikümül-usra",
+"إِلَّا وُسْعَهَا": "illâ vus’ahâ",
+"لَا نُكَلِّفُ نَفْسًا إِلَّا وُسْعَهَا": "lâ nükellifü nefsen illâ vus’ahâ",
+"لَهَا مَا كَسَبَتْ وَعَلَيْهَا مَا اكْتَسَبَتْ": "lehâ mâ kesebet ve aleyhâ mektesebet",
+"وَلَا تُحَمِّلْنَا مَا لَا طَاقَةَ لَنَا بِهِ": "ve lâ tuhammilnâ mâ lâ tâkate lenâ bihi",
+"لَنَرْجُمَنَّكُمْ": "lenercümenneküm",
+"اَلشَّيْطَانِ الرَّجِيمِ": "eş-şeytânir-racîmi",
+"طَائِرُكُمْ مَعَكُمْ": "tâiruküm me’aküm",
+"وَلَا طَائِرٍ يَطِيرُ بِجَنَاحَيْهِ": "ve lâ tâirin yetîru bicenâhayhi",
+"وَجَعَلَنِي مِنَ الْمُكْرَمِينَ": "ve ce’alenî minel-mükramîne",
+"بَلْ عِبَادٌ مُكْرَمُونَ": "bel ibâdün mükramûne",
+"وَمَا كُنَّا مُنْزِلِينَ": "ve mâ künnâ münzilîne",
+"أَمْ نَحْنُ الْمُنْزِلُونَ": "em nahnül-münzilûne",
+"لِيَأْكُلُوا مِنْ ثَمَرِهِ": "liye’külû min semerihi",
+"ثَمَرَاتْ": "semerât",
+"مِنَ الثَّمَرَاتِ": "mines-semerâti",
+"ذٰلِكَ تَقْدِيرُ الْعَزِيزِ الْعَلِيمِ": "zâlike takdîrul-azîzil-alîmi",
+"أَرِيكَة": "erîkeh",
+"اَلْيَوْمَ نَخْتِمُ عَلَى أَفْوَاهِهِمْ": "el-yevme nahtimü alâ efvâhihim",
+"خَتَمَ اللَّهُ عَلَى قُلُوبِهِمْ": "hatemallâhü alâ kulûbihim",
+"خَاتَمَ النَّبِيِّينَ": "hâtemen-nebiyyîne",
+"وَلَوْ نَشَاءُ لَطَمَسْنَا عَلَى أَعْيُنِهِمْ": "ve lev neşâü letamesnâ alâ a’yünihim",
+"فَإِذَا النُّجُومُ طُمِسَتْ": "fe’izen-nücûmü tumiset",
+"فَاسْتَبَقُوا الصِّرَاطَ": "festebakus-sırâta",
+"فَاسْتَبِقُوا الْخَيْرَاتِ": "festebikul-hayrâti",
+"عَلَى مَكَانَتِهِمْ": "alâ mekânetihim",
+"اِعْمَلُوا عَلَى مَكَانَتِكُمْ": "i’melû alâ mekânetiküm",
+"مَكَانْ": "mekân",
+"وَمَنْ نُعَمِّرْهُ نُنَكِّسْهُ فِي الْخَلْقِ": "ve men nu’ammirhü nünekkishü fil-halkı",
+"أَوَلَمْ نُعَمِّرْكُمْ": "eve lem nu’ammirküm",
+"عُمْرْ": "umr",
+"فَإِذَا هُوَ خَصِيمٌ مُبِينٌ": "fe’izâ hüve hasîmün mübînün",
+"فَإِذَا أَنْتُمْ مِنْهُ تُوقِدُونَ": "fe’izâ entüm minhü tûkıdûne",
+"كُلَّمَا أَوْقَدُوا نَارًا لِلْحَرْبِ": "küllemâ evkadû nâran lil-harbi",
+"وَقُودْ": "vekûd",
+"أَلْهَاكُمُ التَّكَاثُرُ": "elhâkümüt-tekâsüru",
+"لَا تُلْهِكُمْ أَمْوَالُكُمْ وَلَا أَوْلَادُكُمْ عَنْ ذِكْرِ اللَّهِ": "lâ tülhiküm emvâlüküm ve lâ evlâdüküm an zikrillâhi",
+"لَهْوْ": "lehv",
+"وَإِلَى رَبِّكَ فَارْغَبْ": "ve ilâ rabbike ferğab",
+"وَمَنْ يَرْغَبُ عَنْ مِلَّةِ إِبْرَاهِيمَ": "ve men yerğabü an milleti ibrâhîme",
+"مِنْ بَيْنِ أَيْدِيهِمْ سَدًّا وَمِنْ خَلْفِهِمْ سَدًّا": "min beyni eydîhim sedden ve min halfihim sedden",
+"وَلَا يُنْقِذُونِ": "ve lâ yunkızûni",
+"فَأَنْقَذَكُمْ مِنْهَا": "fe’enkazeküm minhâ",
+"نِ": "ni",
+"وَكُلٌّ فِي فَلَكٍ يَسْبَحُونَ": "ve küllün fî felekin yesbehûne",
+"سُبْحَانَ": "subhâne",
+"فَسُبْحَانَ الَّذِي بِيَدِهِ مَلَكُوتُ كُلِّ شَيْءٍ": "fesubhânellezî biyedihi melekûtü külli şey’in",
+"مَلَكُوتَ السَّمَاوَاتِ وَالْأَرْضِ": "melekûtes-semâvâti vel-ardı",
+"وَسَلِّمُوا تَسْلِيمًا": "ve sellimû teslîmen",
+"وَمَا زَادَهُمْ إِلَّا إِيمَانًا وَتَسْلِيمًا": "ve mâ zâdehüm illâ îmânen ve teslîmen",
+"إِنَّكَ أَنْتَ الْوَهَّابُ": "inneke entel-vehhâbü",
+"قُرَّةَ أَعْيُنٍ": "kurrate a’yünin",
+"قُرَّتُ عَيْنٍ لِي وَلَكَ": "kurratü aynin lî ve leke",
+"وَتَوَاصَوْا بِالْحَقِّ وَتَوَاصَوْا بِالصَّبْرِ": "ve tevâsav bil-hakkı ve tevâsav bis-sabri",
+"إِذَا زُلْزِلَتِ الْأَرْضُ زِلْزَالَهَا": "izâ zülziletil-ardu zilzâlehâ",
+"وَزُلْزِلُوا زِلْزَالًا شَدِيدًا": "ve zülzilû zilzâlen şedîden",
+"تُحَدِّثُ أَخْبَارَهَا": "tuhaddisü ahbârahâ",
+"خَبَرْ": "haber",
+"خَبِيرْ": "habîr",
+"عَزِيزٌ عَلَيْهِ مَا عَنِتُّمْ": "azîzün aleyhi mâ anittüm",
+"وَدُّوا مَا عَنِتُّمْ": "veddû mâ anittüm",
+"اَلْخَالِقُ الْبَارِئُ الْمُصَوِّرُ": "el-hâlikul-bâriül-musavviru",
+"فَتُوبُوا إِلَى بَارِئِكُمْ": "fetûbû ilâ bâriiküm",
+"وَلَا تَحْمِلْ عَلَيْنَا إِصْرًا": "ve lâ tahmil aleynâ isran",
+"فَهِيَ إِلَى الْأَذْقَانِ": "fehiye ilel-ezkâni",
+"يَخِرُّونَ لِلْأَذْقَانِ سُجَّدًا": "yehirrûne lil-ezkâni sücceden",
+"ذَقَنْ": "zekan",
+"إِنَّا تَطَيَّرْنَا بِكُمْ": "innâ tatayyernâ biküm",
+"وَجَاءَ مِنْ أَقْصَى الْمَدِينَةِ رَجُلٌ": "ve câe min aksal-medîneti racülün",
+"اَلْمَسْجِدِ الْأَقْصَى": "el-mescidil-aksâ",
+"أَقْصَا": "aksâ",
+"كَالْعُرْجُونِ الْقَدِيمِ": "kel-urcûnil-kadîmi",
+"إِنَّكَ لَفِي ضَلَالِكَ الْقَدِيمِ": "inneke lefî dalâlikel-kadîmi",
+"إِذْ أَبَقَ إِلَى الْفُلْكِ الْمَشْحُونِ": "iz ebaka ilel-fülkil-meşhûni",
+"فَإِذَا هُمْ مِنَ الْأَجْدَاثِ إِلَى رَبِّهِمْ يَنْسِلُونَ": "fe’izâ hüm minel-ecdâsi ilâ rabbihim yensilûne",
+"يَخْرُجُونَ مِنَ الْأَجْدَاثِ": "yahrucûne minel-ecdâsi",
+"جَدَثْ": "cedes",
+"فِي شُغُلٍ فَاكِهُونَ": "fî şuğulin fâkihûne",
+"فَاكِهِينَ بِمَا آتَاهُمْ رَبُّهُمْ": "fâkihîne bimâ âtâhüm rabbühüm",
+"وَلَهُمْ مَا يَدَّعُونَ": "ve lehüm mâ yedde’ûne",
+"وَلَكُمْ فِيهَا مَا تَدَّعُونَ": "ve leküm fîhâ mâ tedde’ûne",
+"وَمَشَارِبُ": "ve meşâribü",
+"قَدْ عَلِمَ كُلُّ أُنَاسٍ مَشْرَبَهُمْ": "kad alime küllü ünâsin meşrabehüm",
+"رَبَّنَا لَا تُزِغْ قُلُوبَنَا": "rabbenâ lâ tüziğ kulûbenâ",
+"فَلَمَّا زَاغُوا أَزَاغَ اللَّهُ قُلُوبَهُمْ": "felemmâ zâğû ezâğallâhü kulûbehüm",
+"إِنَّ الْإِنْسَانَ لَفِي خُسْرٍ": "innel-insâne lefî husrin",
+"وَتَكَاثُرٌ فِي الْأَمْوَالِ وَالْأَوْلَادِ": "ve tekâsürun fil-emvâli vel-evlâdi",
+"سَلَامٌ هِيَ حَتَّى مَطْلَعِ الْفَجْرِ": "selâmün hiye hattâ matle’il-fecri",
+"حَتَّى إِذَا بَلَغَ مَطْلِعَ الشَّمْسِ": "hattâ izâ belağa matli’aş-şemsi",
+"زُلْزِلَتِ الْأَرْضُ زِلْزَالَهَا": "zülziletil-ardu zilzâlehâ",
+"زِلْزَالًا شَدِيدًا": "zilzâlen şedîden",
+"يَوْمَئِذٍ تُحَدِّثُ أَخْبَارَهَا": "yevmeizin tuhaddisü ahbârahâ",
+"وَأَمَّا بِنِعْمَةِ رَبِّكَ فَحَدِّثْ": "ve emmâ bini’meti rabbike fehaddis",
+"حَدِيثْ": "hadîs",
+"يَصْدُرُ النَّاسُ أَشْتَاتًا": "yasdürun-nâsü eştâten",
+"جَمِيعًا أَوْ أَشْتَاتًا": "cemî’an ev eştâten",
+"فَإِذَا فَرَغْتَ فَانْصَبْ": "fe’izâ ferağte fensab",
+"وَإِلَى الْجِبَالِ كَيْفَ نُصِبَتْ": "ve ilel-cibâli keyfe nusıbet",
+"اَلْمَلِكُ الْقُدُّوسُ": "el-melikül-kuddûsü",
+"اَلْمُؤْمِنُ الْمُهَيْمِنُ": "el-mü’minül-müheyminü",
+"وَمُهَيْمِنًا عَلَيْهِ": "ve müheyminen aleyhi",
+"مَا لَا طَاقَةَ لَنَا بِهِ": "mâ lâ tâkate lenâ bihi",
+"لَا طَاقَةَ لَنَا الْيَوْمَ بِجَالُوتَ وَجُنُودِهِ": "lâ tâkate lenel-yevme bicâlûte ve cünûdihi",
+"فَعَزَّزْنَا بِثَالِثٍ": "fe’azzeznâ bisâlisin",
+"ثَلَاثَة": "selâseh",
+"فَإِذَا هُمْ خَامِدُونَ": "fe’izâ hüm hâmidûne",
+"حَصِيدًا خَامِدِينَ": "hasîden hâmidîne",
+"فَإِذَا هُمْ مُظْلِمُونَ": "fe’izâ hüm muzlimûne",
+"ظُلُمَاتْ": "zulümât",
+"قَدَّرْنَاهُ مَنَازِلَ": "kaddernâhü menâzile",
+"مَنْزِلْ": "menzil",
+"إِلَى رَبِّهِمْ يَنْسِلُونَ": "ilâ rabbihim yensilûne",
+"وَهُمْ مِنْ كُلِّ حَدَبٍ يَنْسِلُونَ": "ve hüm min külli hadebin yensilûne",
+"وَلَقَدْ أَضَلَّ مِنْكُمْ جِبِلًّا كَثِيرًا": "ve lekad edalle minküm cibillen kesîran",
+"وَالْجِبِلَّةَ الْأَوَّلِينَ": "vel-cibilletel-evvelîne",
+"وَمَا عَلَّمْنَاهُ الشِّعْرَ وَمَا يَنْبَغِي لَهُ": "ve mâ allemnâhüş-şi’ra ve mâ yenbağî lehü",
+"شَاعِرْ": "şâ’ir",
+"بَلْ هُوَ شَاعِرٌ": "bel hüve şâ’irun",
+"وَأَشْعَارِهَا": "ve eş’ârihâ",
+"وَذَلَّلْنَاهَا لَهُمْ": "ve zellelnâhâ lehüm",
+"وَذُلِّلَتْ قُطُوفُهَا تَذْلِيلًا": "ve züllilet kutûfühâ tezlîlen",
+"مَنْ يُحْيِي الْعِظَامَ وَهِيَ رَمِيمٌ": "men yuhyil-izâme ve hiye ramîmün",
+"إِلَّا جَعَلَتْهُ كَالرَّمِيمِ": "illâ ce’alethü ker-ramîmi",
+"وَهُوَ الْخَلَّاقُ الْعَلِيمُ": "ve hüvel-hallâkul-alîmü",
+"إِنَّ رَبَّكَ هُوَ الْخَلَّاقُ الْعَلِيمُ": "inne rabbeke hüvel-hallâkul-alîmü",
+"لَيُزْلِقُونَكَ بِأَبْصَارِهِمْ": "leyüzlikûneke bi’ebsârihim",
+"وَالْعَصْرِ": "vel-asri",
+"حَتَّى زُرْتُمُ الْمَقَابِرَ": "hattâ zürtümül-mekâbire",
+"قَبْرْ": "kabr",
+"يَوْمَئِذٍ يَصْدُرُ النَّاسُ أَشْتَاتًا": "yevmeizin yasdürun-nâsü eştâten",
+"حَرِيصٌ عَلَيْكُمْ": "harîsun aleyküm",
+"وَتُعِزُّ مَنْ تَشَاءُ": "ve tu’izzü men teşâü",
+"وَتُذِلُّ مَنْ تَشَاءُ": "ve tüzillü men teşâü",
+"اَلْبَارِئُ الْمُصَوِّرُ": "el-bâriül-musavviru",
+"وَصَوَّرَكُمْ فَأَحْسَنَ صُوَرَكُمْ": "ve savveraküm fe’ahsene suveraküm",
+"غُفْرَانَكَ رَبَّنَا": "ğufrâneke rabbenâ",
+"فَهُمْ مُقْمَحُونَ": "fehüm mukmehûne",
+"فَأَغْشَيْنَاهُمْ فَهُمْ لَا يُبْصِرُونَ": "fe’ağşeynâhüm fehüm lâ yubsırûne",
+"غِشَاوَة": "ğişâveh",
+"نَسْلَخُ مِنْهُ النَّهَارَ": "neslahu minhün-nehâra",
+"فَلَا صَرِيخَ لَهُمْ": "felâ sarîha lehüm",
+"وَتَوَاصَوْا": "ve tevâsav",
+"مَنْ بَعَثَنَا مِنْ مَرْقَدِنَا": "men be’asenâ min markadinâ",
+"وَامْتَازُوا الْيَوْمَ أَيُّهَا الْمُجْرِمُونَ": "vemtâzül-yevme eyyühel-mücrimûne",
+"حَتَّى يَمِيزَ الْخَبِيثَ مِنَ الطَّيِّبِ": "hattâ yemîzel-habîse minat-tayyibi",
+"لَمَسَخْنَاهُمْ عَلَى مَكَانَتِهِمْ": "lemesahnâhüm alâ mekânetihim",
+"فَمَا اسْتَطَاعُوا مُضِيًّا وَلَا يَرْجِعُونَ": "femestatâ’û mudıyyen ve lâ yerci’ûne",
+"نُنَكِّسْهُ فِي الْخَلْقِ": "nünekkishü fil-halkı",
+"فَمِنْهَا رَكُوبُهُمْ": "feminhâ rakûbühüm",
+"مِنَ الشَّجَرِ الْأَخْضَرِ": "mineş-şeceril-ahdari",
+"خُضْرْ": "hudr",
+"ثِيَابًا خُضْرًا": "siyâben hudran",
+"يَتَسَاءَلُونَ": "yetesâelûne",
+"وَتَوَاصَوْا بِالْحَقِّ": "ve tevâsav bil-hakkı",
+"تَبَارَكَ": "tebârake",
+"تَفَاعُلْ": "tefâ’ul",
+"اَلتَّكَاثُرُ": "et-tekâsüru",
+"اِنْـ": "in-",
+"شَقَّ": "şakka",
+"اِنْشَقَّ": "inşakka",
+"فَانْطَلَقَا": "fentalakâ",
 "وَقَالُوا۟": "ve kâlû",
 "قَالُوا۟": "kâlû",
 "كِتَٰبٌ": "kitâbün",
@@ -9917,7 +16102,6 @@
 "لَمْ يَكُنْ": "lem yekün",
 "أَلَمْ تَعْلَمْ": "elem ta’lem",
 "لَنْ نُؤْمِنَ": "len nü’mine",
-"سَـ": "se-",
 "سَيَعْلَمُونَ": "seya’lemûne",
 "إِنَّمَا": "innemâ",
 "إِنَّمَآ أَنَا۠ بَشَرٌ": "innemâ ene beşerun",
