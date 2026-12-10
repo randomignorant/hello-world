@@ -6,6 +6,7 @@ Kurallar (ozet):
   icerde ’ ile gosterilir (hemze iki sesli arasinda yazilmaz: câe, şânieke).
 - Kisa sesliler: üstün a/e, esre i/ı, ötre u/ü; uzunlar â î û. Kalin harflerde (خ ص ض ط ظ غ ق) a ı u; ح ع ر ile a, i, u.
   İnce harfteki üstün, ardından gelen hece kalin harfle kapaniyorsa (nasr, mağdûb) ya da kalin harfle basliyorsa (halaka, müstakîm) a olur;
+  ama ق خ غ ile baslayan heceden once kelimenin ilk harfi ve şeddeli harf e kalir (vekab, dehale; müttekîn, ittehaze);
   on ekler (ve, fe, le …), muzari on harfi (yekûmu) ve kelime basindaki hemze (ekîmû) yalniz kapanan kalin hecede a alir;
   ince harfle kapanan heceden sonraki kalin hece basi sayilmaz (şeytân, fevka), ر ile kapananda sayilir (ard).
 - Şedde harfi iki kez yazar; kelime basindaki şedde (idgam isareti) yazilmaz.
@@ -102,7 +103,8 @@ def sesler(U):
 def renk(it, kume, onek=False, capraz=False, onceki=''):
     """kisa seslinin Turkce yazimi. kume: ardindaki sessizler (sesli tasiyan ilk sessize kadar, o dahil): [(harf, sesli var mi[, sedde])]
     Üstün: hece kalin harfle (ya da cezimli ح ع ile) kapaniyorsa a (nasr, mağdûb), sonraki hece kalin harfle basliyorsa a (müstakîm,
-    fil-ardı); kelime sinirinda sonraki kelimenin hece basi sayilmaz (yevmel-kıyâmeh). Üstünlü ر a okunur (tera, vemraetühû),
+    fil-ardı); ق خ غ ile baslayan heceden once kelimenin ilk harfi ve şeddeli harf e kalir (vekab, dehale; müttekîn, ittehaze),
+    ص ض ط ظ önünde a olur (basîr, nasara, yeterabbasûne); kelime sinirinda sonraki kelimenin hece basi sayilmaz (yevmel-kıyâmeh). Üstünlü ر a okunur (tera, vemraetühû),
     esreden sonra e (fil-âhireti). onceki: kelimede bir onceki seslinin (i, I …) ilk harfi."""
     h, v = it['h'], it['v'][:1].lower() if it['v'] else ''
     if v == 'a':
@@ -113,7 +115,9 @@ def renk(it, kume, onek=False, capraz=False, onceki=''):
             if sesli and not cift and capraz: break
             if x in KALIN:
                 if not sesli or cift: return 'a'                                  # hece kalin harfle kapanir: nasr, mağdûb
-                if j == 0 and not onek: return 'a'                                # acik hece, kalin hece basi: halaka, müstakîm
+                if j == 0 and onek in (False, 'bas') and (x in 'صضطظ' or (not onek and not it.get('cift'))):
+                    return 'a'    # acik hece, kalin hece basi: halaka, müstakîm; basîr, nasara (ق خ غ önünde kelime basinda
+                                  # ve şeddede e: vekab, dehale, müttekîn, ittehaze)
                 if j > 0 and kume[j - 1][0] == 'ر' and onek != 'impf': return 'a'   # ر ile kapanan hece: ard (ama yerdâ)
                 break                                                             # şeytân, fevka, ebsâr; yekûlü, ekîmû
             if x in 'حع' and j == 0 and (not sesli or cift): return 'a'          # na’büdü, da’a (ama feth)
@@ -289,7 +293,7 @@ class Kelime:
                 c = c + c
             capraz = i == len(S) - 1 and 'sonraki_kume' in it
             kume = it['sonraki_kume'] if capraz else kume_al(self.S, i)
-            onek = i == 0 and ('impf' if self.ilk_govde_impf else 'hemze' if h == 'ء' else False)   # yekûlü; ekîmû, esâbe, ehaze
+            onek = i == 0 and ('impf' if self.ilk_govde_impf else 'hemze' if h == 'ء' else 'bas')   # yekûlü; ekîmû, esâbe, ehaze; vekab
             if v in ('A', 'I', 'U'): s = {'A': 'â', 'I': 'î', 'U': 'û'}[v]
             elif v in ('an', 'un', 'in'): s = renk({'h': h, 'v': v}, []) + 'n'
             elif v: s = it.get('zorla') or renk(it, kume, onek, capraz, next((x['v'] for x in reversed(S[:i]) if x['h'] != 'ا'), ''))
@@ -338,7 +342,8 @@ class Kelime:
         return out
 
 
-DUZELT = [('kurayş', 'kureyş')]   # Turkcede yerlesmis yazim
+# Turkcede yerlesmis, kurala uymayan yazimlar (Diyanet okunusundaki gibi): Kureyş, et’amehüm, hıfzuhümâ, rızk, sâdık, resûl
+DUZELT = [('kurayş', 'kureyş'), ('at’am', 'et’am'), ('hifz', 'hıfz'), ('rizk', 'rızk'), ('sâdik', 'sâdık'), ('rasûl', 'resûl')]
 
 
 def duzelt(s):
