@@ -147,6 +147,8 @@ def units(t, m):
             key = 'L:' + s['lem']
             if key == 'L:<insa`n' and 'ناس' in skel(t): key = 'X:naas'
             if key == 'L:*aA' and s['pos'] != 'DEM': key = 'L:*uw'   # ذَا / ذَوَا: ذُو'nun -i hali ve ikili (sahibi); مَنْ ذَا'daki ذَا isaret
+            if key == 'L:<iy~aA':   # إِيَّاكَ corpus'ta tek zamir (LEM:iyyâ 2MS); sonundaki ek ayri birim: إِيَّا + ـكَ (seni)
+                S += [SUF[f] for f in s['feat'] if f in SUF][:1]
         elif s['pos'] == 'PRON':
             pf = [f for f in s['feat'] if re.fullmatch(r'[123][MF]?[SDP]', f)][0]
             sk = skel(t)
@@ -277,6 +279,31 @@ class ElleYazi:
         return d
     def metin(self, x):
         return ARAP.sub(lambda mm: self.parca(mm.group()), x)
+
+def ipucu_okunuslari(EY, sayfa):
+    """index.html'deki Arapca ipuclarinin (TIPS) metninde her Arapca parcanin okunusu, metindeki sirayla (AR ile ayni parcalar).
+    Harf ya da isaret gosteren parcada (ع ل م، ـّ), tek basina harf-i tarifte (اَلْ) ve hemen ardindan okunusu elle yazilmis parcada (رَبِّ الْعَٰلَمِينَ rabbil-âlemîn,
+    وَ (ve)) bos kalir. Ipucu metni Turk Mushafi yazimindadir: vasl elifindeki baslangic harekesi morfoloji aramasi icin kaldirilir
+    (اَلْكِتَٰبُ -> الْكِتَٰبُ: el-kitâbü). Sesliyle baslayan ek (ـُونَ) gecici bir ب ile okunur: -ûne."""
+    i, j = sayfa.find('const TIPS=['), sayfa.find('\nconst TIP={};')
+    if i < 0 or j < 0: raise SystemExit('index.html icinde TIPS bulunamadi')
+    latin = lambda x: ''.join(c for c in x.replace('İ', 'i').lower() if c.isalpha() and c < '\u0590')
+    out = {}
+    for m in re.finditer(r"\{id:'(\w+)'.*?,t:'((?:[^'\\]|\\.)*)'", sayfa[i:j]):
+        t, oks = m.group(2), []
+        for r in ARAP.finditer(t):
+            run, ok = r.group(), ''
+            if re.search('[\u0621-\u063a\u0641-\u064a]', run) and HAREKELI.search(run):
+                if re.match('\u0640[\u064b-\u0652]', run):
+                    o = okunus.birlestir(okunus.okunuslar([('\u0628' + run[1:].rstrip('\u0640'), None)]), False, False)
+                    ok = '-' + o[1:] if o.startswith('b') else ''
+                elif re.sub('[^\u0621-\u064a]', '', run) != '\u0627\u0644':   # tek basina harf-i tarif (اَلْ): okunusu elle yazili (el-)
+                    ok = EY.okunus.get(EY.parca(re.sub('(^|\\s)\u0627[\u064e\u064f\u0650]', '\\1\u0627', run)), '')
+                sonra = latin(ARAP.split(t[r.end():], 1)[0])
+                if ok and sonra.startswith(latin(ok)[:4]): ok = ''
+            oks.append(ok)
+        if any(oks): out[m.group(1)] = oks
+    return out
 
 KISI = re.compile(r'[123][MF]?[SDP]')
 def fiil_kodu(m):
@@ -434,6 +461,13 @@ def duraklar(words):
         out[key] = f
     return out, st
 
+KELIME_OK = {}   # kelime kelime cozumde ve ipucunda tek tek gosterilen yazilis -> okunus
+def kelime_ok(disp, ws):
+    """disp: ekranda gosterilen yazilis (bir kelime ya da ipucunun anlattigi kelimeler); ws: [(yazilis, morfoloji)].
+    Tek kelime basta okunur, son harekesi korunur (sekil: el-âlemîne); birden cok kelime aradaki baglanmayla okunur (resûlullâhi)."""
+    if disp not in KELIME_OK:
+        KELIME_OK[disp] = okunus.sekil(*ws[0]) if len(ws) == 1 else okunus.birlestir(okunus.okunuslar(ws), False, False)
+
 def okunus_satiri(ws, flags=None, buyuk=True):
     """ws: [(Tanzil yazilisi, morfoloji)] -> tek satir Turkce okunus (durak isaretinde virgul)"""
     return okunus.birlestir(okunus.okunuslar(ws, flags), buyuk)
@@ -484,6 +518,11 @@ def okuma(words, top, DUR):
             sk = (tuple((turk_yazimi(t, m) if j else bas_sesli(turk_yazimi(t, m), m), u, v, x) for j, ((t, u, v, m, _), x) in enumerate(zip(p, ip))), okn)
             if sk not in segno:
                 segno[sk] = len(segtab); segok.append(okn)
+                for j, (t, _, _, m, _) in enumerate(p): kelime_ok(sk[0][j][0], [(t, m)])
+                for j, x in enumerate(ip):   # ipucunun anlattigi birden cok kelime (index.html'deki tipsIn ile ayni: id.alt:n)
+                    for tk in filter(None, x.split(',')):
+                        n = min(int(re.fullmatch(r'\w+(?:\.\w+)?(?::(\d+))?', tk).group(1) or 1), len(p) - j)
+                        if n > 1: kelime_ok(' '.join(d[0] for d in sk[0][j:j + n]), [(t, m) for t, _, _, m, _ in p[j:j + n]])
                 segtab.append([[t, list(u)] + ([v] if v or x else []) + ([x] if x else []) for t, u, v, x in sk[0]])
                 if len(p) >= 2: need[segno[sk]] = {top[x] for _, u, _, _ in sk[0] for x in u}
                 for x in ip:
@@ -515,8 +554,10 @@ def ogrenme_sirasi(nz_sira, kalan, needs):
 # ---------- namaz sureleri ve dualari: once bunlarin kelimeleri ogrenilir ----------
 # (ad, [(sure, ayet, namazda okunan kismin ilk kelimesi (harf iskeleti) ya da None)])
 def _sure(c, n): return [(c, a, None) for a in range(1, n + 1)]
-NAMAZ = [('Fâtiha', _sure(1, 7)), ('Fîl', _sure(105, 5)), ('Kureyş', _sure(106, 4)), ('Mâûn', _sure(107, 7)), ('Kevser', _sure(108, 3)),
-         ('Kâfirûn', _sure(109, 6)), ('Nasr', _sure(110, 3)), ('Tebbet', _sure(111, 5)), ('İhlâs', _sure(112, 4)), ('Felak', _sure(113, 5)),
+# metinler en az yeni kelimesi kalan once gelecek sekilde siralanir; esitlikte bu listedeki sira (Kâfirûn Kevser'den once:
+# iyyâke'deki ـكَ Fatiha'ya alininca da ilk surumdeki sira Fatiha, Kâfirûn, İhlâs, Kevser kalsin)
+NAMAZ = [('Fâtiha', _sure(1, 7)), ('Fîl', _sure(105, 5)), ('Kureyş', _sure(106, 4)), ('Mâûn', _sure(107, 7)), ('Kâfirûn', _sure(109, 6)),
+         ('Kevser', _sure(108, 3)), ('Nasr', _sure(110, 3)), ('Tebbet', _sure(111, 5)), ('İhlâs', _sure(112, 4)), ('Felak', _sure(113, 5)),
          ('Nâs', _sure(114, 6)), ('Rabbenâ duaları', [(2, 201, 'ربنا'), (14, 41, None)]), ('Âyetü’l-Kürsî', [(2, 255, None)])]
 # Bakara 201'in namazda okunan kismi رَبَّنَا ile baslar; Diyanet mealinin sonundaki '" diyenler vardır' bu kisma ait degil
 MEAL_KIRP = {(2, 201): ('" diyenler vardır', '.')}
@@ -557,7 +598,8 @@ def namaz_metinleri(words, liste, DUR):
                 if any(k not in idx for k in ks): raise SystemExit('namaz kelimesi listede yok: %d:%d %s %s' % (c, a, t, ks))
                 bs += [k for k in ks if k not in bs]
                 v = fiil_kodu(m)
-                kel.append([gosterim(t, m, patched, j == 0 or fl[j - 1]), [idx[k] for k in ks]] + ([v] if v else []))
+                d = gosterim(t, m, patched, j == 0 or fl[j - 1]); kelime_ok(d, [((goster(t) if patched else t), m)])
+                kel.append([d, [idx[k] for k in ks]] + ([v] if v else []))
             V.append([c, a, kel, okunus_satiri([((goster(t) if p else t), m) for t, m, p in ws], fl)])
             g = mg[(c, a)]
             if (c, g) not in gor:
@@ -639,8 +681,9 @@ def uzun_metinler(words, top, sira, esikler, haric, DUR):
             refs += [idx[k] if k in idx else 'z:' for k in S]
         if not refs: refs = ['m:' if m and 'POS:INL' in m else '?:']
         v = fiil_kodu(m) if m else ''
-        return [gosterim(t, m, patched, basta), refs] + ([v] if v else []), (max(sira.get(k, 999) for k in ks) if ks else 999), m
-    V = []
+        d = gosterim(t, m, patched, basta); kaynak.setdefault(d, ((goster(t) if patched else t), m))
+        return [d, refs] + ([v] if v else []), (max(sira.get(k, 999) for k in ks) if ks else 999), m
+    V, kaynak = [], {}
     for key in sorted(ayet):
         fl = DUR[key]
         ws = [kelime(*x, basta=j == 0 or fl[j - 1]) for j, x in enumerate(ayet[key])]
@@ -674,6 +717,8 @@ def uzun_metinler(words, top, sira, esikler, haric, DUR):
             g = mg[V[x][0]]
             if g not in gor: gor.add(g); ml.append([g[0], g[1], meal[V[x][0]]])
         out.append([esik, c, [[V[x][0][1], V[x][1], V[x][3]] for x in range(i, j + 1)], ml])
+        for x in range(i, j + 1):
+            for w in V[x][1]: kelime_ok(w[0], [kaynak[w[0]]])
         print('uzun metin %3d kelimede: %s %d-%d, %d kelime, bilinen %%%d, listede %%%d' % (esik, sure[c - 1], V[i][0][1], V[j][0][1], n, 100 * kn / n,
               100 * sum(1 for x in range(i, j + 1) for y in V[x][2] if y <= len(top)) / n))
     return out
@@ -763,6 +808,7 @@ def main():
     EY = ElleYazi(words)
     for i, k in enumerate(liste, 1):
         ar, tr, m, x = A[k]
+        if ARAP.search(m): raise SystemExit('anlamda Arapca var, ornegi nota yazin (okunusu orada gosterilir): %s %s' % (k, m))
         ar, x = EY.metin(ar), EY.metin(x)
         rt = roots[k].most_common(1)[0][0] if roots[k] else ''
         f, fo = sekiller(k)
@@ -773,8 +819,11 @@ def main():
             'k750': round(cum(750) * 100, 1), 'kelimeKapsam250': round(kelime_kapsam * 100, 1),
             'liste': len(liste), 'ek': len(ek), 'namazKelime': p1, 'kListe': round(sum(cnt[k] for k in liste) / denom * 100, 1),
             'kelimeKapsamListe': round(kelime_kapsam_l * 100, 1), 'tamamlama': dict(st)}
-    data = {'meta': meta, 'kelimeler': items, 'notOkunus': EY.okunus}
+    page = os.path.join(HERE, '..', 'index.html')
+    tipo = ipucu_okunuslari(EY, open(page, encoding='utf-8').read()) if os.path.exists(page) else {}
+    data = {'meta': meta, 'kelimeler': items, 'notOkunus': EY.okunus, 'tipOkunus': tipo}
     ok_data['meta'] = okuma_ozet(ok_data, items, denom)
+    ok_data['kelimeOkunus'] = KELIME_OK
     json.dump(data, open(os.path.join(HERE, 'kelimeler.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
     json.dump(ok_data, open(os.path.join(HERE, 'okuma.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     page = os.path.join(HERE, '..', 'index.html')
@@ -788,6 +837,8 @@ def main():
     print(json.dumps(meta, ensure_ascii=False))
     print('okuma:', dict(ok_st), ok_data['meta'])
     print('elle yazilan Arapca:', dict(EY.st), len(EY.okunus), 'parca okunusu')
+    print('ipucu okunuslari:', len(tipo), 'ipucu,', sum(1 for v in tipo.values() for x in v if x), 'parca')
+    print('kelime okunuslari:', len(KELIME_OK), '(bos:', sum(1 for v in KELIME_OK.values() if not v), ')')
     print('namaz metinleri:', [(L[0], L[1], L[2]) for L in ok_data['namaz']])
     print('ilk 12 (ogrenme):', [(it['o'], it['ar'], it['m'], it['n']) for it in sorted(items, key=lambda it: it['o'])[:12]])
 
