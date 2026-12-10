@@ -134,12 +134,26 @@ MERGE = {'L:*a`l': 'L:*a`lik', "L:'aAyap": "L:'aAya`t", 'L:jan~a`t': 'L:jan~ap',
          'L:>ayod': 'L:yad',   # أَيْدِي: يَد'in cogulu (corpus'ta hepsi ROOT:ydy)
          'L:waAlid': 'L:wa`liday', 'L:wa`lidap': 'L:wa`liday', 'L:wa`lida`t': 'L:wa`liday'}   # baba, anne, anne baba
 
+# fiilin kendi parcalari (ayri kart, Kur'an'daki pay hesabina katilmaz): simdiki/genis zamanin kisi harfi (K:) ve
+# uc harfli kokten turemis fiilin kalibi (B:, II-X). Dort harfli kokler (وَسْوَسَ) corpus'ta (II) yazilsa da kalip sayilmaz.
+ONEK = {'1S': 'K:a', '1MS': 'K:a', '1P': 'K:na', '1MP': 'K:na', '1FP': 'K:na'}
+def onek(feat):
+    """simdiki/genis zaman fiilinin basindaki kisi harfi: أَ ben, نَـ biz, تَـ sen/siz/o (disil), يَـ o/onlar"""
+    p = next((x for x in feat if re.fullmatch(r'[123][MF]?[SDP]', x)), '')
+    if p in ONEK: return ONEK[p]
+    return 'K:ta' if p[:1] == '2' or p in ('3FS', '3FD') else 'K:ya'
+def ekkalip(k): return k[:2] in ('K:', 'B:')
+
 def units(t, m):
-    """bir kelimenin birim anahtarlari: (onekler, govdeler, sonekler)"""
+    """bir kelimenin birim anahtarlari: (onekler, govdeler, sonekler); fiilin kisi harfi ve kalibi oneklerin sonunda"""
     pre, stems, suf = parse(m); P, G, S = [], [], []
     for p in pre:
         if p == 'Al+': continue
         P.append(PREFIX.get(p, '?' + p))
+    for s in stems:
+        if s['pos'] == 'V':
+            if 'IMPF' in s['feat']: P.append(onek(s['feat']))
+            if s['form'] != 'I' and s['root'] and len(s['root']) == 3: P.append('B:' + s['form'])
     for s in stems:
         if s['pos'] == 'INL': continue
         if s['pos'] == 'V': key = 'V:%s:%s' % (s['root'], s['form'])
@@ -264,8 +278,12 @@ class ElleYazi:
         """virgulsuz bir ornek: (gosterim, okunus)"""
         ws = part.split(); ms = [self.morf(w.strip('ـ')) for w in ws]
         disp = ' '.join(w if 'ـ' in w else (bas_sesli(turk_yazimi(w, m), m) if j == 0 else turk_yazimi(w, m)) for j, (w, m) in enumerate(zip(ws, ms)))
-        ok = okunus.birlestir(okunus.okunuslar([(w.strip('ـ'), m) for w, m in zip(ws, ms)]), False, False)   # yazildigi gibi, durmadan
-        if ws[0].startswith('ـ'): ok = '-' + ok           # ek: ـهُمْ -hüm
+        oku = [(w.strip('ـ'), m) for w, m in zip(ws, ms)]
+        sesli = re.match('\u0640[\u064b-\u0652]', ws[0])   # sesliyle baslayan ek (ـُونَ, ـِي): ipucundaki gibi gecici bir ب ile okunur
+        if sesli: oku[0] = ('\u0628' + ws[0][1:].rstrip('\u0640'), None)
+        ok = okunus.birlestir(okunus.okunuslar(oku), False, False)   # yazildigi gibi, durmadan
+        if sesli: ok = ok[1:] if ok.startswith('b') else ''
+        if ws[0].startswith('ـ'): ok = '-' + ok           # ek: ـهُمْ -hüm, ـُونَ -ûne
         if ws[-1].endswith('ـ'): ok += '-'               # on ek: سَـ se-
         return disp, ok
     def parca(self, run):
@@ -613,7 +631,8 @@ def namaz_metinleri(words, liste, DUR):
     # metinlerin sirasi
     sira, known, kalan, mo = [], set(), list(range(len(NAMAZ))), []
     while kalan:
-        i = kalan[0] if not sira else min(kalan, key=lambda j: (sum(1 for k in birimler[j] if k not in known), j))
+        # siralamada yalniz yeni kelimeler sayilir; fiilin kisi harfi ve kalibi metinle birlikte gelir ama sayilmaz
+        i = kalan[0] if not sira else min(kalan, key=lambda j: (sum(1 for k in birimler[j] if k not in known and not ekkalip(k)), j))
         yeni = [k for k in birimler[i] if k not in known]
         sira += yeni; known |= set(yeni); kalan.remove(i); mo.append((i, len(yeni)))
     return metinler, birimler, mo, sira
@@ -633,8 +652,11 @@ def okuma_ozet(ok, items, denom):
                     run = [i, i, list(SEG[s])] if okunur else None
         return m
     out = {}
+    kb = {i for i, it in enumerate(items) if it['k'] in ('onek', 'kalip')}
     for ad in ('r', 'o'):
-        sira = sorted(range(len(items)), key=lambda i: items[i][ad]); kn = set(); cov = 0; out[ad] = {'kapsam': []}
+        # siklik sirasinda kisi harfleri ve kaliplar bastan bilinir sayilir (sira onlarsiz karsilastirilir)
+        sira = sorted((i for i in range(len(items)) if ad == 'o' or i not in kb), key=lambda i: items[i][ad])
+        kn = set() if ad == 'o' else set(kb); cov = 0; out[ad] = {'kapsam': []}
         for n, i in enumerate(sira, 1):
             kn.add(i); cov += items[i]['n']; out[ad]['kapsam'].append(cov / denom * 100)
             if 'ilk' not in out[ad] and acik(kn): out[ad]['ilk'] = n
@@ -676,7 +698,7 @@ def uzun_metinler(words, top, sira, esikler, haric, DUR):
         if m is not None:
             P, G, S = units(t, m); ks = P + G + S
             stems = [s for s in parse(m)[1] if s['pos'] != 'INL']
-            refs += [idx[k] if k in idx else 'h:' for k in P]
+            refs += [idx[k] if k in idx else 'h:' for k in P if k in idx or not ekkalip(k)]   # listede olmayan kalip (VI, VII...) gosterilmez
             refs += [idx[k] if k in idx else '%s:%s' % (TUR.get(s['pos'], 'h'), root_ar(s['root'])) for k, s in zip(G, stems)]
             refs += [idx[k] if k in idx else 'z:' for k in S]
         if not refs: refs = ['m:' if m and 'POS:INL' in m else '?:']
@@ -723,17 +745,36 @@ def uzun_metinler(words, top, sira, esikler, haric, DUR):
               100 * sum(1 for x in range(i, j + 1) for y in V[x][2] if y <= len(top)) / n))
     return out
 
+def sekil_anlamlari():
+    """kartlardaki 'Kur'an'daki sekilleri' icin anlamlar (sekil_anlamlari.tsv): (birim, sekil) -> anlam"""
+    out = {}
+    for l in open(os.path.join(HERE, 'sekil_anlamlari.tsv'), encoding='utf-8'):
+        if not l.strip() or l.startswith('#'): continue
+        k, _, f, _, m = l.rstrip('\n').split('\t')
+        if ARAP.search(m) or not m.strip(): raise SystemExit('sekil anlami bos ya da Arapcali: %s %s %s' % (k, f, m))
+        if (k, f) in out: raise SystemExit('sekil anlami iki kez: %s %s' % (k, f))
+        out[(k, f)] = m
+    return out
+
 def main():
     words, st = all_words()
     cnt = collections.Counter(); roots = collections.defaultdict(collections.Counter)
     forms = collections.defaultdict(collections.Counter); denom = 0; perword = []
+    cntkb = collections.Counter()   # fiilin kisi harfi ve kalibi: kac kelimede (pay hesabina girmez)
+    kbsekil = {}                     # (ek/kalip, yazilis) -> (fiil, baska on ya da son eki var mi): kartta her ornek baska fiilden
     fm = collections.defaultdict(collections.Counter)   # yazilis -> morfoloji (kelime sekillerinin okunusu icin)
     for _, _, t, m, patched in words:
         if m is None: denom += 1; perword.append(None); continue
         fm[goster(t) if patched else t][m] += 1
         P, G, S = units(t, m)
-        perword.append(P + G + S)
+        perword.append([k for k in P + G + S if not ekkalip(k)])
         for k in P + G + S:
+            if ekkalip(k):
+                cntkb[k] += 1
+                if not patched:
+                    forms[k][t] += 1
+                    kbsekil[(k, t)] = (next((g for g in G if g.startswith('V:')), ''), any(not ekkalip(x) for x in P) or bool(S))
+                continue
             denom += 1
             if k.startswith('?'): continue
             cnt[k] += 1
@@ -748,8 +789,19 @@ def main():
     top = [k for k, _ in rank[:250]]
     topset = set(top)
     # liste: en sik 250 + namaz metinlerinin (Fatiha, namaz sureleri, Rabbena dualari, Ayetu'l-Kursi) geri kalan kelimeleri, siklik sirasiyla
-    ek = sorted([k for k in namaz_birimleri(words) if k not in topset], key=lambda k: -cnt[k])
-    liste = top + ek
+    ek = sorted([k for k in namaz_birimleri(words) if k not in topset and not ekkalip(k)], key=lambda k: -cnt[k])
+    # fiil -> o fiille gecen kisi harfleri ve kaliplar; listeye yalniz listedeki fiillerinkiler girer
+    bagli = collections.defaultdict(set)
+    for _, _, t, m, patched in words:
+        if m is None: continue
+        P, G, S = units(t, m)
+        for g in G:
+            if g.startswith('V:'): bagli[g] |= {k for k in P if ekkalip(k)}
+    EKKALIP = ['K:ya', 'K:ta', 'K:na', 'K:a', 'B:II', 'B:III', 'B:IV', 'B:V', 'B:VI', 'B:VII', 'B:VIII', 'B:IX', 'B:X']
+    kullanilan = set().union(*(bagli[k] for k in top + ek))
+    kbl = [k for k in EKKALIP if k in kullanilan]
+    if kullanilan - set(kbl): raise SystemExit('bilinmeyen ek/kalip: %s' % (kullanilan - set(kbl)))
+    liste = top + ek + kbl
     eksik = [k for k in liste if k not in A]
     if eksik: raise SystemExit('anlami yazilmamis: %s' % eksik)
     fazla = [k for k in A if k not in set(liste)]
@@ -770,6 +822,13 @@ def main():
         return re.sub('[ءئؤأإآ]', 'ء', skel(f))
     def ornekler(k):
         fs = [f for f, c in forms[k].most_common() if c >= 3]
+        if ekkalip(k):   # kisi harfi ve kalip: uc ayri fiil, mumkunse baska eki olmayan sekliyle
+            out, gor = [], set()
+            for f in sorted(fs, key=lambda f: kbsekil[(k, f)][1]):
+                v = kbsekil[(k, f)][0]
+                if v not in gor: gor.add(v); out.append(f)
+                if len(out) == 3: break
+            return out
         if k in HARF_EK: fs = [f for f in fs if HARF_EK[k] in skel(f)]   # رَبِّ (= rabbî) gibi eki gorunmeyen sekiller ornek olmasin
         nset = {anahtar(f) for f in fs}
         gruplar = {}   # ayni kelimenin وَ / فَ almis hali ayni grupta; gosterilecek olan eksiz hali
@@ -782,14 +841,22 @@ def main():
             yalin = [f for f in lst if anahtar(f) == core]
             ayni = [f for f in yalin if norm(f) == norm(lst[0])[2:]]   # فَأَخْرَجْنَا -> أَخْرَجْنَا (أَخْرِجْنَا degil)
             # fiilde harekesi farkli yalin sekil baska anlam olabilir (emir, edilgen): o zaman ekli sekli goster
-            out.append((ayni or (yalin if not k.startswith('V:') else []) or lst)[0])
+            out.append((ayni or (yalin if k[:2] not in ('V:', 'K:', 'B:') else []) or lst)[0])
             if len(out) == 3: break
         return out
 
     DUR, dst = duraklar(words)
     ok_data, needs, ok_st = okuma(words, liste, DUR); ok_st.update(dst)
     nz, nz_birim, nz_mo, nz_sira = namaz_metinleri(words, liste, DUR)
-    sira = ogrenme_sirasi(nz_sira, [k for k in liste if k not in set(nz_sira)], needs)
+    kalan = [k for k in liste if k not in set(nz_sira) and not ekkalip(k)]
+    for u in [k for k in kbl if k not in set(nz_sira)]:
+        kalan.insert(next(i for i, k in enumerate(kalan) if u in bagli[k]), u)
+    sira = ogrenme_sirasi(nz_sira, kalan, needs)
+    for v, us in bagli.items():   # turemis fiil kalibindan sonra ogrenilir (kisi harfi her kelimede ayri: okuma parcasi ikisini birden ister)
+        if v in sira:
+            for u in us:
+                if u.startswith('B:') and sira[u] > sira[v]: raise SystemExit('kalip fiilden sonra geliyor: %s %d > %s %d' % (u, sira[u], v, sira[v]))
+    if [k for k in kbl if k.startswith('K:') and k not in set(nz_sira)]: raise SystemExit('namaz metinlerinde gecmeyen kisi harfi')
     p1 = len(nz_sira)
     ok_data['namaz'] = [[nz[i][0], max(sira[k] for k in nz_birim[i]), yeni, nz[i][1], nz[i][2]] for i, yeni in nz_mo]
     ilk_metin = {}
@@ -806,18 +873,26 @@ def main():
         return list(out), list(out.values())
     items = []
     EY = ElleYazi(words)
+    lidx = {k: i for i, k in enumerate(liste)}
+    SA, sa_yok = sekil_anlamlari(), []
     for i, k in enumerate(liste, 1):
         ar, tr, m, x = A[k]
         if ARAP.search(m): raise SystemExit('anlamda Arapca var, ornegi nota yazin (okunusu orada gosterilir): %s %s' % (k, m))
         ar, x = EY.metin(ar), EY.metin(x)
         rt = roots[k].most_common(1)[0][0] if roots[k] else ''
         f, fo = sekiller(k)
+        fa = [SA.get((k, x)) for x in f]; sa_yok += [(k, x) for x, a in zip(f, fa) if not a]
         items.append({'id': re.sub(r'[^A-Za-z0-9]', lambda c: '_%x' % ord(c.group()), k), 'r': i, 'o': sira[k], 'ar': ar, 'tr': tr, 'm': m, 'x': x,
-                      'n': cnt[k], 'k': kategori(k), 'kok': root_ar(rt) if k[0] in 'VLX' else '', 'f': f, 'fo': fo}
-                     | ({'nz': ilk_metin[k]} if sira[k] <= p1 else {}))
+                      'n': 0 if ekkalip(k) else cnt[k], 'k': kategori(k), 'kok': root_ar(rt) if k[0] in 'VLX' else '', 'f': f, 'fo': fo, 'fm': fa}
+                     | ({'nz': ilk_metin[k]} if sira[k] <= p1 else {}) | ({'nf': cntkb[k]} if ekkalip(k) else {})
+                     | ({'b': lidx['B:' + k.split(':')[2]]} if k.startswith('V:') and len(rt) == 3 and 'B:' + k.split(':')[2] in lidx else {}))
+    if sa_yok: raise SystemExit('anlami yazilmamis sekil (sekil_anlamlari.tsv): %s' % sa_yok)
+    fazla = set(SA) - {(k, x) for k in liste for x in sekiller(k)[0]}
+    if fazla: raise SystemExit('kartta olmayan sekil anlami (sekil_anlamlari.tsv): %s' % sorted(fazla))
     meta = {'kelime': len(words), 'birim': denom, 'k250': round(cum(250) * 100, 1), 'k500': round(cum(500) * 100, 1),
             'k750': round(cum(750) * 100, 1), 'kelimeKapsam250': round(kelime_kapsam * 100, 1),
-            'liste': len(liste), 'ek': len(ek), 'namazKelime': p1, 'kListe': round(sum(cnt[k] for k in liste) / denom * 100, 1),
+            'liste': len(liste) - len(kbl), 'ekKalip': len(kbl), 'ek': len(ek),
+            'namazKelime': sum(1 for k in nz_sira if not ekkalip(k)), 'namazKart': p1, 'kListe': round(sum(cnt[k] for k in liste) / denom * 100, 1),
             'kelimeKapsamListe': round(kelime_kapsam_l * 100, 1), 'tamamlama': dict(st)}
     page = os.path.join(HERE, '..', 'index.html')
     tipo = ipucu_okunuslari(EY, open(page, encoding='utf-8').read()) if os.path.exists(page) else {}

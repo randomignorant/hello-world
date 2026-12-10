@@ -7,8 +7,10 @@
 "k750": 90.0,
 "kelimeKapsam250": 70.5,
 "liste": 349,
+"ekKalip": 10,
 "ek": 99,
 "namazKelime": 184,
+"namazKart": 192,
 "kListe": 80.3,
 "kelimeKapsamListe": 71.9,
 "tamamlama": {
@@ -22,7 +24,7 @@
 {
 "id": "P_3awa",
 "r": 1,
-"o": 16,
+"o": 17,
 "ar": "وَ",
 "tr": "ve",
 "m": "ve",
@@ -40,12 +42,17 @@
 "ve mâ",
 "vallâhü"
 ],
+"fm": [
+"ve (… da) değil, ve -me",
+"ve … değil; ve -dığı şey",
+"ve Allah"
+],
 "nz": 0
 },
 {
 "id": "S_3a3MP",
 "r": 2,
-"o": 25,
+"o": 28,
 "ar": "ـهُمْ",
 "tr": "-hüm / -him",
 "m": "onları, onların, onlara",
@@ -63,12 +70,17 @@
 "aleyhim",
 "minhüm"
 ],
+"fm": [
+"onlar için, onlara",
+"onların üzerine, onlara",
+"onlardan"
+],
 "nz": 0
 },
 {
 "id": "S_3a3MS",
 "r": 3,
-"o": 45,
+"o": 51,
 "ar": "ـهُ",
 "tr": "-hû / -hî",
 "m": "onu, onun, ona (eril / o şey)",
@@ -86,12 +98,17 @@
 "lehû",
 "aleyhi"
 ],
+"fm": [
+"onunla, ona",
+"onun için, ona; onundur",
+"onun üzerine, ona"
+],
 "nz": 2
 },
 {
 "id": "L_3amin",
 "r": 4,
-"o": 63,
+"o": 70,
 "ar": "مِنْ",
 "tr": "min",
 "m": "-den, -dan; -den bir kısmı",
@@ -109,12 +126,17 @@
 "minhüm",
 "minhâ"
 ],
+"fm": [
+"-den",
+"onlardan",
+"ondan (dişil)"
+],
 "nz": 4
 },
 {
 "id": "P_3afa",
 "r": 5,
-"o": 50,
+"o": 56,
 "ar": "فَ",
 "tr": "fe",
 "m": "o halde, böylece, hemen sonra",
@@ -131,6 +153,11 @@
 "felâ",
 "felemmâ",
 "fe’izâ"
+],
+"fm": [
+"artık … -me, … yok",
+"-ınca, … zaman",
+"… zaman, -ınca; bir de bakarsın"
 ],
 "nz": 3
 },
@@ -155,6 +182,11 @@
 "lehû",
 "leküm"
 ],
+"fm": [
+"onlar için, onlara",
+"onun için, ona; onundur",
+"sizin için, size"
+],
 "nz": 0
 },
 {
@@ -177,6 +209,11 @@
 "Allâhi",
 "billâhi",
 "lillâhi"
+],
+"fm": [
+"Allah’ın; Allah’a",
+"Allah’a, Allah ile",
+"Allah için, Allah’a"
 ],
 "nz": 0
 },
@@ -201,12 +238,17 @@
 "bimâ",
 "billâhi"
 ],
+"fm": [
+"onunla, ona",
+"-dığı şeye; -dığı için",
+"Allah’a, Allah ile"
+],
 "nz": 0
 },
 {
 "id": "L_3amaA",
 "r": 9,
-"o": 33,
+"o": 37,
 "ar": "مَا",
 "tr": "mâ",
 "m": "şey (ki), -dığı şey; değil; ne?",
@@ -224,12 +266,17 @@
 "bimâ",
 "innemâ"
 ],
+"fm": [
+"şey; değil; ne?",
+"-dığı şeye; -dığı için",
+"ancak, sadece"
+],
 "nz": 1
 },
 {
 "id": "S_3a2MP",
 "r": 10,
-"o": 37,
+"o": 42,
 "ar": "ـكُمْ",
 "tr": "-küm",
 "m": "sizi, sizin, size",
@@ -247,12 +294,17 @@
 "aleyküm",
 "minküm"
 ],
+"fm": [
+"sizin için, size",
+"üzerinize, size",
+"sizden"
+],
 "nz": 1
 },
 {
 "id": "L_3alaA",
 "r": 11,
-"o": 28,
+"o": 31,
 "ar": "لَا",
 "tr": "lâ",
 "m": "hayır, yok, değil; -me! (yasak)",
@@ -270,12 +322,17 @@
 "efelâ",
 "ellâ"
 ],
+"fm": [
+"hayır; değil, yok; -me!",
+"-mez mi? (akıl etmez misiniz?)",
+"-memek, -memesi için"
+],
 "nz": 0
 },
 {
 "id": "L_3afiY",
 "r": 12,
-"o": 75,
+"o": 82,
 "ar": "فِي",
 "tr": "fî",
 "m": "-de, -da, içinde; hakkında",
@@ -293,12 +350,17 @@
 "fîhâ",
 "fîhi"
 ],
+"fm": [
+"-de, içinde",
+"onda, orada (dişil)",
+"onda, onun içinde"
+],
 "nz": 5
 },
 {
 "id": "L_3a_3cin_7e",
 "r": 13,
-"o": 47,
+"o": 53,
 "ar": "إِنَّ",
 "tr": "inne",
 "m": "şüphesiz, muhakkak",
@@ -316,12 +378,17 @@
 "innehû",
 "innâ"
 ],
+"fm": [
+"şüphesiz",
+"şüphesiz o",
+"şüphesiz biz"
+],
 "nz": 3
 },
 {
 "id": "V_3aqwl_3aI",
 "r": 14,
-"o": 30,
+"o": 33,
 "ar": "قَالَ",
 "tr": "kâle",
 "m": "demek, söylemek",
@@ -339,12 +406,17 @@
 "kul",
 "kâlû"
 ],
+"fm": [
+"dedi",
+"de!",
+"dediler"
+],
 "nz": 1
 },
 {
 "id": "L_3a_7bl_7ea_2aiY",
 "r": 15,
-"o": 22,
+"o": 24,
 "ar": "اَلَّذِي",
 "tr": "ellezî",
 "m": "o kimse ki, -an/-en",
@@ -362,12 +434,17 @@
 "ellezî",
 "lillezîne"
 ],
+"fm": [
+"-anlar, onlar ki",
+"-an, o kimse ki",
+"-anlar için, -anlara"
+],
 "nz": 0
 },
 {
 "id": "L_3aEalaY_60",
 "r": 16,
-"o": 24,
+"o": 27,
 "ar": "عَلَى",
 "tr": "alâ",
 "m": "üzerine, üstünde; -e karşı",
@@ -385,12 +462,17 @@
 "aleyhi",
 "aleyhim"
 ],
+"fm": [
+"üzerine, -e",
+"onun üzerine, ona",
+"onların üzerine, onlara"
+],
 "nz": 0
 },
 {
 "id": "V_3akwn_3aI",
 "r": 17,
-"o": 44,
+"o": 50,
 "ar": "كَانَ",
 "tr": "kâne",
 "m": "olmak; idi",
@@ -408,12 +490,17 @@
 "kânû",
 "küntüm"
 ],
+"fm": [
+"idi, oldu",
+"idiler, oldular",
+"idiniz, oldunuz"
+],
 "nz": 2
 },
 {
 "id": "S_3a3FS",
 "r": 18,
-"o": 155,
+"o": 163,
 "ar": "ـهَا",
 "tr": "-hâ",
 "m": "onu, onun, ona (dişil / o şey)",
@@ -431,12 +518,17 @@
 "bihâ",
 "minhâ"
 ],
+"fm": [
+"onda, orada (dişil)",
+"onunla, ona (dişil)",
+"ondan (dişil)"
+],
 "nz": 11
 },
 {
 "id": "S_3a1P",
 "r": 19,
-"o": 19,
+"o": 21,
 "ar": "ـنَا",
 "tr": "-nâ",
 "m": "bizi, bizim, bize; (fiilde) biz",
@@ -453,6 +545,11 @@
 "innâ",
 "lenâ",
 "bi’âyâtinâ"
+],
+"fm": [
+"şüphesiz biz",
+"bizim için, bize",
+"ayetlerimize, ayetlerimizle"
 ],
 "nz": 0
 },
@@ -477,12 +574,17 @@
 "ileyke",
 "leke"
 ],
+"fm": [
+"Rabbinin, Rabbine",
+"sana",
+"senin için, sana"
+],
 "nz": 0
 },
 {
 "id": "S_3a1S",
 "r": 21,
-"o": 38,
+"o": 43,
 "ar": "ـِي / ـنِي",
 "tr": "-î / -nî",
 "m": "beni, benim, bana",
@@ -500,12 +602,17 @@
 "rabbî",
 "lî"
 ],
+"fm": [
+"şüphesiz ben",
+"Rabbim",
+"benim için, bana"
+],
 "nz": 1
 },
 {
 "id": "P_3ala",
 "r": 22,
-"o": 188,
+"o": 196,
 "ar": "لَ",
 "tr": "le",
 "m": "elbette, mutlaka",
@@ -522,6 +629,11 @@
 "lekad",
 "le’âyâtin",
 "lefî"
+],
+"fm": [
+"andolsun ki, gerçekten",
+"elbette ayetler (deliller) var",
+"elbette … içinde"
 ]
 },
 {
@@ -545,12 +657,17 @@
 "rabbike",
 "rabbî"
 ],
+"fm": [
+"Rabbi (…’in Rabbi); Rabbim!",
+"Rabbinin, Rabbine",
+"Rabbim"
+],
 "nz": 0
 },
 {
 "id": "L_3aman",
 "r": 24,
-"o": 166,
+"o": 174,
 "ar": "مَنْ",
 "tr": "men",
 "m": "kim; kim ki, o kimse",
@@ -568,12 +685,17 @@
 "limen",
 "efemen"
 ],
+"fm": [
+"kim; o kimse ki",
+"kimin için; … kimseye",
+"… kimse mi?"
+],
 "nz": 12
 },
 {
 "id": "L_3a_3cilaY_60",
 "r": 25,
-"o": 191,
+"o": 199,
 "ar": "إِلَى",
 "tr": "ilâ",
 "m": "-e, -a; -e doğru, -e kadar",
@@ -590,12 +712,17 @@
 "ilâ",
 "ileyhi",
 "ileyke"
+],
+"fm": [
+"-e, -e doğru",
+"ona, O’na",
+"sana"
 ]
 },
 {
 "id": "L_3a_3cin",
 "r": 26,
-"o": 190,
+"o": 198,
 "ar": "إِنْ",
 "tr": "in",
 "m": "eğer; değil (olumsuz)",
@@ -610,12 +737,16 @@
 "fo": [
 "in",
 "le’in"
+],
+"fm": [
+"eğer; değil",
+"andolsun eğer"
 ]
 },
 {
 "id": "L_3a_3cil_7eaA",
 "r": 27,
-"o": 158,
+"o": 166,
 "ar": "إِلَّا",
 "tr": "illâ",
 "m": "ancak, -den başka, hariç",
@@ -629,12 +760,15 @@
 "fo": [
 "illâ"
 ],
+"fm": [
+"ancak, -den başka"
+],
 "nz": 12
 },
 {
 "id": "L_3a_3ean",
 "r": 28,
-"o": 185,
+"o": 193,
 "ar": "أَنْ",
 "tr": "en",
 "m": "-mek, -mesi; -sın diye",
@@ -651,12 +785,17 @@
 "en",
 "ellâ",
 "ke’en"
+],
+"fm": [
+"-mek, -mesi; ki",
+"-memek, -memesi için",
+"sanki"
 ]
 },
 {
 "id": "V_3aAmn_3aIV",
 "r": 29,
-"o": 65,
+"o": 72,
 "ar": "آمَنَ",
 "tr": "âmene",
 "m": "iman etmek, inanmak; güvende kılmak",
@@ -674,12 +813,18 @@
 "yü’minûne",
 "âmennâ"
 ],
-"nz": 4
+"fm": [
+"iman ettiler",
+"iman ederler",
+"iman ettik"
+],
+"nz": 4,
+"b": 355
 },
 {
 "id": "L_3a_2aa_60lik",
 "r": 30,
-"o": 126,
+"o": 133,
 "ar": "ذٰلِكَ",
 "tr": "zâlike",
 "m": "şu, o (uzak işaret)",
@@ -697,12 +842,17 @@
 "kezâlike",
 "tilke"
 ],
+"fm": [
+"şu, o; işte bu",
+"işte böyle, bunun gibi",
+"şu, o (dişil)"
+],
 "nz": 10
 },
 {
 "id": "P_3aa",
 "r": 31,
-"o": 108,
+"o": 115,
 "ar": "أَ",
 "tr": "e",
 "m": "…mı? (soru eki)",
@@ -720,12 +870,17 @@
 "efelâ",
 "eve lem"
 ],
+"fm": [
+"-medi mi?",
+"-mez mi? (akıl etmez misiniz?)",
+"ve -medi mi?"
+],
 "nz": 9
 },
 {
 "id": "L_3aEan",
 "r": 32,
-"o": 135,
+"o": 142,
 "ar": "عَنْ",
 "tr": "an",
 "m": "-den, -dan; hakkında",
@@ -743,12 +898,17 @@
 "anhüm",
 "ammâ"
 ],
+"fm": [
+"-den; hakkında",
+"onlardan",
+"-dığı şeyden"
+],
 "nz": 10
 },
 {
 "id": "R_3a3MS",
 "r": 33,
-"o": 39,
+"o": 44,
 "ar": "هُوَ",
 "tr": "hüve",
 "m": "o (eril)",
@@ -762,12 +922,15 @@
 "fo": [
 "hüve"
 ],
+"fm": [
+"o"
+],
 "nz": 2
 },
 {
 "id": "L_3a_3earoD",
 "r": 34,
-"o": 165,
+"o": 173,
 "ar": "أَرْضْ",
 "tr": "ard",
 "m": "yer, yeryüzü, toprak",
@@ -781,12 +944,15 @@
 "fo": [
 "el-ardı"
 ],
+"fm": [
+"yer(de), yeryüzü(nde)"
+],
 "nz": 12
 },
 {
 "id": "R_3a3MP",
 "r": 35,
-"o": 134,
+"o": 141,
 "ar": "هُمْ",
 "tr": "hüm",
 "m": "onlar",
@@ -800,12 +966,15 @@
 "fo": [
 "hüm"
 ],
+"fm": [
+"onlar"
+],
 "nz": 10
 },
 {
 "id": "L_3a_3ci_2aaA",
 "r": 36,
-"o": 81,
+"o": 88,
 "ar": "إِذَا",
 "tr": "izâ",
 "m": "-dığı zaman, -ınca",
@@ -821,12 +990,16 @@
 "izâ",
 "e’izâ"
 ],
+"fm": [
+"-dığı zaman, -ınca",
+"… zaman mı? (öldüğümüz zaman mı?)"
+],
 "nz": 6
 },
 {
 "id": "L_3aqad",
 "r": 37,
-"o": 194,
+"o": 202,
 "ar": "قَدْ",
 "tr": "kad",
 "m": "gerçekten, muhakkak (olmuştur)",
@@ -841,6 +1014,10 @@
 "fo": [
 "lekad",
 "kad"
+],
+"fm": [
+"andolsun ki, gerçekten",
+"gerçekten, muhakkak"
 ]
 },
 {
@@ -864,12 +1041,17 @@
 "el-yevme",
 "eyyâmin"
 ],
+"fm": [
+"günü, gün",
+"bugün",
+"günler"
+],
 "nz": 0
 },
 {
 "id": "L_3aqawom",
 "r": 39,
-"o": 186,
+"o": 194,
 "ar": "قَوْمْ",
 "tr": "kavm",
 "m": "kavim, topluluk, halk",
@@ -886,12 +1068,17 @@
 "yâ kavmi",
 "likavmin",
 "kavmen"
+],
+"fm": [
+"ey kavmim!",
+"bir kavim için",
+"bir kavmi"
 ]
 },
 {
 "id": "L_3a_27aAya_60t",
 "r": 40,
-"o": 187,
+"o": 195,
 "ar": "آيَة",
 "tr": "âyet",
 "m": "ayet; işaret, delil, mucize",
@@ -908,12 +1095,17 @@
 "bi’âyâtinâ",
 "bi’âyâti",
 "le’âyâtin"
+],
+"fm": [
+"ayetlerimize, ayetlerimizle",
+"ayetlerine (…’ın)",
+"elbette ayetler (deliller) var"
 ]
 },
 {
 "id": "V_3aElm_3aI",
 "r": 41,
-"o": 171,
+"o": 179,
 "ar": "عَلِمَ",
 "tr": "alime",
 "m": "bilmek",
@@ -931,12 +1123,17 @@
 "ya’lemü",
 "ta’lemûne"
 ],
+"fm": [
+"bilirler",
+"bilir",
+"bilirsiniz"
+],
 "nz": 12
 },
 {
 "id": "L_3ayaA",
 "r": 42,
-"o": 31,
+"o": 34,
 "ar": "يَا",
 "tr": "yâ",
 "m": "ey!",
@@ -954,12 +1151,17 @@
 "yâ kavmi",
 "yâ ehle"
 ],
+"fm": [
+"ey!",
+"ey kavmim!",
+"ey … ehli!"
+],
 "nz": 1
 },
 {
 "id": "L_3akul_7e",
 "r": 43,
-"o": 189,
+"o": 197,
 "ar": "كُلّ",
 "tr": "küll",
 "m": "her, hep, bütün",
@@ -976,12 +1178,17 @@
 "külli",
 "bikülli",
 "likülli"
+],
+"fm": [
+"her",
+"her …i (bikülli şey’in: her şeyi)",
+"her … için"
 ]
 },
 {
 "id": "L_3alam",
 "r": 44,
-"o": 42,
+"o": 47,
 "ar": "لَمْ",
 "tr": "lem",
 "m": "-medi, -madı (geçmiş olumsuz)",
@@ -999,12 +1206,17 @@
 "elem",
 "eve lem"
 ],
+"fm": [
+"-medi",
+"-medi mi?",
+"ve -medi mi?"
+],
 "nz": 2
 },
 {
 "id": "L_3a_3ean_7e",
 "r": 45,
-"o": 192,
+"o": 200,
 "ar": "أَنَّ",
 "tr": "enne",
 "m": "-dığı, -diğini (ki)",
@@ -1021,12 +1233,17 @@
 "enne",
 "ennehüm",
 "bi’ennehüm"
+],
+"fm": [
+"-dığı(nı), ki",
+"onların …dığı(nı)",
+"onlar … olduğu için"
 ]
 },
 {
 "id": "V_3ajEl_3aI",
 "r": 46,
-"o": 113,
+"o": 120,
 "ar": "جَعَلَ",
 "tr": "ce’ale",
 "m": "kılmak, yapmak, koymak",
@@ -1044,12 +1261,17 @@
 "ce’alnâ",
 "ce’alnâhü"
 ],
+"fm": [
+"kıldı, yaptı",
+"kıldık, yaptık",
+"onu kıldık"
+],
 "nz": 9
 },
 {
 "id": "L_3avum_7e",
 "r": 47,
-"o": 199,
+"o": 207,
 "ar": "ثُمَّ",
 "tr": "sümme",
 "m": "sonra, sonra da",
@@ -1062,12 +1284,15 @@
 ],
 "fo": [
 "sümme"
+],
+"fm": [
+"sonra"
 ]
 },
 {
 "id": "L_3arasuwl",
 "r": 48,
-"o": 196,
+"o": 204,
 "ar": "رَسُولْ",
 "tr": "resûl",
 "m": "elçi, peygamber",
@@ -1084,12 +1309,17 @@
 "resûlehû",
 "resûlün",
 "resûlen"
+],
+"fm": [
+"O’nun elçisini",
+"bir elçi",
+"bir elçi"
 ]
 },
 {
 "id": "L_3aEa_2aaAb",
 "r": 49,
-"o": 101,
+"o": 108,
 "ar": "عَذَابْ",
 "tr": "azâb",
 "m": "azap, ceza",
@@ -1107,12 +1337,17 @@
 "azâben",
 "el-azâbi"
 ],
+"fm": [
+"bir azap",
+"bir azap",
+"azap(tan)"
+],
 "nz": 8
 },
 {
 "id": "L_3aha_60_2aaA",
 "r": 50,
-"o": 60,
+"o": 67,
 "ar": "هٰذَا",
 "tr": "hâzâ",
 "m": "bu",
@@ -1130,12 +1365,17 @@
 "hâülâi",
 "hâzihi"
 ],
+"fm": [
+"bu",
+"bunlar",
+"bu (dişil)"
+],
 "nz": 4
 },
 {
 "id": "L_3asamaA_5e_27",
 "r": 51,
-"o": 164,
+"o": 172,
 "ar": "سَمَاءْ",
 "tr": "semâ",
 "m": "gök, sema",
@@ -1153,12 +1393,17 @@
 "es-semâi",
 "semâvâtin"
 ],
+"fm": [
+"gökler(de)",
+"gök(ten)",
+"gökler"
+],
 "nz": 12
 },
 {
 "id": "P_3aka",
 "r": 52,
-"o": 122,
+"o": 129,
 "ar": "كَ",
 "tr": "ke",
 "m": "gibi",
@@ -1176,12 +1421,17 @@
 "kemâ",
 "kemeseli"
 ],
+"fm": [
+"işte böyle, bunun gibi",
+"-dığı gibi",
+"… misali gibi"
+],
 "nz": 9
 },
 {
 "id": "V_3aAty_3aI",
 "r": 53,
-"o": 201,
+"o": 209,
 "ar": "أَتَى",
 "tr": "etâ",
 "m": "gelmek; (bi- ile) getirmek",
@@ -1198,12 +1448,17 @@
 "ye’tiye",
 "ye’ti",
 "fe’tû"
+],
+"fm": [
+"gelmesi (en ile)",
+"gelir; gelince (kısalmış)",
+"getirin! (bi- ile)"
 ]
 },
 {
 "id": "L_3anafos",
 "r": 54,
-"o": 193,
+"o": 201,
 "ar": "نَفْسْ",
 "tr": "nefs",
 "m": "nefis, can, kişi; kendi",
@@ -1220,12 +1475,17 @@
 "enfüsehüm",
 "nefsin",
 "enfüseküm"
+],
+"fm": [
+"kendilerini",
+"bir can, bir kişi",
+"kendinizi"
 ]
 },
 {
 "id": "V_3akfr_3aI",
 "r": 55,
-"o": 195,
+"o": 203,
 "ar": "كَفَرَ",
 "tr": "kefera",
 "m": "inkâr etmek, nankörlük etmek",
@@ -1242,12 +1502,17 @@
 "keferû",
 "kefera",
 "yekfürûne"
+],
+"fm": [
+"inkâr ettiler",
+"inkâr etti",
+"inkâr ederler"
 ]
 },
 {
 "id": "L_3a_24aYo_27",
 "r": 56,
-"o": 175,
+"o": 183,
 "ar": "شَيْءْ",
 "tr": "şey’",
 "m": "şey",
@@ -1265,12 +1530,17 @@
 "şey’en",
 "bişey’in"
 ],
+"fm": [
+"(her) şey(e)",
+"bir şey(i), hiçbir şey(i)",
+"bir şey(i)"
+],
 "nz": 12
 },
 {
 "id": "L_3a_3eaw",
 "r": 57,
-"o": 204,
+"o": 212,
 "ar": "أَوْ",
 "tr": "ev",
 "m": "veya, yahut",
@@ -1283,12 +1553,15 @@
 ],
 "fo": [
 "ev"
+],
+"fm": [
+"veya"
 ]
 },
 {
 "id": "V_3ajyA_3aI",
 "r": 58,
-"o": 87,
+"o": 94,
 "ar": "جَاءَ",
 "tr": "câe",
 "m": "gelmek",
@@ -1306,12 +1579,17 @@
 "câehüm",
 "câeküm"
 ],
+"fm": [
+"geldi",
+"onlara geldi",
+"size geldi"
+],
 "nz": 7
 },
 {
 "id": "V_3aEml_3aI",
 "r": 59,
-"o": 205,
+"o": 213,
 "ar": "عَمِلَ",
 "tr": "amile",
 "m": "yapmak, işlemek (amel)",
@@ -1328,12 +1606,17 @@
 "ta’melûne",
 "ya’melûne",
 "amilû"
+],
+"fm": [
+"yaparsınız",
+"yaparlar",
+"yaptılar"
 ]
 },
 {
 "id": "L_3a_3ci_2a",
 "r": 60,
-"o": 197,
+"o": 205,
 "ar": "إِذْ",
 "tr": "iz",
 "m": "hani, o zaman ki; çünkü",
@@ -1348,12 +1631,16 @@
 "fo": [
 "iz",
 "izen"
+],
+"fm": [
+"hani; o zaman",
+"o halde, o takdirde"
 ]
 },
 {
 "id": "V_3arAy_3aI",
 "r": 61,
-"o": 90,
+"o": 97,
 "ar": "رَأَى",
 "tr": "raâ",
 "m": "görmek",
@@ -1371,12 +1658,17 @@
 "yerav",
 "eraeytüm"
 ],
+"fm": [
+"(elem tera) görmedin mi?",
+"(evelem yerav) görmediler mi?",
+"gördünüz mü? ne dersiniz?"
+],
 "nz": 7
 },
 {
 "id": "L_3abayon",
 "r": 62,
-"o": 172,
+"o": 180,
 "ar": "بَيْنَ",
 "tr": "beyne",
 "m": "arası, arasında",
@@ -1394,12 +1686,17 @@
 "beynehüm",
 "beynehümâ"
 ],
+"fm": [
+"arasında",
+"aralarında",
+"ikisinin arasında"
+],
 "nz": 12
 },
 {
 "id": "L_3akita_60b",
 "r": 63,
-"o": 198,
+"o": 206,
 "ar": "كِتَابْ",
 "tr": "kitâb",
 "m": "kitap, yazı",
@@ -1416,12 +1713,17 @@
 "el-kitâbe",
 "kitâbün",
 "kitâben"
+],
+"fm": [
+"Kitabı",
+"bir kitap",
+"bir kitap"
 ]
 },
 {
 "id": "X_3anaas",
 "r": 64,
-"o": 68,
+"o": 75,
 "ar": "اَلنَّاسْ",
 "tr": "en-nâs",
 "m": "insanlar",
@@ -1439,12 +1741,17 @@
 "lin-nâsi",
 "bin-nâsi"
 ],
+"fm": [
+"insanlar(ın)",
+"insanlar için, insanlara",
+"insanlara (karşı)"
+],
 "nz": 5
 },
 {
 "id": "L_3aHaq_7e",
 "r": 65,
-"o": 200,
+"o": 208,
 "ar": "حَقّ",
 "tr": "hakk",
 "m": "hak, gerçek, doğru",
@@ -1461,12 +1768,17 @@
 "bil-hakkı",
 "el-hakku",
 "hakkan"
+],
+"fm": [
+"hak ile, gerçekle",
+"hak, gerçek",
+"gerçekten, hak olarak"
 ]
 },
 {
 "id": "V_3anzl_3aIV",
 "r": 66,
-"o": 207,
+"o": 215,
 "ar": "أَنْزَلَ",
 "tr": "enzele",
 "m": "indirmek",
@@ -1483,12 +1795,18 @@
 "ünzile",
 "enzelnâ",
 "enzelnâhü"
-]
+],
+"fm": [
+"indirildi",
+"indirdik",
+"onu indirdik"
+],
+"b": 355
 },
 {
 "id": "L_3aqabol",
 "r": 67,
-"o": 203,
+"o": 211,
 "ar": "قَبْلَ",
 "tr": "kable",
 "m": "önce",
@@ -1505,12 +1823,17 @@
 "kablü",
 "kablihim",
 "kablike"
+],
+"fm": [
+"önce(den)",
+"onlardan önce",
+"senden önce"
 ]
 },
 {
 "id": "V_3a_24yA_3aI",
 "r": 68,
-"o": 177,
+"o": 185,
 "ar": "شَاءَ",
 "tr": "şâe",
 "m": "dilemek, istemek",
@@ -1528,12 +1851,17 @@
 "şâe",
 "neşâü"
 ],
+"fm": [
+"diler",
+"diledi",
+"dileriz"
+],
 "nz": 12
 },
 {
 "id": "V_3aAty_3aIV",
 "r": 69,
-"o": 96,
+"o": 103,
 "ar": "آتَى",
 "tr": "âtâ",
 "m": "vermek",
@@ -1551,12 +1879,18 @@
 "âteynâ",
 "ûtiye"
 ],
-"nz": 8
+"fm": [
+"(kendilerine) verildi",
+"verdik",
+"verildi"
+],
+"nz": 8,
+"b": 355
 },
 {
 "id": "L_3a_3euwla_60_5e_7dik",
 "r": 70,
-"o": 202,
+"o": 210,
 "ar": "أُولٰئِكَ",
 "tr": "ülâike",
 "m": "onlar, işte onlar (uzak işaret)",
@@ -1569,12 +1903,15 @@
 ],
 "fo": [
 "ülâike"
+],
+"fm": [
+"işte onlar"
 ]
 },
 {
 "id": "L_3amu_26omin",
 "r": 71,
-"o": 105,
+"o": 112,
 "ar": "مُؤْمِنْ",
 "tr": "mü’min",
 "m": "mümin, inanan",
@@ -1592,12 +1929,17 @@
 "mü’minîne",
 "el-mü’minûne"
 ],
+"fm": [
+"müminler(i), müminlere",
+"müminler, inananlar",
+"müminler"
+],
 "nz": 8
 },
 {
 "id": "L_3alaw",
 "r": 72,
-"o": 208,
+"o": 216,
 "ar": "لَوْ",
 "tr": "lev",
 "m": "eğer … olsaydı, keşke",
@@ -1612,12 +1954,16 @@
 "fo": [
 "lev",
 "eve lev"
+],
+"fm": [
+"eğer … olsaydı",
+"ya … olsa da mı?"
 ]
 },
 {
 "id": "S_3a3FP",
 "r": 73,
-"o": 213,
+"o": 221,
 "ar": "ـهُنَّ",
 "tr": "-hünne",
 "m": "onları, onların (kadınlar)",
@@ -1634,12 +1980,17 @@
 "aleyhinne",
 "lehünne",
 "fîhinne"
+],
+"fm": [
+"onların (kadınların) üzerine",
+"onlar (kadınlar) için",
+"onlarda (dişil)"
 ]
 },
 {
 "id": "L_3aEind",
 "r": 74,
-"o": 169,
+"o": 177,
 "ar": "عِنْدَ",
 "tr": "inde",
 "m": "yanında, katında",
@@ -1657,12 +2008,17 @@
 "indehû",
 "indenâ"
 ],
+"fm": [
+"yanında, katında",
+"O’nun katında",
+"bizim katımızda"
+],
 "nz": 12
 },
 {
 "id": "L_3abaEod",
 "r": 75,
-"o": 214,
+"o": 222,
 "ar": "بَعْدَ",
 "tr": "ba’de",
 "m": "sonra",
@@ -1679,12 +2035,17 @@
 "ba’di",
 "ba’dihî",
 "ba’dihim"
+],
+"fm": [
+"sonra(sından)",
+"ondan sonra",
+"onlardan sonra"
 ]
 },
 {
 "id": "V_3axlq_3aI",
 "r": 76,
-"o": 79,
+"o": 86,
 "ar": "خَلَقَ",
 "tr": "halaka",
 "m": "yaratmak",
@@ -1702,12 +2063,17 @@
 "halaknâ",
 "yahluku"
 ],
+"fm": [
+"yarattı",
+"yarattık",
+"yaratır"
+],
 "nz": 6
 },
 {
 "id": "L_3axayor",
 "r": 77,
-"o": 206,
+"o": 214,
 "ar": "خَيْرْ",
 "tr": "hayr",
 "m": "hayır, iyilik; daha hayırlı",
@@ -1724,12 +2090,17 @@
 "hayrun",
 "hayran",
 "bihayrin"
+],
+"fm": [
+"hayır; daha hayırlı",
+"bir hayır, iyilik",
+"bir hayırla"
 ]
 },
 {
 "id": "L_3asabiyl",
 "r": 78,
-"o": 216,
+"o": 218,
 "ar": "سَبِيلْ",
 "tr": "sebîl",
 "m": "yol",
@@ -1746,12 +2117,17 @@
 "sebîli",
 "sebîlen",
 "es-sebîli"
+],
+"fm": [
+"yolu(nda) (…’ın)",
+"bir yol",
+"yol(dan)"
 ]
 },
 {
 "id": "V_3adEw_3aI",
 "r": 79,
-"o": 210,
+"o": 217,
 "ar": "دَعَا",
 "tr": "de’â",
 "m": "çağırmak, dua etmek",
@@ -1768,12 +2144,17 @@
 "yed’ûne",
 "ted’ûne",
 "ud’û"
+],
+"fm": [
+"çağırırlar, yalvarırlar",
+"çağırırsınız, yalvarırsınız",
+"çağırın!, dua edin!"
 ]
 },
 {
 "id": "V_3awqy_3aVIII",
 "r": 80,
-"o": 209,
+"o": 227,
 "ar": "اِتَّقَى",
 "tr": "ittekâ",
 "m": "sakınmak, takva sahibi olmak",
@@ -1790,12 +2171,18 @@
 "ittekû",
 "tettekûne",
 "yettekûne"
-]
+],
+"fm": [
+"sakının!",
+"sakınırsınız",
+"sakınırlar"
+],
+"b": 357
 },
 {
 "id": "L_3a_3eamor",
 "r": 81,
-"o": 211,
+"o": 219,
 "ar": "أَمْرْ",
 "tr": "emr",
 "m": "emir, iş",
@@ -1812,12 +2199,17 @@
 "emran",
 "el-emri",
 "emru"
+],
+"fm": [
+"bir iş",
+"iş(in), emir",
+"emri (…’ın)"
 ]
 },
 {
 "id": "L_3amaE",
 "r": 82,
-"o": 215,
+"o": 220,
 "ar": "مَعَ",
 "tr": "me’a",
 "m": "ile, beraber",
@@ -1834,12 +2226,17 @@
 "me’a",
 "me’ahû",
 "me’aküm"
+],
+"fm": [
+"ile, beraber",
+"onunla beraber",
+"sizinle beraber"
 ]
 },
 {
 "id": "L_3aEaliym",
 "r": 83,
-"o": 212,
+"o": 223,
 "ar": "عَلِيمْ",
 "tr": "alîm",
 "m": "her şeyi bilen",
@@ -1856,12 +2253,17 @@
 "alîmün",
 "el-alîmü",
 "alîmen"
+],
+"fm": [
+"her şeyi bilen(dir)",
+"her şeyi bilen",
+"her şeyi bilen"
 ]
 },
 {
 "id": "L_3alam_7eaA",
 "r": 84,
-"o": 222,
+"o": 231,
 "ar": "لَمَّا",
 "tr": "lemmâ",
 "m": "-ınca, -dığı zaman",
@@ -1874,12 +2276,15 @@
 ],
 "fo": [
 "lemmâ"
+],
+"fm": [
+"-ınca, … zaman"
 ]
 },
 {
 "id": "S_3a3D",
 "r": 85,
-"o": 182,
+"o": 190,
 "ar": "ـهُمَا",
 "tr": "-hümâ",
 "m": "o ikisini, o ikisinin",
@@ -1897,12 +2302,17 @@
 "aleyhimâ",
 "lehümâ"
 ],
+"fm": [
+"ikisinin arasında",
+"ikisinin üzerine",
+"ikisi için, ikisine"
+],
 "nz": 12
 },
 {
 "id": "L_3abaEoD",
 "r": 86,
-"o": 223,
+"o": 224,
 "ar": "بَعْضْ",
 "tr": "ba’d",
 "m": "bazı, bir kısım",
@@ -1919,12 +2329,17 @@
 "ba’dın",
 "ba’duhüm",
 "biba’dın"
+],
+"fm": [
+"bir kısım, (diğer) bir kısmı",
+"bir kısmı, bazıları",
+"bir kısmıyla, diğeriyle"
 ]
 },
 {
 "id": "L_3akaAfir",
 "r": 87,
-"o": 32,
+"o": 35,
 "ar": "كَافِرْ",
 "tr": "kâfir",
 "m": "kâfir, inkârcı",
@@ -1942,12 +2357,17 @@
 "lil-kâfirîne",
 "el-kâfirûne"
 ],
+"fm": [
+"kâfirler(i), kâfirlere",
+"kâfirler için, kâfirlere",
+"kâfirler"
+],
 "nz": 1
 },
 {
 "id": "L_3agayor",
 "r": 88,
-"o": 26,
+"o": 29,
 "ar": "غَيْرْ",
 "tr": "ğayr",
 "m": "başka, -den başka; -siz",
@@ -1965,12 +2385,17 @@
 "ğayra",
 "ğayruhû"
 ],
+"fm": [
+"-sız, olmaksızın",
+"başka; -den başkası",
+"O’ndan başkası"
+],
 "nz": 0
 },
 {
 "id": "L_3a_3cila_60h",
 "r": 89,
-"o": 70,
+"o": 77,
 "ar": "إِلٰهْ",
 "tr": "ilâh",
 "m": "ilah, tanrı",
@@ -1988,12 +2413,17 @@
 "ilâhen",
 "âliheten"
 ],
+"fm": [
+"ilah (lâ ilâhe: hiçbir ilah yok)",
+"bir ilah",
+"ilahlar"
+],
 "nz": 5
 },
 {
 "id": "L_3ajan_7eap",
 "r": 90,
-"o": 218,
+"o": 232,
 "ar": "جَنَّة",
 "tr": "cennet",
 "m": "cennet, bahçe",
@@ -2010,12 +2440,17 @@
 "cennâtin",
 "el-cenneti",
 "cennetün"
+],
+"fm": [
+"cennetler, bahçeler",
+"cennet(in)",
+"bir cennet, bahçe"
 ]
 },
 {
 "id": "L_3anaAr",
 "r": 91,
-"o": 102,
+"o": 109,
 "ar": "نَارْ",
 "tr": "nâr",
 "m": "ateş, cehennem ateşi",
@@ -2033,12 +2468,17 @@
 "nâran",
 "nârin"
 ],
+"fm": [
+"ateş(in)",
+"bir ateş(e)",
+"ateş(ten)"
+],
 "nz": 8
 },
 {
 "id": "V_3ak_2ab_3aII",
 "r": 92,
-"o": 125,
+"o": 132,
 "ar": "كَذَّبَ",
 "tr": "kezzebe",
 "m": "yalanlamak",
@@ -2056,12 +2496,18 @@
 "kezzebe",
 "kezzebet"
 ],
-"nz": 10
+"fm": [
+"yalanladılar",
+"yalanladı",
+"yalanladı (dişil)"
+],
+"nz": 10,
+"b": 353
 },
 {
 "id": "L_3aduwn",
 "r": 93,
-"o": 217,
+"o": 225,
 "ar": "دُونَ",
 "tr": "dûne",
 "m": "başka, -den başka; beri",
@@ -2076,12 +2522,16 @@
 "fo": [
 "dûni",
 "dûnihî"
+],
+"fm": [
+"başka(sı) (min dûni: -den başka)",
+"O’ndan başka"
 ]
 },
 {
 "id": "V_3ahdy_3aI",
 "r": 94,
-"o": 18,
+"o": 20,
 "ar": "هَدَى",
 "tr": "hedâ",
 "m": "doğru yola iletmek",
@@ -2099,12 +2549,17 @@
 "yehdi",
 "hedânâ"
 ],
+"fm": [
+"doğru yola iletir",
+"doğru yola iletir(se) (kısalmış)",
+"bizi doğru yola iletti"
+],
 "nz": 0
 },
 {
 "id": "L_3a_7bbon",
 "r": 95,
-"o": 226,
+"o": 235,
 "ar": "اِبْنْ",
 "tr": "ibn",
 "m": "oğul; (çoğul) oğullar",
@@ -2121,12 +2576,17 @@
 "benî",
 "yâ benî",
 "ibnü"
+],
+"fm": [
+"oğulları (…’nın)",
+"ey …oğulları!",
+"oğlu (…’ın)"
 ]
 },
 {
 "id": "L_3aHat_7eaY_60",
 "r": 96,
-"o": 227,
+"o": 236,
 "ar": "حَتَّى",
 "tr": "hattâ",
 "m": "-e kadar, ta ki",
@@ -2139,12 +2599,15 @@
 ],
 "fo": [
 "hattâ"
+],
+"fm": [
+"-e kadar, ta ki"
 ]
 },
 {
 "id": "L_3a_3eam",
 "r": 97,
-"o": 219,
+"o": 228,
 "ar": "أَمْ",
 "tr": "em",
 "m": "yoksa, veya (soruda)",
@@ -2161,12 +2624,17 @@
 "em",
 "emmen",
 "emmâ"
+],
+"fm": [
+"yoksa",
+"yoksa kim?",
+"… ise, … e gelince"
 ]
 },
 {
 "id": "V_3arwd_3aIV",
 "r": 98,
-"o": 220,
+"o": 229,
 "ar": "أَرَادَ",
 "tr": "erâde",
 "m": "istemek, irade etmek",
@@ -2183,12 +2651,18 @@
 "yürîdü",
 "erâde",
 "yürîdûne"
-]
+],
+"fm": [
+"ister",
+"istedi",
+"isterler"
+],
+"b": 355
 },
 {
 "id": "L_3aSa_60liH",
 "r": 99,
-"o": 221,
+"o": 230,
 "ar": "صَالِحْ",
 "tr": "sâlih",
 "m": "iyi, salih; (çoğul) salih ameller",
@@ -2205,12 +2679,17 @@
 "es-sâlihâti",
 "sâlihan",
 "es-sâlihîne"
+],
+"fm": [
+"salih amelleri, iyi işleri",
+"salih, iyi (bir iş)",
+"salihler(den)"
 ]
 },
 {
 "id": "L_3amuwsaY_60",
 "r": 100,
-"o": 224,
+"o": 233,
 "ar": "مُوسَى",
 "tr": "Mûsâ",
 "m": "Hz. Mûsâ",
@@ -2225,12 +2704,16 @@
 "fo": [
 "mûsâ",
 "yâ mûsâ"
+],
+"fm": [
+"Mûsâ",
+"ey Mûsâ!"
 ]
 },
 {
 "id": "V_3atbE_3aVIII",
 "r": 101,
-"o": 225,
+"o": 234,
 "ar": "اِتَّبَعَ",
 "tr": "ittebe’a",
 "m": "uymak, tabi olmak",
@@ -2247,12 +2730,18 @@
 "ittebe’a",
 "yettebi’ûne",
 "tettebi’û"
-]
+],
+"fm": [
+"uydu",
+"uyarlar",
+"(lâ ile) uymayın"
+],
+"b": 357
 },
 {
 "id": "L_3aqalob",
 "r": 102,
-"o": 233,
+"o": 242,
 "ar": "قَلْبْ",
 "tr": "kalb",
 "m": "kalp, gönül",
@@ -2269,12 +2758,17 @@
 "kulûbihim",
 "kulûbi",
 "kulûbiküm"
+],
+"fm": [
+"kalpleri(nde)",
+"kalpleri (…’ın)",
+"kalpleriniz(de)"
 ]
 },
 {
 "id": "L_3ala_60kin",
 "r": 103,
-"o": 234,
+"o": 243,
 "ar": "لٰكِنْ",
 "tr": "lâkin",
 "m": "fakat, ama",
@@ -2287,12 +2781,15 @@
 ],
 "fo": [
 "lâkini"
+],
+"fm": [
+"fakat, ama"
 ]
 },
 {
 "id": "L_3aEabod",
 "r": 104,
-"o": 230,
+"o": 239,
 "ar": "عَبْدْ",
 "tr": "abd",
 "m": "kul",
@@ -2309,12 +2806,17 @@
 "ibâdihî",
 "ibâdinâ",
 "ibâdî"
+],
+"fm": [
+"O’nun kulları(ndan)",
+"kullarımız(dan)",
+"kullarım"
 ]
 },
 {
 "id": "V_3arsl_3aIV",
 "r": 105,
-"o": 116,
+"o": 123,
 "ar": "أَرْسَلَ",
 "tr": "ersele",
 "m": "göndermek",
@@ -2332,12 +2834,18 @@
 "erselnâke",
 "ersele"
 ],
-"nz": 9
+"fm": [
+"gönderdik",
+"seni gönderdik",
+"gönderdi"
+],
+"nz": 9,
+"b": 355
 },
 {
 "id": "L_3aZaAlim",
 "r": 106,
-"o": 228,
+"o": 237,
 "ar": "ظَالِمْ",
 "tr": "zâlim",
 "m": "zalim, haksızlık eden",
@@ -2354,12 +2862,17 @@
 "ez-zâlimîne",
 "ez-zâlimûne",
 "liz-zâlimîne"
+],
+"fm": [
+"zalimler(i), zalimlere",
+"zalimler",
+"zalimler için, zalimlere"
 ]
 },
 {
 "id": "V_3aAx_2a_3aI",
 "r": 107,
-"o": 161,
+"o": 169,
 "ar": "أَخَذَ",
 "tr": "ehaze",
 "m": "almak, tutmak, yakalamak",
@@ -2377,12 +2890,17 @@
 "ehaze",
 "fe’ehazethümü"
 ],
+"fm": [
+"aldık, yakaladık",
+"aldı",
+"böylece onları yakaladı"
+],
 "nz": 12
 },
 {
 "id": "L_3abal",
 "r": 108,
-"o": 229,
+"o": 238,
 "ar": "بَلْ",
 "tr": "bel",
 "m": "hayır, bilakis, aksine",
@@ -2395,12 +2913,15 @@
 ],
 "fo": [
 "bel"
+],
+"fm": [
+"hayır, bilakis"
 ]
 },
 {
 "id": "L_3a_3eahol",
 "r": 109,
-"o": 238,
+"o": 247,
 "ar": "أَهْلْ",
 "tr": "ehl",
 "m": "halk, aile; sahip, ehil",
@@ -2417,12 +2938,17 @@
 "ehli",
 "yâ ehle",
 "ehlihî"
+],
+"fm": [
+"ehli, halkı (…’ın)",
+"ey … ehli!",
+"ailesi(ne), halkı"
 ]
 },
 {
 "id": "V_3aAx_2a_3aVIII",
 "r": 110,
-"o": 231,
+"o": 240,
 "ar": "اِتَّخَذَ",
 "tr": "ittehaze",
 "m": "edinmek",
@@ -2439,12 +2965,18 @@
 "ittehazû",
 "ittehaze",
 "tettehizû"
-]
+],
+"fm": [
+"edindiler",
+"edindi",
+"edinmeniz; (lâ ile) edinmeyin"
+],
+"b": 357
 },
 {
 "id": "L_3alaEal_7e",
 "r": 111,
-"o": 240,
+"o": 249,
 "ar": "لَعَلَّ",
 "tr": "le’alle",
 "m": "umulur ki, belki",
@@ -2461,12 +2993,17 @@
 "le’alleküm",
 "le’allehüm",
 "le’alle"
+],
+"fm": [
+"umulur ki siz …",
+"umulur ki onlar …",
+"umulur ki, belki"
 ]
 },
 {
 "id": "R_3a2MP",
 "r": 112,
-"o": 34,
+"o": 39,
 "ar": "أَنْتُمْ",
 "tr": "entüm",
 "m": "siz",
@@ -2480,12 +3017,15 @@
 "fo": [
 "entüm"
 ],
+"fm": [
+"siz"
+],
 "nz": 1
 },
 {
 "id": "V_3aEbd_3aI",
 "r": 113,
-"o": 15,
+"o": 16,
 "ar": "عَبَدَ",
 "tr": "abede",
 "m": "ibadet etmek, kulluk etmek",
@@ -2503,12 +3043,17 @@
 "u’büdû",
 "ya’büdü"
 ],
+"fm": [
+"ibadet edersiniz",
+"ibadet edin!",
+"ibadet eder"
+],
 "nz": 0
 },
 {
 "id": "L_3aEaZiym",
 "r": 114,
-"o": 184,
+"o": 192,
 "ar": "عَظِيمْ",
 "tr": "azîm",
 "m": "büyük, yüce",
@@ -2526,12 +3071,17 @@
 "azîmen",
 "el-azîmü"
 ],
+"fm": [
+"büyük(tür)",
+"büyük",
+"pek büyük olan"
+],
 "nz": 12
 },
 {
 "id": "L_3ayad",
 "r": 115,
-"o": 142,
+"o": 150,
 "ar": "يَدْ",
 "tr": "yed",
 "m": "el; kudret",
@@ -2549,12 +3099,17 @@
 "yedeyhi",
 "yedey"
 ],
+"fm": [
+"elleri",
+"iki eli; (beyne yedeyhi) önündeki",
+"iki eli; (beyne yedey) önünde"
+],
 "nz": 11
 },
 {
 "id": "L_3am_7eubiyn",
 "r": 116,
-"o": 232,
+"o": 241,
 "ar": "مُبِينْ",
 "tr": "mübîn",
 "m": "apaçık, açıklayan",
@@ -2571,12 +3126,17 @@
 "mübînün",
 "el-mübînü",
 "mübînen"
+],
+"fm": [
+"apaçık",
+"apaçık olan",
+"apaçık"
 ]
 },
 {
 "id": "P_3asa",
 "r": 117,
-"o": 148,
+"o": 156,
 "ar": "سَ",
 "tr": "se",
 "m": "-ecek, -acak (yakın gelecek)",
@@ -2593,6 +3153,11 @@
 "seyekûlü",
 "seyekûlûne",
 "setecidünî"
+],
+"fm": [
+"diyecek",
+"diyecekler",
+"beni bulacaksın"
 ],
 "nz": 11
 },
@@ -2617,12 +3182,17 @@
 "er-rahîmü",
 "rahîmen"
 ],
+"fm": [
+"çok merhametli(dir)",
+"çok merhametli olan",
+"çok merhametli"
+],
 "nz": 0
 },
 {
 "id": "L_3a_27aAxirap",
 "r": 119,
-"o": 99,
+"o": 106,
 "ar": "آخِرَة",
 "tr": "âhiret",
 "m": "ahiret",
@@ -2638,12 +3208,16 @@
 "el-âhireti",
 "bil-âhireti"
 ],
+"fm": [
+"ahiret(te)",
+"ahirete (iman)"
+],
 "nz": 8
 },
 {
 "id": "L_3ad_7eunoyaA",
 "r": 120,
-"o": 97,
+"o": 104,
 "ar": "دُنْيَا",
 "tr": "dünyâ",
 "m": "dünya; en yakın",
@@ -2657,12 +3231,15 @@
 "fo": [
 "ed-dünyâ"
 ],
+"fm": [
+"dünya"
+],
 "nz": 8
 },
 {
 "id": "L_3araHomap",
 "r": 121,
-"o": 236,
+"o": 245,
 "ar": "رَحْمَة",
 "tr": "rahmet",
 "m": "rahmet, merhamet",
@@ -2679,12 +3256,17 @@
 "rahmeten",
 "rahmetihî",
 "birahmetin"
+],
+"fm": [
+"bir rahmet",
+"O’nun rahmeti(nden)",
+"bir rahmetle"
 ]
 },
 {
 "id": "L_3a_2auw",
 "r": 122,
-"o": 150,
+"o": 158,
 "ar": "ذُو",
 "tr": "zû",
 "m": "sahibi, -li",
@@ -2702,12 +3284,17 @@
 "zî",
 "bizâti"
 ],
+"fm": [
+"sahibi",
+"sahibi(ne)",
+"(bizâtis-sudûr) göğüslerin içindekini"
+],
 "nz": 11
 },
 {
 "id": "V_3aZlm_3aI",
 "r": 123,
-"o": 235,
+"o": 244,
 "ar": "ظَلَمَ",
 "tr": "zaleme",
 "m": "zulmetmek, haksızlık etmek",
@@ -2724,12 +3311,17 @@
 "zalemû",
 "yuzlemûne",
 "zaleme"
+],
+"fm": [
+"zulmettiler",
+"haksızlığa uğratılırlar (lâ ile: uğratılmazlar)",
+"zulmetti"
 ]
 },
 {
 "id": "L_3alan",
 "r": 124,
-"o": 244,
+"o": 253,
 "ar": "لَنْ",
 "tr": "len",
 "m": "asla …-meyecek",
@@ -2742,12 +3334,15 @@
 ],
 "fo": [
 "len"
+],
+"fm": [
+"asla … -meyecek"
 ]
 },
 {
 "id": "V_3awjd_3aI",
 "r": 125,
-"o": 243,
+"o": 252,
 "ar": "وَجَدَ",
 "tr": "vecede",
 "m": "bulmak",
@@ -2764,12 +3359,17 @@
 "tecide",
 "yecidûne",
 "vecednâ"
+],
+"fm": [
+"bulursun (len ile: asla bulamazsın)",
+"bulurlar",
+"bulduk"
 ]
 },
 {
 "id": "L_3aEilom",
 "r": 126,
-"o": 176,
+"o": 184,
 "ar": "عِلْمْ",
 "tr": "ilm",
 "m": "ilim, bilgi",
@@ -2787,12 +3387,17 @@
 "el-ilmi",
 "ilmen"
 ],
+"fm": [
+"bir bilgi (biğayri ilmin: bilmeden)",
+"ilim, bilgi",
+"ilim bakımından"
+],
 "nz": 12
 },
 {
 "id": "V_3asAl_3aI",
 "r": 127,
-"o": 237,
+"o": 246,
 "ar": "سَأَلَ",
 "tr": "seele",
 "m": "sormak; istemek",
@@ -2809,12 +3414,17 @@
 "es’elüküm",
 "yes’elûneke",
 "seeltehüm"
+],
+"fm": [
+"sizden isterim (lâ ile: istemem)",
+"sana sorarlar",
+"onlara sordun (le’in ile: sorsan)"
 ]
 },
 {
 "id": "L_3a_3eajor",
 "r": 128,
-"o": 239,
+"o": 248,
 "ar": "أَجْرْ",
 "tr": "ecr",
 "m": "ecir, mükâfat, ücret",
@@ -2831,12 +3441,17 @@
 "ecran",
 "ecrun",
 "ecriye"
+],
+"fm": [
+"bir ücret, mükâfat",
+"bir mükâfat",
+"ücretim, mükâfatım"
 ]
 },
 {
 "id": "L_3aEaziyz",
 "r": 129,
-"o": 242,
+"o": 251,
 "ar": "عَزِيزْ",
 "tr": "azîz",
 "m": "üstün, güçlü, yenilmez",
@@ -2853,12 +3468,17 @@
 "el-azîzü",
 "azîzün",
 "azîzen"
+],
+"fm": [
+"üstün, güçlü olan",
+"üstün, güçlü(dür)",
+"üstün, güçlü"
 ]
 },
 {
 "id": "L_3a_3eabaA_5e",
 "r": 130,
-"o": 143,
+"o": 151,
 "ar": "أَبْ",
 "tr": "eb",
 "m": "baba; (çoğul) atalar",
@@ -2876,12 +3496,17 @@
 "yâ ebeti",
 "âbâenâ"
 ],
+"fm": [
+"babasına",
+"babacığım!",
+"atalarımızı"
+],
 "nz": 11
 },
 {
 "id": "L_3aHakiym",
 "r": 131,
-"o": 241,
+"o": 250,
 "ar": "حَكِيمْ",
 "tr": "hakîm",
 "m": "hikmet sahibi",
@@ -2898,12 +3523,17 @@
 "hakîmün",
 "el-hakîmü",
 "hakîmen"
+],
+"fm": [
+"hikmet sahibi(dir)",
+"hikmet sahibi olan",
+"hikmet sahibi"
 ]
 },
 {
 "id": "V_3axrj_3aIV",
 "r": 132,
-"o": 250,
+"o": 259,
 "ar": "أَخْرَجَ",
 "tr": "ahrace",
 "m": "çıkarmak",
@@ -2920,12 +3550,18 @@
 "fe’ahracnâ",
 "ahrace",
 "yuhricü"
-]
+],
+"fm": [
+"böylece çıkardık",
+"çıkardı",
+"çıkarır"
+],
+"b": 355
 },
 {
 "id": "V_3aAkl_3aI",
 "r": 133,
-"o": 251,
+"o": 260,
 "ar": "أَكَلَ",
 "tr": "ekele",
 "m": "yemek",
@@ -2942,12 +3578,17 @@
 "külû",
 "te’külûne",
 "ye’külûne"
+],
+"fm": [
+"yiyin!",
+"yersiniz",
+"yerler"
 ]
 },
 {
 "id": "L_3ahal",
 "r": 134,
-"o": 252,
+"o": 261,
 "ar": "هَلْ",
 "tr": "hel",
 "m": "…mı? (soru)",
@@ -2960,6 +3601,9 @@
 ],
 "fo": [
 "hel"
+],
+"fm": [
+"…mı?"
 ]
 },
 {
@@ -2983,12 +3627,17 @@
 "dînehüm",
 "dîniküm"
 ],
+"fm": [
+"din; hesap (günü)",
+"dinlerini",
+"dininiz"
+],
 "nz": 0
 },
 {
 "id": "L_3aqawol",
 "r": 136,
-"o": 246,
+"o": 255,
 "ar": "قَوْلْ",
 "tr": "kavl",
 "m": "söz",
@@ -3005,12 +3654,17 @@
 "kavlen",
 "el-kavlü",
 "kavle"
+],
+"fm": [
+"bir söz",
+"söz",
+"sözü (…’ın)"
 ]
 },
 {
 "id": "L_3agafuwr",
 "r": 137,
-"o": 245,
+"o": 254,
 "ar": "غَفُورْ",
 "tr": "ğafûr",
 "m": "çok bağışlayan",
@@ -3027,12 +3681,17 @@
 "ğafûrun",
 "ğafûran",
 "el-ğafûru"
+],
+"fm": [
+"çok bağışlayan(dır)",
+"çok bağışlayan",
+"çok bağışlayan olan"
 ]
 },
 {
 "id": "V_3alys_3aI",
 "r": 138,
-"o": 247,
+"o": 256,
 "ar": "لَيْسَ",
 "tr": "leyse",
 "m": "değildir, yoktur",
@@ -3047,12 +3706,16 @@
 "fo": [
 "leyse",
 "eleyse"
+],
+"fm": [
+"değildir, yoktur",
+"değil midir?"
 ]
 },
 {
 "id": "L_3a_24ayoTa_60n",
 "r": 139,
-"o": 256,
+"o": 265,
 "ar": "شَيْطَانْ",
 "tr": "şeytân",
 "m": "şeytan",
@@ -3069,12 +3732,17 @@
 "eş-şeytânü",
 "eş-şeyâtîne",
 "şeytânin"
+],
+"fm": [
+"şeytan",
+"şeytanlar(ı)",
+"bir şeytan(dan)"
 ]
 },
 {
 "id": "L_3amalak",
 "r": 140,
-"o": 248,
+"o": 257,
 "ar": "مَلَكْ",
 "tr": "melek",
 "m": "melek",
@@ -3091,12 +3759,17 @@
 "el-melâiketü",
 "lil-melâiketi",
 "melekün"
+],
+"fm": [
+"melekler",
+"meleklere",
+"bir melek"
 ]
 },
 {
 "id": "L_3amaval",
 "r": 141,
-"o": 249,
+"o": 258,
 "ar": "مَثَلْ",
 "tr": "mesel",
 "m": "misal, örnek, benzetme",
@@ -3113,12 +3786,17 @@
 "meselen",
 "kemeseli",
 "meselü"
+],
+"fm": [
+"bir misal, örnek",
+"… misali gibi",
+"misali, durumu (…’ın)"
 ]
 },
 {
 "id": "V_3afEl_3aI",
 "r": 142,
-"o": 110,
+"o": 117,
 "ar": "فَعَلَ",
 "tr": "fe’ale",
 "m": "yapmak",
@@ -3136,12 +3814,17 @@
 "tef’alû",
 "yef’alü"
 ],
+"fm": [
+"yaparlar",
+"yapmanız; (lem ile) yapmazsanız",
+"yapar"
+],
 "nz": 9
 },
 {
 "id": "V_3anZr_3aI",
 "r": 143,
-"o": 259,
+"o": 268,
 "ar": "نَظَرَ",
 "tr": "nazara",
 "m": "bakmak; beklemek",
@@ -3158,12 +3841,17 @@
 "yenzurûne",
 "unzur",
 "feyenzurû"
+],
+"fm": [
+"bakarlar; beklerler",
+"bak!",
+"da baksınlar (… ki görsünler)"
 ]
 },
 {
 "id": "L_3awaliY_7e",
 "r": 144,
-"o": 253,
+"o": 262,
 "ar": "وَلِيّ",
 "tr": "velî",
 "m": "dost, koruyucu",
@@ -3180,12 +3868,17 @@
 "evliyâe",
 "veliyyen",
 "veliyyin"
+],
+"fm": [
+"dostlar, veliler",
+"bir dost, koruyucu",
+"bir dost(tan)"
 ]
 },
 {
 "id": "L_3amaAl",
 "r": 145,
-"o": 146,
+"o": 154,
 "ar": "مَالْ",
 "tr": "mâl",
 "m": "mal, servet",
@@ -3203,12 +3896,17 @@
 "bi’emvâlihim",
 "mâlen"
 ],
+"fm": [
+"mallarını",
+"mallarıyla",
+"mal, servet"
+],
 "nz": 11
 },
 {
 "id": "L_3ahudFY",
 "r": 146,
-"o": 254,
+"o": 263,
 "ar": "هُدًى",
 "tr": "hüden",
 "m": "hidayet, doğru yol, rehber",
@@ -3225,12 +3923,17 @@
 "hüden",
 "el-hüdâ",
 "bil-hüdâ"
+],
+"fm": [
+"bir hidayet, yol gösterici",
+"hidayet, doğru yol",
+"hidayetle"
 ]
 },
 {
 "id": "V_3a_2akr_3aI",
 "r": 147,
-"o": 262,
+"o": 271,
 "ar": "ذَكَرَ",
 "tr": "zekera",
 "m": "anmak, hatırlamak",
@@ -3247,12 +3950,17 @@
 "vezkür",
 "uzkürû",
 "zükire"
+],
+"fm": [
+"ve an!",
+"anın!",
+"anıldı"
 ]
 },
 {
 "id": "V_3aqtl_3aI",
 "r": 148,
-"o": 263,
+"o": 272,
 "ar": "قَتَلَ",
 "tr": "katele",
 "m": "öldürmek",
@@ -3269,12 +3977,17 @@
 "kutile",
 "ve yaktülûne",
 "taktülûne"
+],
+"fm": [
+"öldürüldü",
+"ve öldürürler",
+"öldürürsünüz"
 ]
 },
 {
 "id": "L_3afaDol",
 "r": 149,
-"o": 255,
+"o": 264,
 "ar": "فَضْلْ",
 "tr": "fadl",
 "m": "lütuf, ihsan",
@@ -3291,12 +4004,17 @@
 "fadlihî",
 "fadlü",
 "fadlen"
+],
+"fm": [
+"O’nun lütfu(ndan)",
+"lütfu (…’ın)",
+"bir lütuf"
 ]
 },
 {
 "id": "L_3alayol",
 "r": 150,
-"o": 265,
+"o": 274,
 "ar": "لَيْلْ",
 "tr": "leyl",
 "m": "gece",
@@ -3313,12 +4031,17 @@
 "el-leyli",
 "bil-leyli",
 "leylen"
+],
+"fm": [
+"gece(nin)",
+"geceleyin",
+"bir gece, geceleyin"
 ]
 },
 {
 "id": "L_3aSalaw_60p",
 "r": 151,
-"o": 136,
+"o": 143,
 "ar": "صَلَاة",
 "tr": "salât",
 "m": "namaz; dua",
@@ -3336,12 +4059,17 @@
 "salâtihim",
 "bis-salâti"
 ],
+"fm": [
+"namazı",
+"namazları(ndan)",
+"namazla"
+],
 "nz": 10
 },
 {
 "id": "L_3akayof",
 "r": 152,
-"o": 109,
+"o": 116,
 "ar": "كَيْفَ",
 "tr": "keyfe",
 "m": "nasıl",
@@ -3355,12 +4083,15 @@
 "fo": [
 "keyfe"
 ],
+"fm": [
+"nasıl"
+],
 "nz": 9
 },
 {
 "id": "L_3a_3eaw_7eal",
 "r": 153,
-"o": 257,
+"o": 266,
 "ar": "أَوَّلْ",
 "tr": "evvel",
 "m": "ilk, önceki",
@@ -3377,12 +4108,17 @@
 "el-evvelîne",
 "evvele",
 "el-ûlâ"
+],
+"fm": [
+"öncekiler(in)",
+"ilk(i)",
+"ilk, birinci (dişil)"
 ]
 },
 {
 "id": "V_3axwf_3aI",
 "r": 154,
-"o": 258,
+"o": 267,
 "ar": "خَافَ",
 "tr": "hâfe",
 "m": "korkmak",
@@ -3399,12 +4135,17 @@
 "ehâfü",
 "tehaf",
 "yehâfûne"
+],
+"fm": [
+"korkarım",
+"(lâ ile) korkma",
+"korkarlar"
 ]
 },
 {
 "id": "R_3a1P",
 "r": 155,
-"o": 268,
+"o": 277,
 "ar": "نَحْنُ",
 "tr": "nahnü",
 "m": "biz",
@@ -3417,12 +4158,15 @@
 ],
 "fo": [
 "nahnü"
+],
+"fm": [
+"biz"
 ]
 },
 {
 "id": "L_3a_3eakovar",
 "r": 156,
-"o": 260,
+"o": 269,
 "ar": "أَكْثَرْ",
 "tr": "ekser",
 "m": "çoğu, daha çok",
@@ -3437,12 +4181,16 @@
 "fo": [
 "eksera",
 "ekserahüm"
+],
+"fm": [
+"çoğu(nu)",
+"onların çoğu(nu)"
 ]
 },
 {
 "id": "V_3arjE_3aI",
 "r": 157,
-"o": 261,
+"o": 270,
 "ar": "رَجَعَ",
 "tr": "race’a",
 "m": "dönmek; döndürmek",
@@ -3459,12 +4207,17 @@
 "türce’ûne",
 "yerci’ûne",
 "türce’u"
+],
+"fm": [
+"döndürülürsünüz",
+"dönerler",
+"döndürülür"
 ]
 },
 {
 "id": "L_3a_3eaSoHa_60b",
 "r": 158,
-"o": 111,
+"o": 118,
 "ar": "أَصْحَابْ",
 "tr": "ashâb",
 "m": "arkadaşlar; ehli, halkı",
@@ -3478,12 +4231,15 @@
 "fo": [
 "ashâbü"
 ],
+"fm": [
+"ehli, arkadaşları (…’ın)"
+],
 "nz": 9
 },
 {
 "id": "V_3asmE_3aI",
 "r": 159,
-"o": 264,
+"o": 273,
 "ar": "سَمِعَ",
 "tr": "semi’a",
 "m": "işitmek, duymak",
@@ -3500,12 +4256,17 @@
 "yesme’ûne",
 "semi’nâ",
 "semi’û"
+],
+"fm": [
+"işitirler",
+"işittik",
+"işittiler"
 ]
 },
 {
 "id": "V_3aAmr_3aI",
 "r": 160,
-"o": 266,
+"o": 275,
 "ar": "أَمَرَ",
 "tr": "emera",
 "m": "emretmek",
@@ -3522,12 +4283,17 @@
 "emera",
 "ümirtü",
 "ye’müru"
+],
+"fm": [
+"emretti",
+"emrolundum",
+"emreder"
 ]
 },
 {
 "id": "L_3ajahan_7eam",
 "r": 161,
-"o": 273,
+"o": 282,
 "ar": "جَهَنَّمْ",
 "tr": "cehennem",
 "m": "cehennem",
@@ -3542,12 +4308,16 @@
 "fo": [
 "cehenneme",
 "licehenneme"
+],
+"fm": [
+"cehennem",
+"cehennem için"
 ]
 },
 {
 "id": "L_3azawoj",
 "r": 162,
-"o": 274,
+"o": 283,
 "ar": "زَوْجْ",
 "tr": "zevc",
 "m": "eş, çift",
@@ -3564,12 +4334,17 @@
 "ezvâcen",
 "zevcin",
 "zevceyni"
+],
+"fm": [
+"eşler, çiftler",
+"(her) çift(ten), tür(den)",
+"iki eş, çift"
 ]
 },
 {
 "id": "V_3adxl_3aI",
 "r": 163,
-"o": 91,
+"o": 98,
 "ar": "دَخَلَ",
 "tr": "dehale",
 "m": "girmek",
@@ -3587,12 +4362,17 @@
 "dehalû",
 "tedhulû"
 ],
+"fm": [
+"girin!",
+"girdiler",
+"girmeniz; (lâ ile) girmeyin"
+],
 "nz": 7
 },
 {
 "id": "L_3aHayaw_60p",
 "r": 164,
-"o": 275,
+"o": 284,
 "ar": "حَيَاة",
 "tr": "hayât",
 "m": "hayat, yaşam",
@@ -3609,12 +4389,17 @@
 "el-hayâti",
 "hayâtünâ",
 "bil-hayâti"
+],
+"fm": [
+"hayat(ın)",
+"hayatımız",
+"hayata, hayatla"
 ]
 },
 {
 "id": "L_3a_2aikor",
 "r": 165,
-"o": 267,
+"o": 276,
 "ar": "ذِكْرْ",
 "tr": "zikr",
 "m": "zikir, anma; öğüt",
@@ -3631,12 +4416,17 @@
 "zikran",
 "zikri",
 "ez-zikra"
+],
+"fm": [
+"bir zikir, öğüt",
+"anılması, anmak (…’ı)",
+"Zikri (Kur’an’ı), öğüdü"
 ]
 },
 {
 "id": "L_3an_7eabiY_7e",
 "r": 166,
-"o": 270,
+"o": 279,
 "ar": "نَبِيّ",
 "tr": "nebî",
 "m": "nebi, peygamber",
@@ -3653,12 +4443,17 @@
 "en-nebiyyü",
 "en-nebiyyîne",
 "nebiyyin"
+],
+"fm": [
+"Peygamber",
+"peygamberler(i)",
+"bir peygamber"
 ]
 },
 {
 "id": "L_3alawolaA_5e",
 "r": 167,
-"o": 269,
+"o": 278,
 "ar": "لَوْلَا",
 "tr": "levlâ",
 "m": "…olmasaydı; …meli değil miydi?",
@@ -3671,12 +4466,15 @@
 ],
 "fo": [
 "levlâ"
+],
+"fm": [
+"… olmasaydı; -meli değil miydi?"
 ]
 },
 {
 "id": "L_3amivol",
 "r": 168,
-"o": 272,
+"o": 281,
 "ar": "مِثْلْ",
 "tr": "misl",
 "m": "benzer, misli, gibi",
@@ -3693,12 +4491,17 @@
 "misle",
 "mislihî",
 "bimisli"
+],
+"fm": [
+"benzerini",
+"onun benzeri(nden)",
+"benzerini (getirmek)"
 ]
 },
 {
 "id": "L_3axa_60lid",
 "r": 169,
-"o": 271,
+"o": 280,
 "ar": "خَالِدْ",
 "tr": "hâlid",
 "m": "ebedi kalan",
@@ -3715,12 +4518,17 @@
 "hâlidîne",
 "hâlidûne",
 "hâliden"
+],
+"fm": [
+"ebedi kalmak üzere",
+"ebedi kalıcıdırlar",
+"ebedi kalmak üzere (tekil)"
 ]
 },
 {
 "id": "L_3afiroEawon",
 "r": 170,
-"o": 281,
+"o": 290,
 "ar": "فِرْعَوْنْ",
 "tr": "Fir’avn",
 "m": "Firavun",
@@ -3733,12 +4541,15 @@
 ],
 "fo": [
 "fir’avne"
+],
+"fm": [
+"Firavun"
 ]
 },
 {
 "id": "L_3a_3eaHad",
 "r": 171,
-"o": 40,
+"o": 45,
 "ar": "أَحَدْ",
 "tr": "ehad",
 "m": "bir, biri; (olumsuzda) hiç kimse",
@@ -3755,6 +4566,11 @@
 "ehaden",
 "ehadin",
 "ehadekümü"
+],
+"fm": [
+"birini, (hiç) kimseyi",
+"biri, (hiç)biri",
+"birinizi, birinize"
 ],
 "nz": 2
 },
@@ -3777,12 +4593,16 @@
 "el-âlemîne",
 "lil-âlemîne"
 ],
+"fm": [
+"âlemler(in)",
+"âlemler için, âlemlere"
+],
 "nz": 0
 },
 {
 "id": "V_3ajzy_3aI",
 "r": 173,
-"o": 276,
+"o": 285,
 "ar": "جَزَى",
 "tr": "cezâ",
 "m": "karşılık vermek",
@@ -3799,12 +4619,17 @@
 "neczî",
 "tüczevne",
 "liyecziye"
+],
+"fm": [
+"karşılık veririz",
+"karşılık görürsünüz",
+"karşılık vermesi için"
 ]
 },
 {
 "id": "L_3a_3ealiym",
 "r": 174,
-"o": 277,
+"o": 286,
 "ar": "أَلِيمْ",
 "tr": "elîm",
 "m": "acı, elem verici",
@@ -3821,12 +4646,17 @@
 "elîmün",
 "elîmen",
 "el-elîme"
+],
+"fm": [
+"acı (bir…), elem verici",
+"acı (bir…)",
+"acı olan"
 ]
 },
 {
 "id": "V_3awHy_3aIV",
 "r": 175,
-"o": 278,
+"o": 287,
 "ar": "أَوْحَى",
 "tr": "evhâ",
 "m": "vahyetmek",
@@ -3843,12 +4673,18 @@
 "evhaynâ",
 "yûhâ",
 "ûhiye"
-]
+],
+"fm": [
+"vahyettik",
+"vahyolunur",
+"vahyolundu"
+],
+"b": 355
 },
 {
 "id": "R_3a2MS",
 "r": 176,
-"o": 279,
+"o": 288,
 "ar": "أَنْتَ",
 "tr": "ente",
 "m": "sen",
@@ -3861,12 +4697,15 @@
 ],
 "fo": [
 "ente"
+],
+"fm": [
+"sen"
 ]
 },
 {
 "id": "L_3awajoh",
 "r": 177,
-"o": 286,
+"o": 295,
 "ar": "وَجْهْ",
 "tr": "vech",
 "m": "yüz; rıza",
@@ -3883,12 +4722,17 @@
 "vecheke",
 "vücûheküm",
 "vücûhün"
+],
+"fm": [
+"yüzünü",
+"yüzlerinizi",
+"yüzler"
 ]
 },
 {
 "id": "L_3aEamal",
 "r": 178,
-"o": 282,
+"o": 291,
 "ar": "عَمَلْ",
 "tr": "amel",
 "m": "amel, iş",
@@ -3905,12 +4749,17 @@
 "a’mâlehüm",
 "amelen",
 "a’mâlüküm"
+],
+"fm": [
+"amellerini, yaptıklarını",
+"bir amel, iş",
+"amelleriniz"
 ]
 },
 {
 "id": "V_3awEd_3aI",
 "r": 179,
-"o": 285,
+"o": 294,
 "ar": "وَعَدَ",
 "tr": "ve’ade",
 "m": "vaat etmek, söz vermek",
@@ -3927,12 +4776,17 @@
 "tû’adûne",
 "ve’ade",
 "yû’adûne"
+],
+"fm": [
+"size vaat edilir",
+"vaat etti",
+"onlara vaat edilir"
 ]
 },
 {
 "id": "V_3aTwE_3aIV",
 "r": 180,
-"o": 280,
+"o": 289,
 "ar": "أَطَاعَ",
 "tr": "etâ’a",
 "m": "itaat etmek",
@@ -3949,12 +4803,18 @@
 "etî’û",
 "ve etî’ûni",
 "ve eta’nâ"
-]
+],
+"fm": [
+"itaat edin!",
+"ve bana itaat edin!",
+"ve itaat ettik"
+],
+"b": 355
 },
 {
 "id": "L_3aqaliyl",
 "r": 181,
-"o": 287,
+"o": 296,
 "ar": "قَلِيلْ",
 "tr": "kalîl",
 "m": "az",
@@ -3969,12 +4829,16 @@
 "fo": [
 "kalîlen",
 "kalîlün"
+],
+"fm": [
+"az",
+"az(dır)"
 ]
 },
 {
 "id": "L_3aqiya_60map",
 "r": 182,
-"o": 291,
+"o": 300,
 "ar": "قِيَامَة",
 "tr": "kıyâmet",
 "m": "kıyamet",
@@ -3987,12 +4851,15 @@
 ],
 "fo": [
 "el-kıyâmeti"
+],
+"fm": [
+"kıyamet(in) (yevmel-kıyâmeti: kıyamet günü)"
 ]
 },
 {
 "id": "V_3a_24rk_3aIV",
 "r": 183,
-"o": 283,
+"o": 292,
 "ar": "أَشْرَكَ",
 "tr": "eşrake",
 "m": "ortak koşmak (şirk)",
@@ -4009,12 +4876,18 @@
 "yüşrikûne",
 "eşrakû",
 "tüşrikûne"
-]
+],
+"fm": [
+"ortak koşarlar",
+"ortak koştular",
+"ortak koşarsınız"
+],
+"b": 355
 },
 {
 "id": "L_3aquro_27aAn",
 "r": 184,
-"o": 284,
+"o": 293,
 "ar": "قُرْآنْ",
 "tr": "Kur’ân",
 "m": "Kur’an; okuma",
@@ -4029,12 +4902,16 @@
 "fo": [
 "el-kur’âne",
 "kur’ânen"
+],
+"fm": [
+"Kur’an’ı",
+"bir Kur’an (okunan kitap)"
 ]
 },
 {
 "id": "L_3ayawoma_7di_2a",
 "r": 185,
-"o": 294,
+"o": 303,
 "ar": "يَوْمَئِذٍ",
 "tr": "yevmeizin",
 "m": "o gün",
@@ -4047,12 +4924,15 @@
 ],
 "fo": [
 "yevmeizin"
+],
+"fm": [
+"o gün"
 ]
 },
 {
 "id": "L_3a_3cibora_60hiym",
 "r": 186,
-"o": 295,
+"o": 304,
 "ar": "إِبْرَاهِيمْ",
 "tr": "İbrâhîm",
 "m": "Hz. İbrâhîm",
@@ -4067,12 +4947,16 @@
 "fo": [
 "ibrâhîme",
 "yâ ibrâhîmü"
+],
+"fm": [
+"İbrâhîm",
+"ey İbrâhîm!"
 ]
 },
 {
 "id": "L_3a_3euxot",
 "r": 187,
-"o": 296,
+"o": 305,
 "ar": "أَخْ",
 "tr": "ah",
 "m": "kardeş",
@@ -4089,12 +4973,17 @@
 "ehîhi",
 "ehî",
 "ihvânihinne"
+],
+"fm": [
+"kardeşi(ne)",
+"kardeşim",
+"kardeşleri(nin) (kadınların)"
 ]
 },
 {
 "id": "R_3a1S",
 "r": 188,
-"o": 36,
+"o": 41,
 "ar": "أَنَا",
 "tr": "ene",
 "m": "ben",
@@ -4108,12 +4997,15 @@
 "fo": [
 "ene"
 ],
+"fm": [
+"ben"
+],
 "nz": 1
 },
 {
 "id": "V_3anfq_3aIV",
 "r": 189,
-"o": 288,
+"o": 297,
 "ar": "أَنْفَقَ",
 "tr": "enfaka",
 "m": "harcamak, infak etmek",
@@ -4130,12 +5022,18 @@
 "yünfikûne",
 "tünfikû",
 "enfakû"
-]
+],
+"fm": [
+"infak ederler, harcarlar",
+"infak etmeniz, harcamanız",
+"infak ettiler"
+],
+"b": 355
 },
 {
 "id": "V_3agfr_3aI",
 "r": 190,
-"o": 103,
+"o": 110,
 "ar": "غَفَرَ",
 "tr": "ğafera",
 "m": "bağışlamak",
@@ -4153,12 +5051,17 @@
 "iğfir",
 "liyağfire"
 ],
+"fm": [
+"bağışlar",
+"bağışla!",
+"bağışlaması için"
+],
 "nz": 8
 },
 {
 "id": "L_3abayot",
 "r": 191,
-"o": 61,
+"o": 68,
 "ar": "بَيْتْ",
 "tr": "beyt",
 "m": "ev",
@@ -4176,12 +5079,17 @@
 "el-beyti",
 "büyûti"
 ],
+"fm": [
+"evler",
+"Ev (Kâbe)",
+"evleri (…’ın)"
+],
 "nz": 4
 },
 {
 "id": "L_3ayamiyn",
 "r": 192,
-"o": 289,
+"o": 298,
 "ar": "يَمِينْ",
 "tr": "yemîn",
 "m": "sağ (el, yan); yemin",
@@ -4198,12 +5106,17 @@
 "el-yemîni",
 "eymânihim",
 "eymânüküm"
+],
+"fm": [
+"sağ (taraf)",
+"yeminleri; sağları",
+"yeminleriniz; sağ elleriniz"
 ]
 },
 {
 "id": "L_3a_3cinsa_60n",
 "r": 193,
-"o": 290,
+"o": 299,
 "ar": "إِنْسَانْ",
 "tr": "insân",
 "m": "insan",
@@ -4218,12 +5131,16 @@
 "fo": [
 "el-insânü",
 "lil-insâni"
+],
+"fm": [
+"insan",
+"insan için, insana"
 ]
 },
 {
 "id": "V_3aDll_3aIV",
 "r": 194,
-"o": 292,
+"o": 301,
 "ar": "أَضَلَّ",
 "tr": "edalle",
 "m": "saptırmak",
@@ -4240,12 +5157,18 @@
 "yudıllü",
 "yudlili",
 "edalle"
-]
+],
+"fm": [
+"saptırır",
+"saptırırsa (kısalmış)",
+"saptırdı"
+],
+"b": 355
 },
 {
 "id": "L_3a_3eum_7eap",
 "r": 195,
-"o": 301,
+"o": 310,
 "ar": "أُمَّة",
 "tr": "ümmet",
 "m": "ümmet, topluluk",
@@ -4260,12 +5183,16 @@
 "fo": [
 "ümmetin",
 "ümemin"
+],
+"fm": [
+"bir ümmet",
+"ümmetler"
 ]
 },
 {
 "id": "V_3aHbb_3aIV",
 "r": 196,
-"o": 293,
+"o": 302,
 "ar": "أَحَبَّ",
 "tr": "ehabbe",
 "m": "sevmek",
@@ -4282,12 +5209,18 @@
 "yuhibbü",
 "tuhibbûne",
 "yuhibbûne"
-]
+],
+"fm": [
+"sever",
+"seversiniz",
+"severler"
+],
+"b": 355
 },
 {
 "id": "L_3akaviyr",
 "r": 197,
-"o": 298,
+"o": 307,
 "ar": "كَثِيرْ",
 "tr": "kesîr",
 "m": "çok",
@@ -4302,12 +5235,16 @@
 "fo": [
 "kesîran",
 "kesîrin"
+],
+"fm": [
+"çok",
+"çok(tan)"
 ]
 },
 {
 "id": "V_3atwb_3aI",
 "r": 198,
-"o": 297,
+"o": 306,
 "ar": "تَابَ",
 "tr": "tâbe",
 "m": "tövbe etmek; tövbeyi kabul etmek",
@@ -4324,12 +5261,17 @@
 "tâbe",
 "tâbû",
 "yetûbü"
+],
+"fm": [
+"tövbe etti; tövbeyi kabul etti",
+"tövbe ettiler",
+"tövbeyi kabul eder; tövbe eder"
 ]
 },
 {
 "id": "V_3aSwb_3aIV",
 "r": 199,
-"o": 304,
+"o": 313,
 "ar": "أَصَابَ",
 "tr": "esâbe",
 "m": "isabet etmek, başına gelmek",
@@ -4346,12 +5288,18 @@
 "tusıbhüm",
 "esâbe",
 "esâbehüm"
-]
+],
+"fm": [
+"onlara isabet ederse, başlarına gelirse",
+"isabet etti, başa geldi",
+"başlarına geldi"
+],
+"b": 355
 },
 {
 "id": "L_3amaA_5e_27",
 "r": 200,
-"o": 306,
+"o": 315,
 "ar": "مَاءْ",
 "tr": "mâ’",
 "m": "su",
@@ -4368,12 +5316,17 @@
 "mâen",
 "el-mâe",
 "bimâin"
+],
+"fm": [
+"bir su",
+"suyu",
+"bir suyla"
 ]
 },
 {
 "id": "R_3a3FS",
 "r": 201,
-"o": 307,
+"o": 316,
 "ar": "هِيَ",
 "tr": "hiye",
 "m": "o (dişil)",
@@ -4386,12 +5339,15 @@
 ],
 "fo": [
 "hiye"
+],
+"fm": [
+"o (dişil)"
 ]
 },
 {
 "id": "V_3aksb_3aI",
 "r": 202,
-"o": 147,
+"o": 155,
 "ar": "كَسَبَ",
 "tr": "kesebe",
 "m": "kazanmak, elde etmek",
@@ -4409,12 +5365,17 @@
 "yeksibûne",
 "kesebû"
 ],
+"fm": [
+"kazandı (dişil)",
+"kazanırlar",
+"kazandılar"
+],
 "nz": 11
 },
 {
 "id": "V_3arzq_3aI",
 "r": 203,
-"o": 299,
+"o": 308,
 "ar": "رَزَقَ",
 "tr": "razaka",
 "m": "rızık vermek",
@@ -4431,12 +5392,17 @@
 "razaknâhüm",
 "razaknâküm",
 "razakakümü"
+],
+"fm": [
+"onlara rızık olarak verdik",
+"size rızık olarak verdik",
+"sizi rızıklandırdı"
 ]
 },
 {
 "id": "V_3atlw_3aI",
 "r": 204,
-"o": 300,
+"o": 309,
 "ar": "تَلَا",
 "tr": "telâ",
 "m": "okumak; ardından gelmek",
@@ -4453,12 +5419,17 @@
 "tütlâ",
 "yetlû",
 "yütlâ"
+],
+"fm": [
+"okunur",
+"okur",
+"okunur"
 ]
 },
 {
 "id": "L_3aSaAdiq",
 "r": 205,
-"o": 302,
+"o": 311,
 "ar": "صَادِقْ",
 "tr": "sâdık",
 "m": "doğru sözlü, doğru",
@@ -4475,12 +5446,17 @@
 "sâdıkîne",
 "es-sâdıkîne",
 "lesâdıkûne"
+],
+"fm": [
+"doğru sözlüler (iseniz)",
+"doğru sözlüler(i)",
+"elbette doğru söyleyenler(dir)"
 ]
 },
 {
 "id": "V_3anSr_3aI",
 "r": 206,
-"o": 303,
+"o": 312,
 "ar": "نَصَرَ",
 "tr": "nasara",
 "m": "yardım etmek, zafer vermek",
@@ -4497,12 +5473,17 @@
 "yunsarûne",
 "tunsarûne",
 "unsurnî"
+],
+"fm": [
+"yardım görürler",
+"yardım görürsünüz",
+"bana yardım et!"
 ]
 },
 {
 "id": "L_3anisaA_5e_27",
 "r": 207,
-"o": 312,
+"o": 321,
 "ar": "نِسَاءْ",
 "tr": "nisâ’",
 "m": "kadınlar",
@@ -4519,12 +5500,17 @@
 "en-nisâi",
 "nisâeküm",
 "nisâehüm"
+],
+"fm": [
+"kadınlar(dan)",
+"kadınlarınızı, eşlerinizi",
+"kadınlarını"
 ]
 },
 {
 "id": "V_3axrj_3aI",
 "r": 208,
-"o": 309,
+"o": 318,
 "ar": "خَرَجَ",
 "tr": "harace",
 "m": "çıkmak",
@@ -4541,12 +5527,17 @@
 "yahrucü",
 "yahrucû",
 "haracû"
+],
+"fm": [
+"çıkar",
+"çıkmaları (en/hattâ ile)",
+"çıktılar"
 ]
 },
 {
 "id": "V_3aqDy_3aI",
 "r": 209,
-"o": 305,
+"o": 314,
 "ar": "قَضَى",
 "tr": "kadâ",
 "m": "hükmetmek; bitirmek",
@@ -4563,12 +5554,17 @@
 "lekudıye",
 "kudıye",
 "yakdî"
+],
+"fm": [
+"elbette hükmolunurdu (iş bitirilirdi)",
+"hükmolundu, bitirildi",
+"hükmeder"
 ]
 },
 {
 "id": "L_3ana_2aiyr",
 "r": 210,
-"o": 308,
+"o": 317,
 "ar": "نَذِيرْ",
 "tr": "nezîr",
 "m": "uyarıcı",
@@ -4585,12 +5581,17 @@
 "nezîrun",
 "nezîran",
 "ve nüzüri"
+],
+"fm": [
+"bir uyarıcı",
+"bir uyarıcı (olarak)",
+"ve uyarılarım"
 ]
 },
 {
 "id": "S_3a2D",
 "r": 211,
-"o": 315,
+"o": 324,
 "ar": "ـكُمَا",
 "tr": "-kümâ",
 "m": "siz ikinizi, ikinizin",
@@ -4605,6 +5606,10 @@
 "fo": [
 "rabbikümâ",
 "lekümâ"
+],
+"fm": [
+"ikinizin Rabbi(nin)",
+"ikiniz için, ikinize"
 ]
 },
 {
@@ -4628,12 +5633,17 @@
 "lir-rahmâni",
 "bir-rahmâni"
 ],
+"fm": [
+"Rahmân (olan)",
+"Rahmân için, Rahmân’a",
+"Rahmân’a"
+],
 "nz": 0
 },
 {
 "id": "V_3ajry_3aI",
 "r": 213,
-"o": 317,
+"o": 326,
 "ar": "جَرَى",
 "tr": "cerâ",
 "m": "akmak",
@@ -4648,12 +5658,16 @@
 "fo": [
 "tecrî",
 "yecrî"
+],
+"fm": [
+"akar (dişil: ırmaklar)",
+"akar, akıp gider"
 ]
 },
 {
 "id": "L_3aqaroyap",
 "r": 214,
-"o": 318,
+"o": 327,
 "ar": "قَرْيَة",
 "tr": "karye",
 "m": "şehir, kasaba",
@@ -4670,12 +5684,17 @@
 "karyetin",
 "el-kurâ",
 "el-karyeti"
+],
+"fm": [
+"bir şehir, kasaba",
+"şehirler, kasabalar",
+"şehir(in), kasaba"
 ]
 },
 {
 "id": "L_3aEayon",
 "r": 215,
-"o": 310,
+"o": 319,
 "ar": "عَيْنْ",
 "tr": "ayn",
 "m": "göz; pınar",
@@ -4692,12 +5711,17 @@
 "ve uyûnin",
 "aynen",
 "bi’a’yüninâ"
+],
+"fm": [
+"ve pınarlar",
+"bir pınar",
+"gözlerimizin önünde"
 ]
 },
 {
 "id": "L_3a_24ahiyd",
 "r": 216,
-"o": 311,
+"o": 320,
 "ar": "شَهِيدْ",
 "tr": "şehîd",
 "m": "şahit; şehit",
@@ -4714,12 +5738,17 @@
 "şehîden",
 "şehîdün",
 "şühedâe"
+],
+"fm": [
+"şahit",
+"şahit(tir)",
+"şahitler"
 ]
 },
 {
 "id": "V_3aSbr_3aI",
 "r": 217,
-"o": 313,
+"o": 322,
 "ar": "صَبَرَ",
 "tr": "sabera",
 "m": "sabretmek",
@@ -4736,12 +5765,17 @@
 "saberû",
 "fesbir",
 "vesbir"
+],
+"fm": [
+"sabrettiler",
+"öyleyse sabret!",
+"ve sabret!"
 ]
 },
 {
 "id": "V_3amss_3aI",
 "r": 218,
-"o": 322,
+"o": 331,
 "ar": "مَسَّ",
 "tr": "messe",
 "m": "dokunmak, (başa) gelmek",
@@ -4758,12 +5792,17 @@
 "messe",
 "messehü",
 "temessûhünne"
+],
+"fm": [
+"dokundu, başa geldi",
+"ona dokundu, başına geldi",
+"onlara (kadınlara) dokunmanız"
 ]
 },
 {
 "id": "L_3awalad",
 "r": 219,
-"o": 314,
+"o": 323,
 "ar": "وَلَدْ",
 "tr": "veled",
 "m": "çocuk, evlat",
@@ -4780,12 +5819,17 @@
 "veleden",
 "veledün",
 "evlâdühüm"
+],
+"fm": [
+"bir çocuk, evlat",
+"bir çocuk",
+"çocukları"
 ]
 },
 {
 "id": "L_3anahaAr",
 "r": 220,
-"o": 324,
+"o": 333,
 "ar": "نَهَارْ",
 "tr": "nehâr",
 "m": "gündüz",
@@ -4798,12 +5842,15 @@
 ],
 "fo": [
 "en-nehâri"
+],
+"fm": [
+"gündüz(ün)"
 ]
 },
 {
 "id": "L_3arizoq",
 "r": 221,
-"o": 316,
+"o": 325,
 "ar": "رِزْقْ",
 "tr": "rızk",
 "m": "rızık",
@@ -4820,12 +5867,17 @@
 "rızkan",
 "er-rızka",
 "rızkın"
+],
+"fm": [
+"bir rızık",
+"rızkı",
+"bir rızık(tan)"
 ]
 },
 {
 "id": "V_3aDrb_3aI",
 "r": 222,
-"o": 319,
+"o": 328,
 "ar": "ضَرَبَ",
 "tr": "darabe",
 "m": "vurmak; (misal) vermek",
@@ -4842,12 +5894,17 @@
 "darabe",
 "idrib",
 "darabû"
+],
+"fm": [
+"vurdu; (misal) verdi",
+"vur!; (misal) ver!",
+"vurdular; (misal) verdiler"
 ]
 },
 {
 "id": "L_3a_3eam_7eaA",
 "r": 223,
-"o": 321,
+"o": 330,
 "ar": "أَمَّا",
 "tr": "emmâ",
 "m": "…e gelince, … ise",
@@ -4860,12 +5917,15 @@
 ],
 "fo": [
 "emmâ"
+],
+"fm": [
+"… ise, … e gelince"
 ]
 },
 {
 "id": "L_3a_24adiyd",
 "r": 224,
-"o": 320,
+"o": 329,
 "ar": "شَدِيدْ",
 "tr": "şedîd",
 "m": "şiddetli, çetin",
@@ -4882,12 +5942,17 @@
 "şedîdü",
 "şedîden",
 "leşedîdün"
+],
+"fm": [
+"şiddetli(dir) (şedîdül-ıkâb: azabı şiddetli)",
+"şiddetli",
+"elbette şiddetlidir"
 ]
 },
 {
 "id": "V_3aqwm_3aIV",
 "r": 225,
-"o": 325,
+"o": 334,
 "ar": "أَقَامَ",
 "tr": "ekâme",
 "m": "dosdoğru kılmak, ayakta tutmak",
@@ -4904,12 +5969,18 @@
 "ve ekîmû",
 "ve ekâmû",
 "yukîmûne"
-]
+],
+"fm": [
+"ve (dosdoğru) kılın!",
+"ve (dosdoğru) kıldılar",
+"(dosdoğru) kılarlar"
+],
+"b": 355
 },
 {
 "id": "L_3anahar",
 "r": 226,
-"o": 330,
+"o": 339,
 "ar": "نَهَرْ",
 "tr": "neher",
 "m": "ırmak, nehir",
@@ -4924,12 +5995,16 @@
 "fo": [
 "el-enhâru",
 "ve enhârun"
+],
+"fm": [
+"ırmaklar",
+"ve ırmaklar"
 ]
 },
 {
 "id": "L_3ajamiyE",
 "r": 227,
-"o": 331,
+"o": 340,
 "ar": "جَمِيعْ",
 "tr": "cemî’",
 "m": "hepsi, toplu",
@@ -4944,12 +6019,16 @@
 "fo": [
 "cemî’an",
 "cemî’un"
+],
+"fm": [
+"hep birlikte, hepsi",
+"hepsi, topluca"
 ]
 },
 {
 "id": "V_3aDll_3aI",
 "r": 228,
-"o": 323,
+"o": 332,
 "ar": "ضَلَّ",
 "tr": "dalle",
 "m": "sapmak, yolunu şaşırmak",
@@ -4966,12 +6045,17 @@
 "dalle",
 "dallû",
 "yedıllü"
+],
+"fm": [
+"saptı",
+"saptılar",
+"sapar"
 ]
 },
 {
 "id": "V_3aqtl_3aIII",
 "r": 229,
-"o": 326,
+"o": 335,
 "ar": "قَاتَلَ",
 "tr": "kâtele",
 "m": "savaşmak",
@@ -4988,12 +6072,18 @@
 "yukâtilûküm",
 "yukâtilûneküm",
 "yukâtilûne"
-]
+],
+"fm": [
+"sizinle savaşmaları (lem ile: savaşmadılar)",
+"sizinle savaşırlar",
+"savaşırlar"
+],
+"b": 354
 },
 {
 "id": "V_3alqy_3aIV",
 "r": 230,
-"o": 327,
+"o": 336,
 "ar": "أَلْقَى",
 "tr": "elkâ",
 "m": "atmak, bırakmak",
@@ -5010,12 +6100,18 @@
 "ve elkaynâ",
 "elkû",
 "yulkî"
-]
+],
+"fm": [
+"ve attık, bıraktık",
+"atın!, bırakın!",
+"atar, bırakır"
+],
+"b": 355
 },
 {
 "id": "V_3azyd_3aI",
 "r": 231,
-"o": 335,
+"o": 344,
 "ar": "زَادَ",
 "tr": "zâde",
 "m": "artırmak, artmak",
@@ -5030,12 +6126,16 @@
 "fo": [
 "yezîdü",
 "zâdehüm"
+],
+"fm": [
+"artırır",
+"onlarda artırdı (onları artırdı)"
 ]
 },
 {
 "id": "V_3abEv_3aI",
 "r": 232,
-"o": 328,
+"o": 337,
 "ar": "بَعَثَ",
 "tr": "be’ase",
 "m": "göndermek; diriltmek",
@@ -5052,12 +6152,17 @@
 "yub’asûne",
 "be’asnâ",
 "be’ase"
+],
+"fm": [
+"diriltilirler",
+"gönderdik; dirilttik",
+"gönderdi; diriltti"
 ]
 },
 {
 "id": "L_3axaloq",
 "r": 233,
-"o": 337,
+"o": 346,
 "ar": "خَلْقْ",
 "tr": "halk",
 "m": "yaratma, yaratılış",
@@ -5074,12 +6179,17 @@
 "el-halka",
 "halkın",
 "halkan"
+],
+"fm": [
+"yaratmayı, yaratılışı",
+"bir yaratılış",
+"yaratılış(ça)"
 ]
 },
 {
 "id": "L_3amujorim",
 "r": 234,
-"o": 329,
+"o": 338,
 "ar": "مُجْرِمْ",
 "tr": "mücrim",
 "m": "suçlu, günahkâr",
@@ -5096,12 +6206,17 @@
 "el-mücrimîne",
 "el-mücrimûne",
 "mücrimîne"
+],
+"fm": [
+"suçlular(ı), suçlulara",
+"suçlular",
+"suçlular"
 ]
 },
 {
 "id": "L_3ataHot",
 "r": 235,
-"o": 339,
+"o": 348,
 "ar": "تَحْتَ",
 "tr": "tahte",
 "m": "alt, altında",
@@ -5118,12 +6233,17 @@
 "tahtihâ",
 "tahte",
 "tahtihimü"
+],
+"fm": [
+"onun altından",
+"altında",
+"onların altından"
 ]
 },
 {
 "id": "L_3abay_7eina_60t",
 "r": 236,
-"o": 333,
+"o": 342,
 "ar": "بَيِّنَاتْ",
 "tr": "beyyinât",
 "m": "apaçık deliller",
@@ -5140,12 +6260,17 @@
 "bil-beyyinâti",
 "beyyinâtin",
 "el-beyyinâtü"
+],
+"fm": [
+"apaçık delillerle",
+"apaçık deliller",
+"apaçık deliller"
 ]
 },
 {
 "id": "L_3abaSiyr",
 "r": 237,
-"o": 332,
+"o": 341,
 "ar": "بَصِيرْ",
 "tr": "basîr",
 "m": "her şeyi gören",
@@ -5162,12 +6287,17 @@
 "basîrun",
 "basîran",
 "el-basîru"
+],
+"fm": [
+"her şeyi gören(dir)",
+"her şeyi gören",
+"her şeyi gören (olan)"
 ]
 },
 {
 "id": "L_3amawot",
 "r": 238,
-"o": 342,
+"o": 351,
 "ar": "مَوْتْ",
 "tr": "mevt",
 "m": "ölüm",
@@ -5182,12 +6312,16 @@
 "fo": [
 "el-mevti",
 "mevtihâ"
+],
+"fm": [
+"ölüm(ün)",
+"ölümü(nden) (dişil)"
 ]
 },
 {
 "id": "L_3aniEomap",
 "r": 239,
-"o": 334,
+"o": 343,
 "ar": "نِعْمَة",
 "tr": "ni’met",
 "m": "nimet",
@@ -5204,12 +6338,17 @@
 "ni’mete",
 "ni’mete",
 "ni’metehû"
+],
+"fm": [
+"nimetini (…’ın)",
+"nimetini (…’ın)",
+"O’nun nimetini"
 ]
 },
 {
 "id": "L_3asuw_5e_27",
 "r": 240,
-"o": 336,
+"o": 345,
 "ar": "سُوءْ",
 "tr": "sû’",
 "m": "kötülük",
@@ -5226,12 +6365,17 @@
 "sûü",
 "es-sûe",
 "sûen"
+],
+"fm": [
+"kötülüğü, kötüsü (…’ın)",
+"kötülüğü",
+"bir kötülük"
 ]
 },
 {
 "id": "L_3a_3eajal",
 "r": 241,
-"o": 345,
+"o": 354,
 "ar": "أَجَلْ",
 "tr": "ecel",
 "m": "süre, vade, ecel",
@@ -5248,12 +6392,17 @@
 "ecelin",
 "ecelühüm",
 "ecelehünne"
+],
+"fm": [
+"bir süre(ye)",
+"ecelleri, süreleri",
+"sürelerini (kadınların)"
 ]
 },
 {
 "id": "V_3afry_3aVIII",
 "r": 242,
-"o": 346,
+"o": 355,
 "ar": "اِفْتَرَى",
 "tr": "ifterâ",
 "m": "uydurmak, iftira etmek",
@@ -5270,12 +6419,18 @@
 "yefterûne",
 "ifterâ",
 "ifterâhü"
-]
+],
+"fm": [
+"uydururlar",
+"uydurdu",
+"onu uydurdu"
+],
+"b": 357
 },
 {
 "id": "L_3amut_7eaqiyn",
 "r": 243,
-"o": 338,
+"o": 347,
 "ar": "مُتَّقِينْ",
 "tr": "müttekîn",
 "m": "muttakiler, sakınanlar",
@@ -5292,12 +6447,17 @@
 "el-müttekîne",
 "lil-müttekîne",
 "el-müttekûne"
+],
+"fm": [
+"müttakiler(i)",
+"müttakiler için",
+"müttakiler"
 ]
 },
 {
 "id": "L_3agayob",
 "r": 244,
-"o": 344,
+"o": 353,
 "ar": "غَيْبْ",
 "tr": "ğayb",
 "m": "gayb, görünmeyen",
@@ -5312,12 +6472,16 @@
 "fo": [
 "el-ğaybi",
 "bil-ğaybi"
+],
+"fm": [
+"gayb, görünmeyen",
+"gayba (iman); görmeden"
 ]
 },
 {
 "id": "L_3aEaduw_7e",
 "r": 245,
-"o": 340,
+"o": 349,
 "ar": "عَدُوّ",
 "tr": "adüvv",
 "m": "düşman",
@@ -5334,12 +6498,17 @@
 "adüvvün",
 "adüvven",
 "a’dâen"
+],
+"fm": [
+"bir düşman",
+"bir düşman",
+"düşmanlar"
 ]
 },
 {
 "id": "V_3aEql_3aI",
 "r": 246,
-"o": 341,
+"o": 350,
 "ar": "عَقَلَ",
 "tr": "akale",
 "m": "akletmek, düşünüp anlamak",
@@ -5354,12 +6523,16 @@
 "fo": [
 "ta’kılûne",
 "ya’kılûne"
+],
+"fm": [
+"akıl edersiniz",
+"akıl ederler"
 ]
 },
 {
 "id": "V_3aktb_3aI",
 "r": 247,
-"o": 349,
+"o": 357,
 "ar": "كَتَبَ",
 "tr": "ketebe",
 "m": "yazmak; farz kılmak",
@@ -5376,12 +6549,17 @@
 "kütibe",
 "yektübûne",
 "ketebnâ"
+],
+"fm": [
+"yazıldı, farz kılındı",
+"yazarlar",
+"yazdık"
 ]
 },
 {
 "id": "L_3a_3eaEolam",
 "r": 248,
-"o": 343,
+"o": 352,
 "ar": "أَعْلَمْ",
 "tr": "a’lem",
 "m": "daha iyi bilen",
@@ -5394,12 +6572,15 @@
 ],
 "fo": [
 "a’lemü"
+],
+"fm": [
+"daha iyi bilen"
 ]
 },
 {
 "id": "V_3ahlk_3aIV",
 "r": 249,
-"o": 348,
+"o": 356,
 "ar": "أَهْلَكَ",
 "tr": "ehleke",
 "m": "helak etmek",
@@ -5414,12 +6595,17 @@
 "fo": [
 "ehleknâ",
 "ehleknâhüm"
-]
+],
+"fm": [
+"helak ettik",
+"onları helak ettik"
+],
+"b": 355
 },
 {
 "id": "V_3a_2akr_3aV",
 "r": 250,
-"o": 347,
+"o": 359,
 "ar": "تَذَكَّرَ",
 "tr": "tezekkera",
 "m": "öğüt almak, düşünmek",
@@ -5436,12 +6622,18 @@
 "tezekkerûne",
 "yetezekkerûne",
 "yetezekkeru"
-]
+],
+"fm": [
+"öğüt alırsınız",
+"öğüt alırlar",
+"öğüt alır"
+],
+"b": 356
 },
 {
 "id": "L_3aSira_60T",
 "r": 251,
-"o": 20,
+"o": 22,
 "ar": "صِرَاطْ",
 "tr": "sırât",
 "m": "yol",
@@ -5459,12 +6651,17 @@
 "sırâtan",
 "es-sırâta"
 ],
+"fm": [
+"bir yol(a)",
+"bir yol",
+"yolu, o yolu"
+],
 "nz": 0
 },
 {
 "id": "L_3aSador",
 "r": 252,
-"o": 76,
+"o": 83,
 "ar": "صَدْرْ",
 "tr": "sadr",
 "m": "göğüs, gönül",
@@ -5481,6 +6678,11 @@
 "es-sudûri",
 "sudûriküm",
 "sudûruhüm"
+],
+"fm": [
+"göğüsler(in), gönüller",
+"göğüsleriniz, gönülleriniz",
+"göğüsleri, gönülleri"
 ],
 "nz": 5
 },
@@ -5505,16 +6707,21 @@
 "bihamdi",
 "bihamdihî"
 ],
+"fm": [
+"hamd, övgü (bütün övgü)",
+"hamdiyle (…’ı överek)",
+"O’nu överek"
+],
 "nz": 0
 },
 {
 "id": "V_3agfr_3aX",
 "r": 254,
-"o": 94,
+"o": 101,
 "ar": "اِسْتَغْفَرَ",
 "tr": "istağfera",
 "m": "bağışlanma dilemek",
-"x": "وَاسْتَغْفِرْهُ O’ndan bağışlanma dile · Aynı kökten غَفَرَ bağışlamak",
+"x": "وَاسْتَغْفِرْهُ O’ndan bağışlanma dile",
 "n": 40,
 "k": "fiil",
 "kok": "غ ف ر",
@@ -5528,7 +6735,13 @@
 "testağfir",
 "istağfirû"
 ],
-"nz": 7
+"fm": [
+"ve bağışlanma dile!",
+"bağışlanma dilersen; (lâ ile) dileme",
+"bağışlanma dileyin!"
+],
+"nz": 7,
+"b": 358
 },
 {
 "id": "L_3a_7bsom",
@@ -5551,12 +6764,17 @@
 "bismi",
 "ismühû"
 ],
+"fm": [
+"adını",
+"adıyla",
+"onun adı"
+],
 "nz": 0
 },
 {
 "id": "V_3asbH_3aII",
 "r": 256,
-"o": 93,
+"o": 100,
 "ar": "سَبَّحَ",
 "tr": "sebbeha",
 "m": "tesbih etmek",
@@ -5574,12 +6792,18 @@
 "yüsebbihu",
 "yüsebbihûne"
 ],
-"nz": 7
+"fm": [
+"ve tesbih et!",
+"tesbih eder",
+"tesbih ederler"
+],
+"nz": 7,
+"b": 353
 },
 {
 "id": "L_3a_3ci_2aon",
 "r": 257,
-"o": 170,
+"o": 178,
 "ar": "إِذْنْ",
 "tr": "izn",
 "m": "izin",
@@ -5597,12 +6821,17 @@
 "bi’iznihî",
 "bi’iznî"
 ],
+"fm": [
+"izniyle (…’ın)",
+"O’nun izniyle",
+"benim iznimle"
+],
 "nz": 12
 },
 {
 "id": "L_3aHisaAb",
 "r": 258,
-"o": 107,
+"o": 114,
 "ar": "حِسَابْ",
 "tr": "hisâb",
 "m": "hesap",
@@ -5620,12 +6849,17 @@
 "hisâbin",
 "hisâben"
 ],
+"fm": [
+"hesap(ın)",
+"hesap (biğayri hisâbin: hesapsız)",
+"bir hesap"
+],
 "nz": 8
 },
 {
 "id": "L_3am_7eusotaqiym",
 "r": 259,
-"o": 21,
+"o": 23,
 "ar": "مُسْتَقِيمْ",
 "tr": "müstakîm",
 "m": "dosdoğru",
@@ -5643,12 +6877,17 @@
 "müstakîmen",
 "el-müstakîme"
 ],
+"fm": [
+"dosdoğru (bir yola)",
+"dosdoğru (bir yol)",
+"dosdoğru olan"
+],
 "nz": 0
 },
 {
 "id": "L_3awayol",
 "r": 260,
-"o": 132,
+"o": 139,
 "ar": "وَيْلْ",
 "tr": "veyl",
 "m": "vay haline, yazıklar olsun",
@@ -5664,12 +6903,16 @@
 "veylün",
 "yâ veylenâ"
 ],
+"fm": [
+"vay haline!",
+"vay halimize!"
+],
 "nz": 10
 },
 {
 "id": "V_3aqwm_3aI",
 "r": 261,
-"o": 106,
+"o": 113,
 "ar": "قَامَ",
 "tr": "kâme",
 "m": "kalkmak, ayakta durmak; (kıyamet) kopmak",
@@ -5687,12 +6930,17 @@
 "yekûmü",
 "kâmû"
 ],
+"fm": [
+"kopar (kıyamet); kalkarsın",
+"kalkar, ayakta durur",
+"kalktılar"
+],
 "nz": 8
 },
 {
 "id": "L_3a_24ar_7e",
 "r": 262,
-"o": 71,
+"o": 78,
 "ar": "شَرّ",
 "tr": "şerr",
 "m": "kötülük, şer",
@@ -5708,12 +6956,16 @@
 "şerrun",
 "eş-şerru"
 ],
+"fm": [
+"kötülük; daha kötü",
+"kötülük"
+],
 "nz": 5
 },
 {
 "id": "V_3agny_3aIV",
 "r": 263,
-"o": 145,
+"o": 153,
 "ar": "أَغْنَى",
 "tr": "ağnâ",
 "m": "fayda vermek; zengin etmek",
@@ -5731,12 +6983,18 @@
 "tuğniye",
 "tuğni"
 ],
-"nz": 11
+"fm": [
+"fayda verir (lâ ile: vermez)",
+"(len ile) asla fayda vermez",
+"fayda vermez (kısalmış)"
+],
+"nz": 11,
+"b": 355
 },
 {
 "id": "L_3aHasanap",
 "r": 264,
-"o": 98,
+"o": 105,
 "ar": "حَسَنَة",
 "tr": "hasene",
 "m": "iyilik, güzellik",
@@ -5754,12 +7012,17 @@
 "bil-haseneti",
 "el-haseneti"
 ],
+"fm": [
+"bir iyilik, güzellik",
+"iyilikle",
+"iyilik(ten)"
+],
 "nz": 8
 },
 {
 "id": "L_3awa_60liday",
 "r": 265,
-"o": 104,
+"o": 111,
 "ar": "وَالِدَيْنْ",
 "tr": "vâlideyn",
 "m": "anne baba; baba (vâlid), anne (vâlide)",
@@ -5777,12 +7040,17 @@
 "bivâlideyhi",
 "el-vâlidâni"
 ],
+"fm": [
+"ve anne babaya",
+"anne babasına",
+"anne baba"
+],
 "nz": 8
 },
 {
 "id": "L_3akayod",
 "r": 266,
-"o": 114,
+"o": 121,
 "ar": "كَيْدْ",
 "tr": "keyd",
 "m": "tuzak, düzen",
@@ -5798,12 +7066,16 @@
 "keyden",
 "keydü"
 ],
+"fm": [
+"bir tuzak",
+"tuzağı (…’ın)"
+],
 "nz": 9
 },
 {
 "id": "L_3axawof",
 "r": 267,
-"o": 66,
+"o": 73,
 "ar": "خَوْفْ",
 "tr": "havf",
 "m": "korku",
@@ -5819,12 +7091,16 @@
 "havfün",
 "havfen"
 ],
+"fm": [
+"korku",
+"korkuyla"
+],
 "nz": 4
 },
 {
 "id": "L_3a_7bmora_3eat",
 "r": 268,
-"o": 151,
+"o": 159,
 "ar": "اِمْرَأَة",
 "tr": "imraet",
 "m": "kadın; eş, karı",
@@ -5839,6 +7115,10 @@
 "fo": [
 "imraetü",
 "imraetehû"
+],
+"fm": [
+"karısı (…’ın)",
+"karısını"
 ],
 "nz": 11
 },
@@ -5863,12 +7143,17 @@
 "ve iyyâküm",
 "ve iyyâye"
 ],
+"fm": [
+"yalnız onu",
+"ve yalnız sizi",
+"ve yalnız beni"
+],
 "nz": 0
 },
 {
 "id": "L_3aTaEaAm",
 "r": 270,
-"o": 130,
+"o": 137,
 "ar": "طَعَامْ",
 "tr": "ta’âm",
 "m": "yiyecek, yemek",
@@ -5884,12 +7169,16 @@
 "et-ta’âme",
 "ta’âmü"
 ],
+"fm": [
+"yemeği",
+"yemeği (…’ın)"
+],
 "nz": 10
 },
 {
 "id": "L_3ayatiym",
 "r": 271,
-"o": 128,
+"o": 135,
 "ar": "يَتِيمْ",
 "tr": "yetîm",
 "m": "yetim, öksüz",
@@ -5905,12 +7194,16 @@
 "el-yetâmâ",
 "el-yetîme"
 ],
+"fm": [
+"yetimler",
+"yetimi"
+],
 "nz": 10
 },
 {
 "id": "L_3amisokiyn",
 "r": 272,
-"o": 131,
+"o": 138,
 "ar": "مِسْكِينْ",
 "tr": "miskîn",
 "m": "yoksul",
@@ -5926,12 +7219,16 @@
 "el-miskîni",
 "miskînen"
 ],
+"fm": [
+"yoksul(un)",
+"bir yoksul"
+],
 "nz": 10
 },
 {
 "id": "L_3aHay_7e",
 "r": 273,
-"o": 159,
+"o": 167,
 "ar": "حَيّ",
 "tr": "hayy",
 "m": "diri, canlı",
@@ -5947,12 +7244,16 @@
 "el-hayyi",
 "hayyen"
 ],
+"fm": [
+"diri olan(a)",
+"diri (olarak)"
+],
 "nz": 12
 },
 {
 "id": "L_3anaSor",
 "r": 274,
-"o": 88,
+"o": 95,
 "ar": "نَصْرْ",
 "tr": "nasr",
 "m": "yardım, zafer",
@@ -5970,12 +7271,17 @@
 "binasrihî",
 "en-nasru"
 ],
+"fm": [
+"yardımı (…’ın)",
+"O’nun yardımıyla",
+"yardım, zafer"
+],
 "nz": 7
 },
 {
 "id": "L_3axalof",
 "r": 275,
-"o": 173,
+"o": 181,
 "ar": "خَلْفْ",
 "tr": "half",
 "m": "arka, geri",
@@ -5991,12 +7297,16 @@
 "halfehüm",
 "halfihî"
 ],
+"fm": [
+"arkalarında(ki)",
+"arkasından"
+],
 "nz": 12
 },
 {
 "id": "L_3aTayor",
 "r": 276,
-"o": 117,
+"o": 124,
 "ar": "طَيْرْ",
 "tr": "tayr",
 "m": "kuş(lar)",
@@ -6010,16 +7320,19 @@
 "fo": [
 "et-tayri"
 ],
+"fm": [
+"kuşlar(ın)"
+],
 "nz": 9
 },
 {
 "id": "V_3anEm_3aIV",
 "r": 277,
-"o": 23,
+"o": 26,
 "ar": "أَنْعَمَ",
 "tr": "en’ame",
 "m": "nimet vermek",
-"x": "أَنْعَمْتَ عَلَيْهِمْ onlara nimet verdin · Aynı kökten نِعْمَة nimet",
+"x": "أَنْعَمْتَ عَلَيْهِمْ onlara nimet verdin",
 "n": 17,
 "k": "fiil",
 "kok": "ن ع م",
@@ -6033,27 +7346,34 @@
 "en’amtü",
 "en’amnâ"
 ],
-"nz": 0
+"fm": [
+"nimet verdi",
+"nimet verdim",
+"nimet verdik"
+],
+"nz": 0,
+"b": 355
 },
 {
 "id": "V_3awqy_3aI",
 "r": 278,
-"o": 100,
+"o": 107,
 "ar": "وَقَى",
 "tr": "vekâ",
 "m": "korumak",
-"x": "وَقِنَا عَذَابَ النَّارِ bizi ateşin azabından koru · Aynı kökten اِتَّقَى sakınmak",
+"x": "وَقِنَا عَذَابَ النَّارِ bizi ateşin azabından koru",
 "n": 17,
 "k": "fiil",
 "kok": "و ق ي",
 "f": [],
 "fo": [],
+"fm": [],
 "nz": 8
 },
 {
 "id": "V_3aHwT_3aIV",
 "r": 279,
-"o": 174,
+"o": 182,
 "ar": "أَحَاطَ",
 "tr": "ehâta",
 "m": "kuşatmak, kavramak",
@@ -6067,12 +7387,16 @@
 "fo": [
 "ehâta"
 ],
-"nz": 12
+"fm": [
+"kuşattı, kavradı"
+],
+"nz": 12,
+"b": 355
 },
 {
 "id": "L_3amalik",
 "r": 280,
-"o": 69,
+"o": 76,
 "ar": "مَلِكْ",
 "tr": "melik",
 "m": "hükümdar",
@@ -6086,12 +7410,15 @@
 "fo": [
 "el-melikü"
 ],
+"fm": [
+"hükümdar"
+],
 "nz": 5
 },
 {
 "id": "L_3aDaA_5el_7e",
 "r": 281,
-"o": 29,
+"o": 32,
 "ar": "ضَالّ",
 "tr": "dâll",
 "m": "sapmış, yolunu şaşırmış",
@@ -6107,12 +7434,16 @@
 "ed-dâllîne",
 "ed-dâllûne"
 ],
+"fm": [
+"sapmışlar(ın)",
+"sapmışlar"
+],
 "nz": 0
 },
 {
 "id": "V_3aSly_3aI",
 "r": 282,
-"o": 149,
+"o": 157,
 "ar": "صَلِيَ",
 "tr": "saliye",
 "m": "ateşe girmek, ateşte yanmak",
@@ -6126,12 +7457,15 @@
 "fo": [
 "yaslevnehâ"
 ],
+"fm": [
+"ona girerler (ateşe)"
+],
 "nz": 11
 },
 {
 "id": "V_3aTEm_3aIV",
 "r": 283,
-"o": 62,
+"o": 69,
 "ar": "أَطْعَمَ",
 "tr": "et’ame",
 "m": "yedirmek, doyurmak",
@@ -6141,12 +7475,14 @@
 "kok": "ط ع م",
 "f": [],
 "fo": [],
-"nz": 4
+"fm": [],
+"nz": 4,
+"b": 355
 },
 {
 "id": "V_3amnE_3aI",
 "r": 284,
-"o": 139,
+"o": 147,
 "ar": "مَنَعَ",
 "tr": "mene’a",
 "m": "engellemek, esirgemek",
@@ -6160,12 +7496,15 @@
 "fo": [
 "mene’ake"
 ],
+"fm": [
+"seni engelledi (seni ne alıkoydu?)"
+],
 "nz": 10
 },
 {
 "id": "L_3afatoH",
 "r": 285,
-"o": 89,
+"o": 96,
 "ar": "فَتْحْ",
 "tr": "feth",
 "m": "fetih, zafer",
@@ -6179,12 +7518,15 @@
 "fo": [
 "fethan"
 ],
+"fm": [
+"bir fetih, zafer"
+],
 "nz": 7
 },
 {
 "id": "L_3ataw_7eaAb",
 "r": 286,
-"o": 95,
+"o": 102,
 "ar": "تَوَّابْ",
 "tr": "tevvâb",
 "m": "tövbeleri çok kabul eden",
@@ -6198,12 +7540,15 @@
 "fo": [
 "et-tevvâbü"
 ],
+"fm": [
+"tövbeleri çok kabul eden"
+],
 "nz": 7
 },
 {
 "id": "L_3aEaAbid",
 "r": 287,
-"o": 35,
+"o": 40,
 "ar": "عَابِدْ",
 "tr": "âbid",
 "m": "ibadet eden, tapan",
@@ -6219,12 +7564,16 @@
 "âbidûne",
 "âbidîne"
 ],
+"fm": [
+"ibadet edenler",
+"ibadet edenler(i)"
+],
 "nz": 1
 },
 {
 "id": "L_3aEaliy_7e",
 "r": 288,
-"o": 183,
+"o": 191,
 "ar": "عَلِيّ",
 "tr": "aliyy",
 "m": "yüce",
@@ -6240,12 +7589,16 @@
 "el-aliyyü",
 "aliyyen"
 ],
+"fm": [
+"yüce olan",
+"yüce"
+],
 "nz": 12
 },
 {
 "id": "L_3aHijaArap",
 "r": 289,
-"o": 120,
+"o": 127,
 "ar": "حِجَارَة",
 "tr": "hicâre",
 "m": "taşlar",
@@ -6259,12 +7612,15 @@
 "fo": [
 "hicâraten"
 ],
+"fm": [
+"taşlar"
+],
 "nz": 9
 },
 {
 "id": "V_3aEw_2a_3aI",
 "r": 290,
-"o": 67,
+"o": 74,
 "ar": "عَاذَ",
 "tr": "âze",
 "m": "sığınmak",
@@ -6278,12 +7634,15 @@
 "fo": [
 "e’ûzü"
 ],
+"fm": [
+"sığınırım"
+],
 "nz": 5
 },
 {
 "id": "L_3ajin_7eap",
 "r": 291,
-"o": 77,
+"o": 84,
 "ar": "جِنَّة",
 "tr": "cinne",
 "m": "cinler; delilik",
@@ -6297,12 +7656,15 @@
 "fo": [
 "el-cinneti"
 ],
+"fm": [
+"cinler(den)"
+],
 "nz": 5
 },
 {
 "id": "V_3army_3aI",
 "r": 292,
-"o": 119,
+"o": 126,
 "ar": "رَمَى",
 "tr": "ramâ",
 "m": "atmak",
@@ -6316,42 +7678,48 @@
 "fo": [
 "yermûne"
 ],
+"fm": [
+"atarlar (iftira atarlar)"
+],
 "nz": 9
 },
 {
 "id": "V_3aSlw_3aII",
 "r": 293,
-"o": 51,
+"o": 58,
 "ar": "صَلَّى",
 "tr": "sallâ",
 "m": "namaz kılmak; salât etmek",
-"x": "فَصَلِّ لِرَبِّكَ Rabbin için namaz kıl · Aynı kökten صَلَاة namaz",
+"x": "فَصَلِّ لِرَبِّكَ Rabbin için namaz kıl",
 "n": 9,
 "k": "fiil",
 "kok": "ص ل و",
 "f": [],
 "fo": [],
-"nz": 3
+"fm": [],
+"nz": 3,
+"b": 353
 },
 {
 "id": "V_3awld_3aI",
 "r": 294,
-"o": 43,
+"o": 49,
 "ar": "وَلَدَ",
 "tr": "velede",
 "m": "doğurmak; (edilgen) doğmak",
-"x": "لَمْ يَلِدْ وَلَمْ يُولَدْ doğurmamış ve doğmamıştır · Aynı kökten وَلَدْ çocuk",
+"x": "لَمْ يَلِدْ وَلَمْ يُولَدْ doğurmamış ve doğmamıştır",
 "n": 9,
 "k": "fiil",
 "kok": "و ل د",
 "f": [],
 "fo": [],
+"fm": [],
 "nz": 2
 },
 {
 "id": "V_3aETw_3aIV",
 "r": 295,
-"o": 48,
+"o": 54,
 "ar": "أَعْطَى",
 "tr": "a’tâ",
 "m": "vermek",
@@ -6361,12 +7729,14 @@
 "kok": "ع ط و",
 "f": [],
 "fo": [],
-"nz": 3
+"fm": [],
+"nz": 3,
+"b": 355
 },
 {
 "id": "L_3aHabol",
 "r": 296,
-"o": 156,
+"o": 164,
 "ar": "حَبْلْ",
 "tr": "habl",
 "m": "ip",
@@ -6376,12 +7746,13 @@
 "kok": "ح ب ل",
 "f": [],
 "fo": [],
+"fm": [],
 "nz": 11
 },
 {
 "id": "V_3awsE_3aI",
 "r": 297,
-"o": 178,
+"o": 186,
 "ar": "وَسِعَ",
 "tr": "vesi’a",
 "m": "kaplamak, kuşatmak",
@@ -6395,12 +7766,15 @@
 "fo": [
 "vesi’a"
 ],
+"fm": [
+"kapladı, kuşattı"
+],
 "nz": 12
 },
 {
 "id": "L_3afawoj",
 "r": 298,
-"o": 92,
+"o": 99,
 "ar": "فَوْجْ",
 "tr": "fevc",
 "m": "bölük, grup",
@@ -6410,12 +7784,13 @@
 "kok": "ف و ج",
 "f": [],
 "fo": [],
+"fm": [],
 "nz": 7
 },
 {
 "id": "L_3a_2aaA",
 "r": 299,
-"o": 167,
+"o": 175,
 "ar": "ذَا",
 "tr": "zâ",
 "m": "bu (men zâ: kim?)",
@@ -6429,12 +7804,15 @@
 "fo": [
 "zâ"
 ],
+"fm": [
+"bu (men zâ: kim?)"
+],
 "nz": 12
 },
 {
 "id": "V_3a_24fE_3aI",
 "r": 300,
-"o": 168,
+"o": 176,
 "ar": "شَفَعَ",
 "tr": "şefe’a",
 "m": "şefaat etmek",
@@ -6444,6 +7822,7 @@
 "kok": "ش ف ع",
 "f": [],
 "fo": [],
+"fm": [],
 "nz": 12
 },
 {
@@ -6459,12 +7838,13 @@
 "kok": "م ل ك",
 "f": [],
 "fo": [],
+"fm": [],
 "nz": 0
 },
 {
 "id": "V_3aEwn_3aX",
 "r": 302,
-"o": 17,
+"o": 19,
 "ar": "اِسْتَعَانَ",
 "tr": "iste’âne",
 "m": "yardım dilemek",
@@ -6474,12 +7854,14 @@
 "kok": "ع و ن",
 "f": [],
 "fo": [],
-"nz": 0
+"fm": [],
+"nz": 0,
+"b": 358
 },
 {
 "id": "L_3ajuwE",
 "r": 303,
-"o": 64,
+"o": 71,
 "ar": "جُوعْ",
 "tr": "cû’",
 "m": "açlık",
@@ -6489,12 +7871,13 @@
 "kok": "ج و ع",
 "f": [],
 "fo": [],
+"fm": [],
 "nz": 4
 },
 {
 "id": "L_3aEuqodap",
 "r": 304,
-"o": 84,
+"o": 91,
 "ar": "عُقْدَة",
 "tr": "ukde",
 "m": "düğüm",
@@ -6504,12 +7887,13 @@
 "kok": "ع ق د",
 "f": [],
 "fo": [],
+"fm": [],
 "nz": 6
 },
 {
 "id": "V_3awsws_3aII",
 "r": 305,
-"o": 74,
+"o": 81,
 "ar": "وَسْوَسَ",
 "tr": "vesvese",
 "m": "vesvese vermek",
@@ -6519,12 +7903,13 @@
 "kok": "و س و س",
 "f": [],
 "fo": [],
+"fm": [],
 "nz": 5
 },
 {
 "id": "L_3asij_7eiyl",
 "r": 306,
-"o": 121,
+"o": 128,
 "ar": "سِجِّيلْ",
 "tr": "siccîl",
 "m": "pişmiş çamur, sert taş",
@@ -6538,12 +7923,15 @@
 "fo": [
 "siccîlin"
 ],
+"fm": [
+"pişmiş çamur(dan)"
+],
 "nz": 9
 },
 {
 "id": "L_3aEaSof",
 "r": 307,
-"o": 123,
+"o": 130,
 "ar": "عَصْفْ",
 "tr": "asf",
 "m": "ekin yaprağı, saman",
@@ -6553,12 +7941,13 @@
 "kok": "ع ص ف",
 "f": [],
 "fo": [],
+"fm": [],
 "nz": 9
 },
 {
 "id": "L_3amuSal_7eiyn",
 "r": 308,
-"o": 133,
+"o": 140,
 "ar": "مُصَلِّينْ",
 "tr": "musallîn",
 "m": "namaz kılanlar",
@@ -6568,12 +7957,13 @@
 "kok": "ص ل و",
 "f": [],
 "fo": [],
+"fm": [],
 "nz": 10
 },
 {
 "id": "L_3alahab",
 "r": 309,
-"o": 144,
+"o": 152,
 "ar": "لَهَبْ",
 "tr": "leheb",
 "m": "alev",
@@ -6583,12 +7973,13 @@
 "kok": "ل ه ب",
 "f": [],
 "fo": [],
+"fm": [],
 "nz": 11
 },
 {
 "id": "V_3aHsd_3aI",
 "r": 310,
-"o": 86,
+"o": 93,
 "ar": "حَسَدَ",
 "tr": "hasede",
 "m": "haset etmek, kıskanmak",
@@ -6598,12 +7989,13 @@
 "kok": "ح س د",
 "f": [],
 "fo": [],
+"fm": [],
 "nz": 6
 },
 {
 "id": "L_3aqay_7euwm",
 "r": 311,
-"o": 160,
+"o": 168,
 "ar": "قَيُّومْ",
 "tr": "kayyûm",
 "m": "her şeyi ayakta tutan, gözetip duran",
@@ -6613,12 +8005,13 @@
 "kok": "ق و م",
 "f": [],
 "fo": [],
+"fm": [],
 "nz": 12
 },
 {
 "id": "L_3anawom",
 "r": 312,
-"o": 163,
+"o": 171,
 "ar": "نَوْمْ",
 "tr": "nevm",
 "m": "uyku",
@@ -6628,12 +8021,13 @@
 "kok": "ن و م",
 "f": [],
 "fo": [],
+"fm": [],
 "nz": 12
 },
 {
 "id": "L_3aHifoZ",
 "r": 313,
-"o": 181,
+"o": 189,
 "ar": "حِفْظْ",
 "tr": "hıfz",
 "m": "koruma, gözetme",
@@ -6643,12 +8037,13 @@
 "kok": "ح ف ظ",
 "f": [],
 "fo": [],
+"fm": [],
 "nz": 12
 },
 {
 "id": "L_3a_3cila_60f",
 "r": 314,
-"o": 55,
+"o": 62,
 "ar": "إِيلَافْ",
 "tr": "îlâf",
 "m": "alıştırma, uzlaşma",
@@ -6658,12 +8053,13 @@
 "kok": "أ ل ف",
 "f": [],
 "fo": [],
+"fm": [],
 "nz": 4
 },
 {
 "id": "V_3adEE_3aI",
 "r": 315,
-"o": 127,
+"o": 134,
 "ar": "دَعَّ",
 "tr": "da’a",
 "m": "itip kakmak",
@@ -6673,12 +8069,13 @@
 "kok": "د ع ع",
 "f": [],
 "fo": [],
+"fm": [],
 "nz": 10
 },
 {
 "id": "V_3aHDD_3aI",
 "r": 316,
-"o": 129,
+"o": 136,
 "ar": "حَضَّ",
 "tr": "hadda",
 "m": "teşvik etmek",
@@ -6688,12 +8085,13 @@
 "kok": "ح ض ض",
 "f": [],
 "fo": [],
+"fm": [],
 "nz": 10
 },
 {
 "id": "L_3asaAhuwn",
 "r": 317,
-"o": 137,
+"o": 144,
 "ar": "سَاهُونْ",
 "tr": "sâhûn",
 "m": "gafil olanlar",
@@ -6703,12 +8101,13 @@
 "kok": "س ه و",
 "f": [],
 "fo": [],
+"fm": [],
 "nz": 10
 },
 {
 "id": "V_3arAy_3aIII",
 "r": 318,
-"o": 138,
+"o": 146,
 "ar": "رَاءَى",
 "tr": "râ’â",
 "m": "gösteriş yapmak",
@@ -6718,12 +8117,14 @@
 "kok": "ر أ ي",
 "f": [],
 "fo": [],
-"nz": 10
+"fm": [],
+"nz": 10,
+"b": 354
 },
 {
 "id": "V_3atbb_3aI",
 "r": 319,
-"o": 141,
+"o": 149,
 "ar": "تَبَّ",
 "tr": "tebbe",
 "m": "kurumak, helak olmak",
@@ -6733,12 +8134,13 @@
 "kok": "ت ب ب",
 "f": [],
 "fo": [],
+"fm": [],
 "nz": 11
 },
 {
 "id": "L_3aHaTab",
 "r": 320,
-"o": 153,
+"o": 161,
 "ar": "حَطَبْ",
 "tr": "hatab",
 "m": "odun",
@@ -6748,12 +8150,13 @@
 "kok": "ح ط ب",
 "f": [],
 "fo": [],
+"fm": [],
 "nz": 11
 },
 {
 "id": "L_3akurosiy_7e",
 "r": 321,
-"o": 179,
+"o": 187,
 "ar": "كُرْسِيّ",
 "tr": "kürsî",
 "m": "kürsü; hükümranlık",
@@ -6763,12 +8166,13 @@
 "kok": "ك ر س",
 "f": [],
 "fo": [],
+"fm": [],
 "nz": 12
 },
 {
 "id": "L_3amagoDuwb",
 "r": 322,
-"o": 27,
+"o": 30,
 "ar": "مَغْضُوبْ",
 "tr": "mağdûb",
 "m": "gazaba uğramış",
@@ -6778,12 +8182,13 @@
 "kok": "غ ض ب",
 "f": [],
 "fo": [],
+"fm": [],
 "nz": 0
 },
 {
 "id": "L_3afiyl",
 "r": 323,
-"o": 112,
+"o": 119,
 "ar": "فِيلْ",
 "tr": "fîl",
 "m": "fil",
@@ -6793,12 +8198,13 @@
 "kok": "ف ي ل",
 "f": [],
 "fo": [],
+"fm": [],
 "nz": 9
 },
 {
 "id": "L_3ataDoliyl",
 "r": 324,
-"o": 115,
+"o": 122,
 "ar": "تَضْلِيلْ",
 "tr": "tadlîl",
 "m": "boşa çıkarma; saptırma",
@@ -6808,12 +8214,13 @@
 "kok": "ض ل ل",
 "f": [],
 "fo": [],
+"fm": [],
 "nz": 9
 },
 {
 "id": "L_3a_3eabaAbiyl",
 "r": 325,
-"o": 118,
+"o": 125,
 "ar": "أَبَابِيلْ",
 "tr": "ebâbîl",
 "m": "sürü sürü, bölük bölük",
@@ -6823,12 +8230,13 @@
 "kok": " ب أ ب ي ل",
 "f": [],
 "fo": [],
+"fm": [],
 "nz": 9
 },
 {
 "id": "L_3ama_3eokuwl",
 "r": 326,
-"o": 124,
+"o": 131,
 "ar": "مَأْكُولْ",
 "tr": "me’kûl",
 "m": "yenmiş",
@@ -6838,12 +8246,13 @@
 "kok": "أ ك ل",
 "f": [],
 "fo": [],
+"fm": [],
 "nz": 9
 },
 {
 "id": "L_3aqurayo_24",
 "r": 327,
-"o": 56,
+"o": 63,
 "ar": "قُرَيْشْ",
 "tr": "Kureyş",
 "m": "Kureyş kabilesi",
@@ -6853,12 +8262,13 @@
 "kok": "",
 "f": [],
 "fo": [],
+"fm": [],
 "nz": 4
 },
 {
 "id": "L_3ariHolap",
 "r": 328,
-"o": 57,
+"o": 64,
 "ar": "رِحْلَة",
 "tr": "rihle",
 "m": "yolculuk",
@@ -6868,12 +8278,13 @@
 "kok": "ر ح ل",
 "f": [],
 "fo": [],
+"fm": [],
 "nz": 4
 },
 {
 "id": "L_3a_24_7eitaA_5e_27",
 "r": 329,
-"o": 58,
+"o": 65,
 "ar": "شِتَاءْ",
 "tr": "şitâ’",
 "m": "kış",
@@ -6883,12 +8294,13 @@
 "kok": "ش ت و",
 "f": [],
 "fo": [],
+"fm": [],
 "nz": 4
 },
 {
 "id": "L_3aS_7eayof",
 "r": 330,
-"o": 59,
+"o": 66,
 "ar": "صَيْفْ",
 "tr": "sayf",
 "m": "yaz",
@@ -6898,12 +8310,13 @@
 "kok": "ص ي ف",
 "f": [],
 "fo": [],
+"fm": [],
 "nz": 4
 },
 {
 "id": "L_3amaAEuwn",
 "r": 331,
-"o": 140,
+"o": 148,
 "ar": "مَاعُونْ",
 "tr": "mâ’ûn",
 "m": "ufak tefek yardım, ev eşyası",
@@ -6913,12 +8326,13 @@
 "kok": "م ع ن",
 "f": [],
 "fo": [],
+"fm": [],
 "nz": 10
 },
 {
 "id": "L_3akawovar",
 "r": 332,
-"o": 49,
+"o": 55,
 "ar": "كَوْثَرْ",
 "tr": "Kevser",
 "m": "Kevser; pek çok hayır",
@@ -6928,12 +8342,13 @@
 "kok": "ك ث ر",
 "f": [],
 "fo": [],
+"fm": [],
 "nz": 3
 },
 {
 "id": "V_3anHr_3aI",
 "r": 333,
-"o": 52,
+"o": 59,
 "ar": "نَحَرَ",
 "tr": "nehara",
 "m": "kurban kesmek",
@@ -6943,12 +8358,13 @@
 "kok": "ن ح ر",
 "f": [],
 "fo": [],
+"fm": [],
 "nz": 3
 },
 {
 "id": "L_3a_24aAni_7d",
 "r": 334,
-"o": 53,
+"o": 60,
 "ar": "شَانِئْ",
 "tr": "şâni’",
 "m": "kin besleyen",
@@ -6958,12 +8374,13 @@
 "kok": "ش ن أ",
 "f": [],
 "fo": [],
+"fm": [],
 "nz": 3
 },
 {
 "id": "L_3a_3eaboTar",
 "r": 335,
-"o": 54,
+"o": 61,
 "ar": "أَبْتَرْ",
 "tr": "ebter",
 "m": "soyu kesik, adı sanı unutulan",
@@ -6973,12 +8390,13 @@
 "kok": "ب ت ر",
 "f": [],
 "fo": [],
+"fm": [],
 "nz": 3
 },
 {
 "id": "L_3aHam_7eaAlap",
 "r": 336,
-"o": 152,
+"o": 160,
 "ar": "حَمَّالَة",
 "tr": "hammâle",
 "m": "çok taşıyan (kadın)",
@@ -6988,12 +8406,13 @@
 "kok": "ح م ل",
 "f": [],
 "fo": [],
+"fm": [],
 "nz": 11
 },
 {
 "id": "L_3ajiyd",
 "r": 337,
-"o": 154,
+"o": 162,
 "ar": "جِيدْ",
 "tr": "cîd",
 "m": "boyun",
@@ -7003,12 +8422,13 @@
 "kok": "ج ي د",
 "f": [],
 "fo": [],
+"fm": [],
 "nz": 11
 },
 {
 "id": "L_3amasad",
 "r": 338,
-"o": 157,
+"o": 165,
 "ar": "مَسَدْ",
 "tr": "mesed",
 "m": "hurma lifi",
@@ -7018,12 +8438,13 @@
 "kok": "م س د",
 "f": [],
 "fo": [],
+"fm": [],
 "nz": 11
 },
 {
 "id": "L_3aS_7eamad",
 "r": 339,
-"o": 41,
+"o": 46,
 "ar": "صَمَدْ",
 "tr": "Samed",
 "m": "her şeyin kendisine muhtaç olduğu",
@@ -7033,12 +8454,13 @@
 "kok": "ص م د",
 "f": [],
 "fo": [],
+"fm": [],
 "nz": 2
 },
 {
 "id": "L_3akufuw",
 "r": 340,
-"o": 46,
+"o": 52,
 "ar": "كُفُوًا",
 "tr": "küfüven",
 "m": "denk, eş",
@@ -7048,12 +8470,13 @@
 "kok": "ك ف أ",
 "f": [],
 "fo": [],
+"fm": [],
 "nz": 2
 },
 {
 "id": "L_3afalaq",
 "r": 341,
-"o": 78,
+"o": 85,
 "ar": "فَلَقْ",
 "tr": "felak",
 "m": "tan yeri, sabah aydınlığı",
@@ -7063,12 +8486,13 @@
 "kok": "ف ل ق",
 "f": [],
 "fo": [],
+"fm": [],
 "nz": 6
 },
 {
 "id": "L_3agaAsiq",
 "r": 342,
-"o": 80,
+"o": 87,
 "ar": "غَاسِقْ",
 "tr": "ğâsik",
 "m": "karanlık (gece)",
@@ -7078,12 +8502,13 @@
 "kok": "غ س ق",
 "f": [],
 "fo": [],
+"fm": [],
 "nz": 6
 },
 {
 "id": "V_3awqb_3aI",
 "r": 343,
-"o": 82,
+"o": 89,
 "ar": "وَقَبَ",
 "tr": "vekabe",
 "m": "bastırmak, çökmek",
@@ -7093,12 +8518,13 @@
 "kok": "و ق ب",
 "f": [],
 "fo": [],
+"fm": [],
 "nz": 6
 },
 {
 "id": "L_3an_7eaf_7ea_60va_60t",
 "r": 344,
-"o": 83,
+"o": 90,
 "ar": "نَفَّاثَاتْ",
 "tr": "neffâsât",
 "m": "üfleyen (büyücü) kadınlar",
@@ -7108,12 +8534,13 @@
 "kok": "ن ف ث",
 "f": [],
 "fo": [],
+"fm": [],
 "nz": 6
 },
 {
 "id": "L_3aHaAsid",
 "r": 345,
-"o": 85,
+"o": 92,
 "ar": "حَاسِدْ",
 "tr": "hâsid",
 "m": "hasetçi, kıskanç",
@@ -7123,12 +8550,13 @@
 "kok": "ح س د",
 "f": [],
 "fo": [],
+"fm": [],
 "nz": 6
 },
 {
 "id": "L_3awasowaAs",
 "r": 346,
-"o": 72,
+"o": 79,
 "ar": "وَسْوَاسْ",
 "tr": "vesvâs",
 "m": "vesvese veren",
@@ -7138,12 +8566,13 @@
 "kok": "و س و س",
 "f": [],
 "fo": [],
+"fm": [],
 "nz": 5
 },
 {
 "id": "L_3axan_7eaAs",
 "r": 347,
-"o": 73,
+"o": 80,
 "ar": "خَنَّاسْ",
 "tr": "hannâs",
 "m": "sinsi, sinip kaçan",
@@ -7153,12 +8582,13 @@
 "kok": "خ ن س",
 "f": [],
 "fo": [],
+"fm": [],
 "nz": 5
 },
 {
 "id": "L_3asinap",
 "r": 348,
-"o": 162,
+"o": 170,
 "ar": "سِنَة",
 "tr": "sine",
 "m": "uyuklama",
@@ -7168,12 +8598,13 @@
 "kok": "و س ن",
 "f": [],
 "fo": [],
+"fm": [],
 "nz": 12
 },
 {
 "id": "V_3aAwd_3aI",
 "r": 349,
-"o": 180,
+"o": 188,
 "ar": "آدَ",
 "tr": "âde",
 "m": "ağır gelmek, yormak",
@@ -7183,7 +8614,296 @@
 "kok": "أ و د",
 "f": [],
 "fo": [],
+"fm": [],
 "nz": 12
+},
+{
+"id": "K_3aya",
+"r": 350,
+"o": 48,
+"ar": "يَـ",
+"tr": "ye-",
+"m": "o, onlar (şimdiki zaman)",
+"x": "Şimdiki ya da geniş zamandaki fiilin başında, işi “o”nun ya da “onlar”ın yaptığını gösterir: يَعْلَمُ bilir · يَعْلَمُونَ bilirler (sondaki ـُونَ “onlar”) · يَقُولُ der. Okunuşu sonraki harfe göre ye- ya da ya- olur; bazı fiillerde ötreyle okunur: يُؤْمِنُونَ inanırlar",
+"n": 0,
+"k": "onek",
+"kok": "",
+"f": [
+"يَشَآءُ",
+"يُؤْمِنُونَ",
+"يَعْلَمُونَ"
+],
+"fo": [
+"yeşâü",
+"yü’minûne",
+"ya’lemûne"
+],
+"fm": [
+"diler, ister",
+"inanırlar",
+"bilirler"
+],
+"nz": 2,
+"nf": 4927
+},
+{
+"id": "K_3ata",
+"r": 351,
+"o": 38,
+"ar": "تَـ",
+"tr": "te-",
+"m": "sen, siz ya da dişil o (şimdiki zaman)",
+"x": "Şimdiki ya da geniş zamandaki fiilin başında, işi “sen”in ya da “siz”in yaptığını gösterir: تَعْلَمُ bilirsin · تَعْلَمُونَ bilirsiniz (sondaki ـُونَ “siz”). Dişil “o” için de kullanılır: تَقُولُ dersin ya da (o kadın) der. Bazı fiillerde ötreyle okunur: تُؤْمِنُونَ inanırsınız",
+"n": 0,
+"k": "onek",
+"kok": "",
+"f": [
+"تَعْمَلُونَ",
+"تَعْلَمُونَ",
+"تَجْرِى"
+],
+"fo": [
+"ta’melûne",
+"ta’lemûne",
+"tecrî"
+],
+"fm": [
+"yaparsınız",
+"bilirsiniz",
+"(o, dişil) akar; ırmaklar akar"
+],
+"nz": 1,
+"nf": 2390
+},
+{
+"id": "K_3ana",
+"r": 352,
+"o": 15,
+"ar": "نَـ",
+"tr": "ne-",
+"m": "biz (şimdiki zaman)",
+"x": "Şimdiki ya da geniş zamandaki fiilin başında, işi “biz”im yaptığımızı gösterir: نَعْبُدُ kulluk ederiz · نَسْتَعِينُ yardım dileriz. Okunuşu sonraki harfe göre ne- ya da na- olur (na’büdü); bazı fiillerde ötreyle okunur: نُؤْمِنُ inanırız",
+"n": 0,
+"k": "onek",
+"kok": "",
+"f": [
+"نَجْزِى",
+"نَشَآءُ",
+"نُؤْمِنَ"
+],
+"fo": [
+"neczî",
+"neşâü",
+"nü’mine"
+],
+"fm": [
+"karşılığını veririz",
+"dileriz",
+"inanmamız, inanalım"
+],
+"nz": 0,
+"nf": 597
+},
+{
+"id": "K_3aa",
+"r": 353,
+"o": 36,
+"ar": "أَـ",
+"tr": "e-",
+"m": "ben (şimdiki zaman)",
+"x": "Şimdiki ya da geniş zamandaki fiilin başında, işi “ben”im yaptığımı gösterir: أَعْبُدُ kulluk ederim · أَعُوذُ sığınırım · أَعْلَمُ bilirim. Bazı fiillerde ötreyle okunur: أُرِيدُ isterim. Soru eki أَ (…mı?) başka bir harftir",
+"n": 0,
+"k": "onek",
+"kok": "",
+"f": [
+"أَخَافُ",
+"أَكُونَ",
+"أَعْلَمُ"
+],
+"fo": [
+"ehâfü",
+"ekûne",
+"a’lemü"
+],
+"fm": [
+"korkarım",
+"olmam, olayım",
+"bilirim"
+],
+"nz": 1,
+"nf": 424
+},
+{
+"id": "B_3aII",
+"r": 354,
+"o": 57,
+"ar": "فَعَّلَ",
+"tr": "fa’’ale",
+"m": "ettirme, pekiştirme",
+"x": "Kökün ortadaki harfi şeddeli okunur. Fiile ettirme ya da pekiştirme anlamı katar: عَلِمَ bildi → عَلَّمَ öğretti · كَذَبَ yalan söyledi → كَذَّبَ yalanladı. Aynı kökten: صَلَاة namaz → صَلَّى namaz kıldı. Şimdiki zamanda başı ötreli okunur: يُكَذِّبُ yalanlar",
+"n": 0,
+"k": "kalip",
+"kok": "",
+"f": [
+"كَذَّبُوا۟",
+"حَرَّمَ",
+"قَدَّمَتْ"
+],
+"fo": [
+"kezzebû",
+"harrame",
+"kaddemet"
+],
+"fm": [
+"yalanladılar",
+"haram kıldı, yasakladı",
+"(o, dişil) önden gönderdi"
+],
+"nz": 3,
+"nf": 1245
+},
+{
+"id": "B_3aIII",
+"r": 355,
+"o": 145,
+"ar": "فَاعَلَ",
+"tr": "fâ’ale",
+"m": "biriyle karşılıklı",
+"x": "İlk harften sonra uzatma elifi gelir. İşin biriyle karşılıklı yapıldığını gösterir: قَتَلَ öldürdü → قَاتَلَ savaştı · رَأَى gördü → يُرَاءُونَ gösteriş yaparlar (kendilerini insanlara gösterirler). Şimdiki zamanda başı ötreli okunur: يُقَاتِلُونَ savaşırlar",
+"n": 0,
+"k": "kalip",
+"kok": "",
+"f": [
+"نَادَىٰ",
+"يُسَٰرِعُونَ",
+"هَاجَرُوا۟"
+],
+"fo": [
+"nâdâ",
+"yüsâri’ûne",
+"hâcerû"
+],
+"fm": [
+"seslendi",
+"yarışırlar, koşuşurlar",
+"hicret ettiler, göç ettiler"
+],
+"nz": 10,
+"nf": 323
+},
+{
+"id": "B_3aIV",
+"r": 356,
+"o": 25,
+"ar": "أَفْعَلَ",
+"tr": "ef’ale",
+"m": "ettirme, verme",
+"x": "Başa أَ gelir, kökün ilk harfi cezimli okunur. Fiile ettirme ya da verme anlamı katar: خَرَجَ çıktı → أَخْرَجَ çıkardı · نَزَلَ indi → أَنْزَلَ indirdi · نِعْمَة nimet → أَنْعَمَ nimet verdi. Şimdiki zamanda أَ düşer, başı ötreli okunur: يُخْرِجُ çıkarır · يُؤْمِنُونَ inanırlar",
+"n": 0,
+"k": "kalip",
+"kok": "",
+"f": [
+"ءَامَنُوا۟",
+"أُنْزِلَ",
+"أَرْسَلْنَا"
+],
+"fo": [
+"âmenû",
+"ünzile",
+"erselnâ"
+],
+"fm": [
+"inandılar, iman ettiler",
+"indirildi",
+"gönderdik"
+],
+"nz": 0,
+"nf": 3362
+},
+{
+"id": "B_3aV",
+"r": 357,
+"o": 358,
+"ar": "تَفَعَّلَ",
+"tr": "tefa’’ale",
+"m": "kendine dönük (-lenme)",
+"x": "Başa تَـ gelir, ortadaki harf şeddeli okunur. İş çoğu zaman yapanın kendisine döner: ذَكَرَ andı → تَذَكَّرَ öğüt aldı · عَلَّمَ öğretti → يَتَعَلَّمُونَ öğrenirler · تَوَكَّلْتُ dayandım, güvendim. Şimdiki zamanda: يَتَذَكَّرُ öğüt alır",
+"n": 0,
+"k": "kalip",
+"kok": "",
+"f": [
+"تَذَكَّرُونَ",
+"يَتَفَكَّرُونَ",
+"تَبَيَّنَ"
+],
+"fo": [
+"tezekkerûne",
+"yetefekkerûne",
+"tebeyyene"
+],
+"fm": [
+"öğüt alırsınız, düşünürsünüz",
+"düşünürler",
+"açığa çıktı, belli oldu"
+],
+"nf": 317
+},
+{
+"id": "B_3aVIII",
+"r": 358,
+"o": 226,
+"ar": "اِفْتَعَلَ",
+"tr": "ifte’ale",
+"m": "kendisi için edinme",
+"x": "Başta اِ okunur, ilk harften sonra تَ gelir. İş, yapanın kendisi için yapılır: أَخَذَ aldı → اِتَّخَذَ edindi · وَقَى korudu → اِتَّقَى kendini korudu, sakındı · تَبِعَ ardından gitti → اِتَّبَعَ uydu. Bazı köklerde تَ ilk harfle kaynaşır ve şeddeli okunur: اِتَّقَى، اِتَّخَذَ. Şimdiki zamanda: يَتَّقُونَ sakınırlar",
+"n": 0,
+"k": "kalip",
+"kok": "",
+"f": [
+"تَتَّقُونَ",
+"يَفْتَرُونَ",
+"اِتَّخَذُوا۟"
+],
+"fo": [
+"tettekûne",
+"yefterûne",
+"ittehazû"
+],
+"fm": [
+"sakınırsınız",
+"uydururlar (yalan)",
+"edindiler"
+],
+"nf": 947
+},
+{
+"id": "B_3aX",
+"r": 359,
+"o": 18,
+"ar": "اِسْتَفْعَلَ",
+"tr": "istef’ale",
+"m": "isteme, dileme",
+"x": "Başa اِسْتَـ gelir. Çoğu zaman bir şeyi istemeyi bildirir: غَفَرَ bağışladı → اِسْتَغْفَرَ bağışlanma diledi · نَسْتَعِينُ yardım dileriz. Bazen “öyle olmak, öyle davranmak”: اِسْتَقَامَ dosdoğru oldu · اِسْتَكْبَرَ büyüklük tasladı. Fâtiha’daki اَلْمُسْتَقِيمَ dosdoğru da bu kalıptandır",
+"n": 0,
+"k": "kalip",
+"kok": "",
+"f": [
+"يَسْتَطِيعُونَ",
+"يَسْتَهْزِءُونَ",
+"اِسْتَكْبَرُوا۟"
+],
+"fo": [
+"yestatî’ûne",
+"yestehziûne",
+"istekberû"
+],
+"fm": [
+"güç yetirirler",
+"alay ederler",
+"büyüklendiler, büyüklük tasladılar"
+],
+"nz": 0,
+"nf": 363
 }
 ],
 "notOkunus": {
@@ -7254,7 +8974,7 @@
 "رَبُّكَ": "rabbüke",
 "إِلَيْكَ": "ileyke",
 "لَكَ": "leke",
-"ـِي": "-y",
+"ـِي": "-î",
 "ـنِي": "-nî",
 "رَبِّي": "rabbî",
 "إِنِّي": "innî",
@@ -8076,6 +9796,46 @@
 "سِنَة": "sineh",
 "لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ": "lâ te’huzühü sinetün ve lâ nevmün",
 "آدَ": "âde",
+"يَـ": "ye-",
+"ـُونَ": "-ûne",
+"تَـ": "te-",
+"تَعْلَمُ": "ta’lemü",
+"تَعْلَمُونَ": "ta’lemûne",
+"تَقُولُ": "tekûlü",
+"تُؤْمِنُونَ": "tü’minûne",
+"نَـ": "ne-",
+"نَسْتَعِينُ": "neste’înü",
+"نُؤْمِنُ": "nü’minü",
+"أَـ": "e-",
+"أَعْبُدُ": "a’büdü",
+"أَعُوذُ": "e’ûzü",
+"أَعْلَمُ": "a’lemü",
+"أُرِيدُ": "ürîdü",
+"فَعَّلَ": "fa’ale",
+"عَلَّمَ": "alleme",
+"كَذَبَ": "kezebe",
+"يُكَذِّبُ": "yükezzibü",
+"فَاعَلَ": "fâ’ale",
+"يُرَاءُونَ": "yürâûne",
+"يُقَاتِلُونَ": "yukâtilûne",
+"أَفْعَلَ": "ef’ale",
+"نَزَلَ": "nezele",
+"يُخْرِجُ": "yuhricü",
+"تَفَعَّلَ": "tefa’ale",
+"يَتَعَلَّمُونَ": "yete’allemûne",
+"تَوَكَّلْتُ": "tevekkeltü",
+"يَتَذَكَّرُ": "yetezekkeru",
+"اِفْتَعَلَ": "ifte’ale",
+"اِ": "i",
+"تَ": "te",
+"تَبِعَ": "tebi’a",
+"اِتَّقَى، اِتَّخَذَ": "ittekâ, ittehaze",
+"يَتَّقُونَ": "yettekûne",
+"اِسْتَفْعَلَ": "istef’ale",
+"اِسْتَـ": "iste-",
+"اِسْتَقَامَ": "istakâme",
+"اِسْتَكْبَرَ": "istekbera",
+"اَلْمُسْتَقِيمَ": "el-müstakîme",
 "وَقَالُوا۟": "ve kâlû",
 "قَالُوا۟": "kâlû",
 "كِتَٰبٌ": "kitâbün",
@@ -8096,13 +9856,7 @@
 "قُلْتُ": "kultü",
 "قُلْنَا": "kulnâ",
 "قُلْتُمْ": "kultüm",
-"يَـ": "ye-",
-"تَـ": "te-",
-"نَـ": "ne-",
-"تَعْلَمُ": "ta’lemü",
 "نَعْلَمُ": "na’lemü",
-"أَعْلَمُ": "a’lemü",
-"تَعْلَمُونَ": "ta’lemûne",
 "لَمْ، لَنْ، أَنْ": "lem, len, en",
 "فِى، مِنْ، عَلَىٰ، إِلَى، عَنْ": "fî, min, alâ, ilâ, an",
 "بِـ، لِـ": "bi-, li-",
@@ -8156,7 +9910,6 @@
 "مُـ": "mü-",
 "مُؤْمِنٌ": "mü’minün",
 "مُبِينٌ": "mübînün",
-"نَزَلَ": "nezele",
 "عَلَّمَ": "alleme",
 "أَ، تَ، اِسْتَ": "e, te, iste",
 "كَانُوا۟ يَعْمَلُونَ": "kânû ya’melûne",

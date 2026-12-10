@@ -263,7 +263,7 @@ A = {
 'V:Ewn:X': ('اِسْتَعَانَ', 'iste’âne', 'yardım dilemek', 'وَإِيَّاكَ نَسْتَعِينُ ve yalnız senden yardım dileriz · اسْتَعِينُوا بِالصَّبْرِ sabırla yardım dileyin'),
 'L:Sira`T': ('صِرَاط', 'sırât', 'yol', 'الصِّرَاطَ الْمُسْتَقِيمَ dosdoğru yol · Mushaf yazımında صِرَٰط'),
 'L:m~usotaqiym': ('مُسْتَقِيم', 'müstakîm', 'dosdoğru', 'صِرَاطٍ مُسْتَقِيمٍ dosdoğru bir yol · Kökü ق و م (ayakta durmak)'),
-'V:nEm:IV': ('أَنْعَمَ', 'en’ame', 'nimet vermek', 'أَنْعَمْتَ عَلَيْهِمْ onlara nimet verdin · Aynı kökten نِعْمَة nimet'),
+'V:nEm:IV': ('أَنْعَمَ', 'en’ame', 'nimet vermek', 'أَنْعَمْتَ عَلَيْهِمْ onlara nimet verdin'),
 'L:magoDuwb': ('مَغْضُوب', 'mağdûb', 'gazaba uğramış', 'غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ gazaba uğrayanların değil · Kökü غ ض ب (öfkelenmek)'),
 'L:DaA^l~': ('ضَالّ', 'dâll', 'sapmış, yolunu şaşırmış', 'وَلَا الضَّالِّينَ sapıtanların da değil · Çoğulu الضَّالُّونَ / الضَّالِّينَ'),
 # Fîl
@@ -301,7 +301,7 @@ A = {
 # Kevser
 'V:ETw:IV': ('أَعْطَى', 'a’tâ', 'vermek', 'إِنَّا أَعْطَيْنَاكَ الْكَوْثَرَ şüphesiz biz sana Kevser’i verdik · Mushaf yazımında أَعْطَيْنَٰكَ'),
 'L:kawovar': ('كَوْثَر', 'Kevser', 'Kevser; pek çok hayır', 'إِنَّا أَعْطَيْنَاكَ الْكَوْثَرَ biz sana Kevser’i verdik'),
-'V:Slw:II': ('صَلَّى', 'sallâ', 'namaz kılmak; salât etmek', 'فَصَلِّ لِرَبِّكَ Rabbin için namaz kıl · Aynı kökten صَلَاة namaz'),
+'V:Slw:II': ('صَلَّى', 'sallâ', 'namaz kılmak; salât etmek', 'فَصَلِّ لِرَبِّكَ Rabbin için namaz kıl'),
 'V:nHr:I': ('نَحَرَ', 'nehara', 'kurban kesmek', 'فَصَلِّ لِرَبِّكَ وَانْحَرْ Rabbin için namaz kıl, kurban kes'),
 'L:$aAni}': ('شَانِئ', 'şâni’', 'kin besleyen', 'إِنَّ شَانِئَكَ هُوَ الْأَبْتَرُ sana kin besleyen, soyu kesik olanın ta kendisidir'),
 'L:>aboTar': ('أَبْتَر', 'ebter', 'soyu kesik, adı sanı unutulan', 'هُوَ الْأَبْتَرُ soyu kesik olan odur'),
@@ -312,7 +312,7 @@ A = {
 'L:fatoH': ('فَتْح', 'feth', 'fetih, zafer', 'نَصْرُ اللَّهِ وَالْفَتْحُ Allah’ın yardımı ve fetih'),
 'L:fawoj': ('فَوْج', 'fevc', 'bölük, grup', 'أَفْوَاجًا akın akın, bölük bölük · Çoğulu أَفْوَاج'),
 'V:sbH:II': ('سَبَّحَ', 'sebbeha', 'tesbih etmek', 'فَسَبِّحْ بِحَمْدِ رَبِّكَ Rabbini överek tesbih et · Allah’ı her eksiklikten uzak tutmak; سُبْحَانَ اللَّهِ aynı köktendir'),
-'V:gfr:X': ('اِسْتَغْفَرَ', 'istağfera', 'bağışlanma dilemek', 'وَاسْتَغْفِرْهُ O’ndan bağışlanma dile · Aynı kökten غَفَرَ bağışlamak'),
+'V:gfr:X': ('اِسْتَغْفَرَ', 'istağfera', 'bağışlanma dilemek', 'وَاسْتَغْفِرْهُ O’ndan bağışlanma dile'),
 'L:taw~aAb': ('تَوَّاب', 'tevvâb', 'tövbeleri çok kabul eden', 'إِنَّهُ كَانَ تَوَّابًا O, tövbeleri daima kabul edendir'),
 # Tebbet
 'V:tbb:I': ('تَبَّ', 'tebbe', 'kurumak, helak olmak', 'تَبَّتْ يَدَا أَبِي لَهَبٍ وَتَبَّ Ebû Leheb’in elleri kurusun; kurudu da'),
@@ -327,7 +327,7 @@ A = {
 'L:masad': ('مَسَد', 'mesed', 'hurma lifi', 'حَبْلٌ مِنْ مَسَدٍ hurma lifinden bükülmüş bir ip'),
 # İhlâs
 'L:S~amad': ('صَمَد', 'Samed', 'her şeyin kendisine muhtaç olduğu', 'اللَّهُ الصَّمَدُ Allah Samed’dir: hiçbir şeye muhtaç değildir, her şey O’na muhtaçtır'),
-'V:wld:I': ('وَلَدَ', 'velede', 'doğurmak; (edilgen) doğmak', 'لَمْ يَلِدْ وَلَمْ يُولَدْ doğurmamış ve doğmamıştır · Aynı kökten وَلَد çocuk'),
+'V:wld:I': ('وَلَدَ', 'velede', 'doğurmak; (edilgen) doğmak', 'لَمْ يَلِدْ وَلَمْ يُولَدْ doğurmamış ve doğmamıştır'),
 'L:kufuw': ('كُفُوًا', 'küfüven', 'denk, eş', 'وَلَمْ يَكُنْ لَهُ كُفُوًا أَحَدٌ hiçbir şey O’na denk değildir'),
 # Felak
 'V:Ew*:I': ('عَاذَ', 'âze', 'sığınmak', 'أَعُوذُ بِرَبِّ الْفَلَقِ tan yerini ağartan Rabbe sığınırım · أَعُوذُ بِاللَّهِ Allah’a sığınırım'),
@@ -348,7 +348,7 @@ A = {
 'L:jin~ap': ('جِنَّة', 'cinne', 'cinler; delilik', 'مِنَ الْجِنَّةِ وَالنَّاسِ cinlerden ve insanlardan · مِنْ جِنَّةٍ delilikten (bazı ayetlerde)'),
 # Rabbenâ duaları (Bakara 201, İbrâhîm 41)
 'L:Hasanap': ('حَسَنَة', 'hasene', 'iyilik, güzellik', 'فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً dünyada da iyilik, ahirette de iyilik · Karşıtı سَيِّئَة kötülük'),
-'V:wqy:I': ('وَقَى', 'vekâ', 'korumak', 'وَقِنَا عَذَابَ النَّارِ bizi ateşin azabından koru · Aynı kökten اتَّقَى sakınmak'),
+'V:wqy:I': ('وَقَى', 'vekâ', 'korumak', 'وَقِنَا عَذَابَ النَّارِ bizi ateşin azabından koru'),
 'L:wa`liday': ('وَالِدَيْن', 'vâlideyn', 'anne baba; baba (vâlid), anne (vâlide)', 'وَلِوَالِدَيَّ ve anneme babama · بِالْوَالِدَيْنِ إِحْسَانًا anne babaya iyilik'),
 'V:qwm:I': ('قَامَ', 'kâme', 'kalkmak, ayakta durmak; (kıyamet) kopmak', 'يَوْمَ يَقُومُ الْحِسَابُ hesabın görüleceği gün · وَيَوْمَ تَقُومُ السَّاعَةُ kıyametin kopacağı gün'),
 'L:HisaAb': ('حِسَاب', 'hisâb', 'hesap', 'يَوْمَ يَقُومُ الْحِسَابُ hesap görülecek gün · سَرِيعُ الْحِسَابِ hesabı çabuk gören'),
@@ -367,6 +367,29 @@ A = {
 'V:Awd:I': ('آدَ', 'âde', 'ağır gelmek, yormak', 'وَلَا يَئُودُهُ حِفْظُهُمَا onları gözetmek O’na ağır gelmez'),
 'L:HifoZ': ('حِفْظ', 'hıfz', 'koruma, gözetme', 'وَلَا يَئُودُهُ حِفْظُهُمَا onları gözetmek O’na ağır gelmez'),
 'L:Ealiy~': ('عَلِيّ', 'aliyy', 'yüce', 'وَهُوَ الْعَلِيُّ الْعَظِيمُ O yücedir, büyüktür · el-Aliyy: Allah’ın adı'),
+# ---- fiilin parcalari: ayri kart, Kur'an'daki pay hesabina katilmaz ----
+# simdiki/genis zamanin kisi harfleri
+'K:ya': ('يَـ', 'ye-', 'o, onlar (şimdiki zaman)',
+         'Şimdiki ya da geniş zamandaki fiilin başında, işi “o”nun ya da “onlar”ın yaptığını gösterir: يَعْلَمُ bilir · يَعْلَمُونَ bilirler (sondaki ـُونَ “onlar”) · يَقُولُ der. Okunuşu sonraki harfe göre ye- ya da ya- olur; bazı fiillerde ötreyle okunur: يُؤْمِنُونَ inanırlar'),
+'K:ta': ('تَـ', 'te-', 'sen, siz ya da dişil o (şimdiki zaman)',
+         'Şimdiki ya da geniş zamandaki fiilin başında, işi “sen”in ya da “siz”in yaptığını gösterir: تَعْلَمُ bilirsin · تَعْلَمُونَ bilirsiniz (sondaki ـُونَ “siz”). Dişil “o” için de kullanılır: تَقُولُ dersin ya da (o kadın) der. Bazı fiillerde ötreyle okunur: تُؤْمِنُونَ inanırsınız'),
+'K:na': ('نَـ', 'ne-', 'biz (şimdiki zaman)',
+         'Şimdiki ya da geniş zamandaki fiilin başında, işi “biz”im yaptığımızı gösterir: نَعْبُدُ kulluk ederiz · نَسْتَعِينُ yardım dileriz. Okunuşu sonraki harfe göre ne- ya da na- olur (na’büdü); bazı fiillerde ötreyle okunur: نُؤْمِنُ inanırız'),
+'K:a': ('أَـ', 'e-', 'ben (şimdiki zaman)',   # soru eki أَ (P:a) ile karismasin diye on ek cizgisiyle
+        'Şimdiki ya da geniş zamandaki fiilin başında, işi “ben”im yaptığımı gösterir: أَعْبُدُ kulluk ederim · أَعُوذُ sığınırım · أَعْلَمُ bilirim. Bazı fiillerde ötreyle okunur: أُرِيدُ isterim. Soru eki أَ (…mı?) başka bir harftir'),
+# turemis fiil kaliplari: uc harfli koke eklenen harfler anlama yon verir (kalip, gecmis zamanda “o” bicimiyle yazilir)
+'B:II': ('فَعَّلَ', 'fa’’ale', 'ettirme, pekiştirme',
+         'Kökün ortadaki harfi şeddeli okunur. Fiile ettirme ya da pekiştirme anlamı katar: عَلِمَ bildi → عَلَّمَ öğretti · كَذَبَ yalan söyledi → كَذَّبَ yalanladı. Aynı kökten: صَلَاة namaz → صَلَّى namaz kıldı. Şimdiki zamanda başı ötreli okunur: يُكَذِّبُ yalanlar'),
+'B:III': ('فَاعَلَ', 'fâ’ale', 'biriyle karşılıklı',
+          'İlk harften sonra uzatma elifi gelir. İşin biriyle karşılıklı yapıldığını gösterir: قَتَلَ öldürdü → قَاتَلَ savaştı · رَأَى gördü → يُرَاءُونَ gösteriş yaparlar (kendilerini insanlara gösterirler). Şimdiki zamanda başı ötreli okunur: يُقَاتِلُونَ savaşırlar'),
+'B:IV': ('أَفْعَلَ', 'ef’ale', 'ettirme, verme',
+         'Başa أَ gelir, kökün ilk harfi cezimli okunur. Fiile ettirme ya da verme anlamı katar: خَرَجَ çıktı → أَخْرَجَ çıkardı · نَزَلَ indi → أَنْزَلَ indirdi · نِعْمَة nimet → أَنْعَمَ nimet verdi. Şimdiki zamanda أَ düşer, başı ötreli okunur: يُخْرِجُ çıkarır · يُؤْمِنُونَ inanırlar'),
+'B:V': ('تَفَعَّلَ', 'tefa’’ale', 'kendine dönük (-lenme)',
+        'Başa تَـ gelir, ortadaki harf şeddeli okunur. İş çoğu zaman yapanın kendisine döner: ذَكَرَ andı → تَذَكَّرَ öğüt aldı · عَلَّمَ öğretti → يَتَعَلَّمُونَ öğrenirler · تَوَكَّلْتُ dayandım, güvendim. Şimdiki zamanda: يَتَذَكَّرُ öğüt alır'),
+'B:VIII': ('اِفْتَعَلَ', 'ifte’ale', 'kendisi için edinme',
+           'Başta اِ okunur, ilk harften sonra تَ gelir. İş, yapanın kendisi için yapılır: أَخَذَ aldı → اِتَّخَذَ edindi · وَقَى korudu → اِتَّقَى kendini korudu, sakındı · تَبِعَ ardından gitti → اِتَّبَعَ uydu. Bazı köklerde تَ ilk harfle kaynaşır ve şeddeli okunur: اِتَّقَى، اِتَّخَذَ. Şimdiki zamanda: يَتَّقُونَ sakınırlar'),
+'B:X': ('اِسْتَفْعَلَ', 'istef’ale', 'isteme, dileme',
+        'Başa اِسْتَـ gelir. Çoğu zaman bir şeyi istemeyi bildirir: غَفَرَ bağışladı → اِسْتَغْفَرَ bağışlanma diledi · نَسْتَعِينُ yardım dileriz. Bazen “öyle olmak, öyle davranmak”: اِسْتَقَامَ dosdoğru oldu · اِسْتَكْبَرَ büyüklük tasladı. Fâtiha’daki الْمُسْتَقِيمَ dosdoğru da bu kalıptandır'),
 }
 
 OZEL = {'L:{ll~ah', 'L:muwsaY`', 'L:firoEawon', 'L:<ibora`hiym', 'L:qurayo$'}
@@ -379,6 +402,8 @@ HARF = {'L:min','L:maA','L:laA','L:fiY','L:<in~','L:{l~a*iY','L:EalaY`','L:man',
 
 def kategori(k):
     if k[:2] in ('P:', 'S:'): return 'ek'
+    if k.startswith('K:'): return 'onek'    # simdiki zamanin kisi harfi
+    if k.startswith('B:'): return 'kalip'   # turemis fiil kalibi
     if k.startswith('R:') or k in ZAMIR: return 'zamir'
     if k.startswith('V:'): return 'fiil'
     if k in OZEL: return 'ozel'

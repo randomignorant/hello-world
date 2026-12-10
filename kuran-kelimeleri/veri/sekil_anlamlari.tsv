@@ -1,0 +1,787 @@
+# Kartlardaki “Kur’an’daki şekilleri” için anlamlar (build.py okur; eksik ya da fazla satır derlemeyi durdurur).
+# Sütunlar: kart (birim anahtarı)	kelime	şekil	okunuş (bilgi için)	anlam
+P:bi	بِ	بِهِۦ	bihî	onunla, ona
+P:bi	بِ	بِمَا	bimâ	-dığı şeye; -dığı için
+P:bi	بِ	بِاللَّهِ	billâhi	Allah’a, Allah ile
+L:{som	اِسْمْ	اِسْمَ	isme	adını
+L:{som	اِسْمْ	بِسْمِ	bismi	adıyla
+L:{som	اِسْمْ	اِسْمُهُۥ	ismühû	onun adı
+L:{ll~ah	اَللّٰهْ	اَللَّهِ	Allâhi	Allah’ın; Allah’a
+L:{ll~ah	اَللّٰهْ	بِاللَّهِ	billâhi	Allah’a, Allah ile
+L:{ll~ah	اَللّٰهْ	لِلَّهِ	lillâhi	Allah için, Allah’a
+L:r~aHoma`n	اَلرَّحْمٰنْ	اَلرَّحْمَٰنِ	er-rahmâni	Rahmân (olan)
+L:r~aHoma`n	اَلرَّحْمٰنْ	لِلرَّحْمَٰنِ	lir-rahmâni	Rahmân için, Rahmân’a
+L:r~aHoma`n	اَلرَّحْمٰنْ	بِالرَّحْمَٰنِ	bir-rahmâni	Rahmân’a
+L:r~aHiym	رَحِيمْ	رَحِيمٌ	rahîmün	çok merhametli(dir)
+L:r~aHiym	رَحِيمْ	اَلرَّحِيمُ	er-rahîmü	çok merhametli olan
+L:r~aHiym	رَحِيمْ	رَحِيمًا	rahîmen	çok merhametli
+L:Hamod	حَمْدْ	اَلْحَمْدُ	el-hamdü	hamd, övgü (bütün övgü)
+L:Hamod	حَمْدْ	بِحَمْدِ	bihamdi	hamdiyle (…’ı överek)
+L:Hamod	حَمْدْ	بِحَمْدِهِۦ	bihamdihî	O’nu överek
+P:li	لِ	لَهُمْ	lehüm	onlar için, onlara
+P:li	لِ	لَهُۥ	lehû	onun için, ona; onundur
+P:li	لِ	لَكُمْ	leküm	sizin için, size
+L:rab~	رَبّ	رَبِّ	rabbi	Rabbi (…’in Rabbi); Rabbim!
+L:rab~	رَبّ	رَبِّكَ	rabbike	Rabbinin, Rabbine
+L:rab~	رَبّ	رَبِّى	rabbî	Rabbim
+L:Ea`lamiyn	عَالَمِينْ	اَلْعَٰلَمِينَ	el-âlemîne	âlemler(in)
+L:Ea`lamiyn	عَالَمِينْ	لِلْعَٰلَمِينَ	lil-âlemîne	âlemler için, âlemlere
+L:yawom	يَوْمْ	يَوْمَ	yevme	günü, gün
+L:yawom	يَوْمْ	اَلْيَوْمَ	el-yevme	bugün
+L:yawom	يَوْمْ	أَيَّامٍ	eyyâmin	günler
+L:diyn	دِينْ	اَلدِّينِ	ed-dîni	din; hesap (günü)
+L:diyn	دِينْ	دِينَهُمْ	dînehüm	dinlerini
+L:diyn	دِينْ	دِينِكُمْ	dîniküm	dininiz
+L:<iy~aA	إِيَّا	إِيَّاهُ	iyyâhü	yalnız onu
+L:<iy~aA	إِيَّا	وَإِيَّاكُمْ	ve iyyâküm	ve yalnız sizi
+L:<iy~aA	إِيَّا	وَإِيَّٰىَ	ve iyyâye	ve yalnız beni
+S:2MS	ـكَ	رَبِّكَ	rabbike	Rabbinin, Rabbine
+S:2MS	ـكَ	إِلَيْكَ	ileyke	sana
+S:2MS	ـكَ	لَكَ	leke	senin için, sana
+K:na	نَـ	نَجْزِى	neczî	karşılığını veririz
+K:na	نَـ	نَشَآءُ	neşâü	dileriz
+K:na	نَـ	نُؤْمِنَ	nü’mine	inanmamız, inanalım
+V:Ebd:I	عَبَدَ	تَعْبُدُونَ	ta’büdûne	ibadet edersiniz
+V:Ebd:I	عَبَدَ	اُعْبُدُوا۟	u’büdû	ibadet edin!
+V:Ebd:I	عَبَدَ	يَعْبُدُ	ya’büdü	ibadet eder
+P:wa	وَ	وَلَا	ve lâ	ve (… da) değil, ve -me
+P:wa	وَ	وَمَا	ve mâ	ve … değil; ve -dığı şey
+P:wa	وَ	وَاللَّهُ	vallâhü	ve Allah
+B:X	اِسْتَفْعَلَ	يَسْتَطِيعُونَ	yestatî’ûne	güç yetirirler
+B:X	اِسْتَفْعَلَ	يَسْتَهْزِءُونَ	yestehziûne	alay ederler
+B:X	اِسْتَفْعَلَ	اِسْتَكْبَرُوا۟	istekberû	büyüklendiler, büyüklük tasladılar
+V:hdy:I	هَدَى	يَهْدِى	yehdî	doğru yola iletir
+V:hdy:I	هَدَى	يَهْدِ	yehdi	doğru yola iletir(se) (kısalmış)
+V:hdy:I	هَدَى	هَدَىٰنَا	hedânâ	bizi doğru yola iletti
+S:1P	ـنَا	إِنَّا	innâ	şüphesiz biz
+S:1P	ـنَا	لَنَا	lenâ	bizim için, bize
+S:1P	ـنَا	بِـَٔايَٰتِنَا	bi’âyâtinâ	ayetlerimize, ayetlerimizle
+L:Sira`T	صِرَاطْ	صِرَٰطٍ	sırâtın	bir yol(a)
+L:Sira`T	صِرَاطْ	صِرَٰطًا	sırâtan	bir yol
+L:Sira`T	صِرَاطْ	اَلصِّرَٰطَ	es-sırâta	yolu, o yolu
+L:m~usotaqiym	مُسْتَقِيمْ	مُسْتَقِيمٍ	müstakîmin	dosdoğru (bir yola)
+L:m~usotaqiym	مُسْتَقِيمْ	مُسْتَقِيمًا	müstakîmen	dosdoğru (bir yol)
+L:m~usotaqiym	مُسْتَقِيمْ	اَلْمُسْتَقِيمَ	el-müstakîme	dosdoğru olan
+L:{l~a*iY	اَلَّذِي	اَلَّذِينَ	ellezîne	-anlar, onlar ki
+L:{l~a*iY	اَلَّذِي	اَلَّذِى	ellezî	-an, o kimse ki
+L:{l~a*iY	اَلَّذِي	لِلَّذِينَ	lillezîne	-anlar için, -anlara
+B:IV	أَفْعَلَ	ءَامَنُوا۟	âmenû	inandılar, iman ettiler
+B:IV	أَفْعَلَ	أُنْزِلَ	ünzile	indirildi
+B:IV	أَفْعَلَ	أَرْسَلْنَا	erselnâ	gönderdik
+V:nEm:IV	أَنْعَمَ	أَنْعَمَ	en’ame	nimet verdi
+V:nEm:IV	أَنْعَمَ	أَنْعَمْتُ	en’amtü	nimet verdim
+V:nEm:IV	أَنْعَمَ	أَنْعَمْنَا	en’amnâ	nimet verdik
+L:EalaY`	عَلَى	عَلَىٰ	alâ	üzerine, -e
+L:EalaY`	عَلَى	عَلَيْهِ	aleyhi	onun üzerine, ona
+L:EalaY`	عَلَى	عَلَيْهِمْ	aleyhim	onların üzerine, onlara
+S:3MP	ـهُمْ	لَهُمْ	lehüm	onlar için, onlara
+S:3MP	ـهُمْ	عَلَيْهِمْ	aleyhim	onların üzerine, onlara
+S:3MP	ـهُمْ	مِنْهُمْ	minhüm	onlardan
+L:gayor	غَيْرْ	بِغَيْرِ	biğayri	-sız, olmaksızın
+L:gayor	غَيْرْ	غَيْرَ	ğayra	başka; -den başkası
+L:gayor	غَيْرْ	غَيْرُهُۥٓ	ğayruhû	O’ndan başkası
+L:laA	لَا	لَا	lâ	hayır; değil, yok; -me!
+L:laA	لَا	أَفَلَا	efelâ	-mez mi? (akıl etmez misiniz?)
+L:laA	لَا	أَلَّا	ellâ	-memek, -memesi için
+L:DaA^l~	ضَالّ	اَلضَّآلِّينَ	ed-dâllîne	sapmışlar(ın)
+L:DaA^l~	ضَالّ	اَلضَّآلُّونَ	ed-dâllûne	sapmışlar
+V:qwl:I	قَالَ	قَالَ	kâle	dedi
+V:qwl:I	قَالَ	قُلْ	kul	de!
+V:qwl:I	قَالَ	قَالُوا۟	kâlû	dediler
+L:yaA	يَا	يَٰٓأَيُّهَا	yâ eyyühâ	ey!
+L:yaA	يَا	يَٰقَوْمِ	yâ kavmi	ey kavmim!
+L:yaA	يَا	يَٰٓأَهْلَ	yâ ehle	ey … ehli!
+L:kaAfir	كَافِرْ	اَلْكَٰفِرِينَ	el-kâfirîne	kâfirler(i), kâfirlere
+L:kaAfir	كَافِرْ	لِلْكَٰفِرِينَ	lil-kâfirîne	kâfirler için, kâfirlere
+L:kaAfir	كَافِرْ	اَلْكَٰفِرُونَ	el-kâfirûne	kâfirler
+K:a	أَـ	أَخَافُ	ehâfü	korkarım
+K:a	أَـ	أَكُونَ	ekûne	olmam, olayım
+K:a	أَـ	أَعْلَمُ	a’lemü	bilirim
+L:maA	مَا	مَا	mâ	şey; değil; ne?
+L:maA	مَا	بِمَا	bimâ	-dığı şeye; -dığı için
+L:maA	مَا	إِنَّمَا	innemâ	ancak, sadece
+K:ta	تَـ	تَعْمَلُونَ	ta’melûne	yaparsınız
+K:ta	تَـ	تَعْلَمُونَ	ta’lemûne	bilirsiniz
+K:ta	تَـ	تَجْرِى	tecrî	(o, dişil) akar; ırmaklar akar
+R:2MP	أَنْتُمْ	أَنْتُمْ	entüm	siz
+L:EaAbid	عَابِدْ	عَٰبِدُونَ	âbidûne	ibadet edenler
+L:EaAbid	عَابِدْ	عَٰبِدِينَ	âbidîne	ibadet edenler(i)
+R:1S	أَنَا	أَنَا۠	ene	ben
+S:2MP	ـكُمْ	لَكُمْ	leküm	sizin için, size
+S:2MP	ـكُمْ	عَلَيْكُمْ	aleyküm	üzerinize, size
+S:2MP	ـكُمْ	مِنْكُمْ	minküm	sizden
+S:1S	ـِي / ـنِي	إِنِّى	innî	şüphesiz ben
+S:1S	ـِي / ـنِي	رَبِّى	rabbî	Rabbim
+S:1S	ـِي / ـنِي	لِى	lî	benim için, bana
+R:3MS	هُوَ	هُوَ	hüve	o
+L:>aHad	أَحَدْ	أَحَدًا	ehaden	birini, (hiç) kimseyi
+L:>aHad	أَحَدْ	أَحَدٍ	ehadin	biri, (hiç)biri
+L:>aHad	أَحَدْ	أَحَدَكُمُ	ehadekümü	birinizi, birinize
+L:lam	لَمْ	لَمْ	lem	-medi
+L:lam	لَمْ	أَلَمْ	elem	-medi mi?
+L:lam	لَمْ	أَوَلَمْ	eve lem	ve -medi mi?
+K:ya	يَـ	يَشَآءُ	yeşâü	diler, ister
+K:ya	يَـ	يُؤْمِنُونَ	yü’minûne	inanırlar
+K:ya	يَـ	يَعْلَمُونَ	ya’lemûne	bilirler
+V:kwn:I	كَانَ	كَانَ	kâne	idi, oldu
+V:kwn:I	كَانَ	كَانُوا۟	kânû	idiler, oldular
+V:kwn:I	كَانَ	كُنْتُمْ	küntüm	idiniz, oldunuz
+S:3MS	ـهُ	بِهِۦ	bihî	onunla, ona
+S:3MS	ـهُ	لَهُۥ	lehû	onun için, ona; onundur
+S:3MS	ـهُ	عَلَيْهِ	aleyhi	onun üzerine, ona
+L:<in~	إِنَّ	إِنَّ	inne	şüphesiz
+L:<in~	إِنَّ	إِنَّهُۥ	innehû	şüphesiz o
+L:<in~	إِنَّ	إِنَّا	innâ	şüphesiz biz
+P:fa	فَ	فَلَا	felâ	artık … -me, … yok
+P:fa	فَ	فَلَمَّا	felemmâ	-ınca, … zaman
+P:fa	فَ	فَإِذَا	fe’izâ	… zaman, -ınca; bir de bakarsın
+B:II	فَعَّلَ	كَذَّبُوا۟	kezzebû	yalanladılar
+B:II	فَعَّلَ	حَرَّمَ	harrame	haram kıldı, yasakladı
+B:II	فَعَّلَ	قَدَّمَتْ	kaddemet	(o, dişil) önden gönderdi
+L:ha`*aA	هٰذَا	هَٰذَا	hâzâ	bu
+L:ha`*aA	هٰذَا	هَٰٓؤُلَآءِ	hâülâi	bunlar
+L:ha`*aA	هٰذَا	هَٰذِهِ	hâzihi	bu (dişil)
+L:bayot	بَيْتْ	بُيُوتًا	büyûten	evler
+L:bayot	بَيْتْ	اَلْبَيْتِ	el-beyti	Ev (Kâbe)
+L:bayot	بَيْتْ	بُيُوتِ	büyûti	evleri (…’ın)
+L:min	مِنْ	مِنْ	min	-den
+L:min	مِنْ	مِنْهُمْ	minhüm	onlardan
+L:min	مِنْ	مِنْهَا	minhâ	ondan (dişil)
+V:Amn:IV	آمَنَ	ءَامَنُوا۟	âmenû	iman ettiler
+V:Amn:IV	آمَنَ	يُؤْمِنُونَ	yü’minûne	iman ederler
+V:Amn:IV	آمَنَ	ءَامَنَّا	âmennâ	iman ettik
+L:xawof	خَوْفْ	خَوْفٌ	havfün	korku
+L:xawof	خَوْفْ	خَوْفًا	havfen	korkuyla
+V:Ew*:I	عَاذَ	أَعُوذُ	e’ûzü	sığınırım
+X:naas	اَلنَّاسْ	اَلنَّاسِ	en-nâsi	insanlar(ın)
+X:naas	اَلنَّاسْ	لِلنَّاسِ	lin-nâsi	insanlar için, insanlara
+X:naas	اَلنَّاسْ	بِالنَّاسِ	bin-nâsi	insanlara (karşı)
+L:malik	مَلِكْ	اَلْمَلِكُ	el-melikü	hükümdar
+L:<ila`h	إِلٰهْ	إِلَٰهَ	ilâhe	ilah (lâ ilâhe: hiçbir ilah yok)
+L:<ila`h	إِلٰهْ	إِلَٰهًا	ilâhen	bir ilah
+L:<ila`h	إِلٰهْ	ءَالِهَةً	âliheten	ilahlar
+L:$ar~	شَرّ	شَرٌّ	şerrun	kötülük; daha kötü
+L:$ar~	شَرّ	اَلشَّرُّ	eş-şerru	kötülük
+L:fiY	فِي	فِى	fî	-de, içinde
+L:fiY	فِي	فِيهَا	fîhâ	onda, orada (dişil)
+L:fiY	فِي	فِيهِ	fîhi	onda, onun içinde
+L:Sador	صَدْرْ	اَلصُّدُورِ	es-sudûri	göğüsler(in), gönüller
+L:Sador	صَدْرْ	صُدُورِكُمْ	sudûriküm	göğüsleriniz, gönülleriniz
+L:Sador	صَدْرْ	صُدُورُهُمْ	sudûruhüm	göğüsleri, gönülleri
+L:jin~ap	جِنَّة	اَلْجِنَّةِ	el-cinneti	cinler(den)
+V:xlq:I	خَلَقَ	خَلَقَ	halaka	yarattı
+V:xlq:I	خَلَقَ	خَلَقْنَا	halaknâ	yarattık
+V:xlq:I	خَلَقَ	يَخْلُقُ	yahluku	yaratır
+L:<i*aA	إِذَا	إِذَا	izâ	-dığı zaman, -ınca
+L:<i*aA	إِذَا	أَءِذَا	e’izâ	… zaman mı? (öldüğümüz zaman mı?)
+V:jyA:I	جَاءَ	جَآءَ	câe	geldi
+V:jyA:I	جَاءَ	جَآءَهُمْ	câehüm	onlara geldi
+V:jyA:I	جَاءَ	جَآءَكُمْ	câeküm	size geldi
+L:naSor	نَصْرْ	نَصْرُ	nasru	yardımı (…’ın)
+L:naSor	نَصْرْ	بِنَصْرِهِۦ	binasrihî	O’nun yardımıyla
+L:naSor	نَصْرْ	اَلنَّصْرُ	en-nasru	yardım, zafer
+L:fatoH	فَتْحْ	فَتْحًا	fethan	bir fetih, zafer
+V:rAy:I	رَأَى	تَرَ	tera	(elem tera) görmedin mi?
+V:rAy:I	رَأَى	يَرَوْا۟	yerav	(evelem yerav) görmediler mi?
+V:rAy:I	رَأَى	أَرَءَيْتُمْ	eraeytüm	gördünüz mü? ne dersiniz?
+V:dxl:I	دَخَلَ	اُدْخُلُوا۟	udhulû	girin!
+V:dxl:I	دَخَلَ	دَخَلُوا۟	dehalû	girdiler
+V:dxl:I	دَخَلَ	تَدْخُلُوا۟	tedhulû	girmeniz; (lâ ile) girmeyin
+V:sbH:II	سَبَّحَ	وَسَبِّحْ	ve sebbih	ve tesbih et!
+V:sbH:II	سَبَّحَ	يُسَبِّحُ	yüsebbihu	tesbih eder
+V:sbH:II	سَبَّحَ	يُسَبِّحُونَ	yüsebbihûne	tesbih ederler
+V:gfr:X	اِسْتَغْفَرَ	وَاسْتَغْفِرْ	vestağfir	ve bağışlanma dile!
+V:gfr:X	اِسْتَغْفَرَ	تَسْتَغْفِرْ	testağfir	bağışlanma dilersen; (lâ ile) dileme
+V:gfr:X	اِسْتَغْفَرَ	اِسْتَغْفِرُوا۟	istağfirû	bağışlanma dileyin!
+L:taw~aAb	تَوَّابْ	اَلتَّوَّابُ	et-tevvâbü	tövbeleri çok kabul eden
+V:Aty:IV	آتَى	أُوتُوا۟	ûtû	(kendilerine) verildi
+V:Aty:IV	آتَى	ءَاتَيْنَا	âteynâ	verdik
+V:Aty:IV	آتَى	أُوتِىَ	ûtiye	verildi
+L:d~unoyaA	دُنْيَا	اَلدُّنْيَا	ed-dünyâ	dünya
+L:Hasanap	حَسَنَة	حَسَنَةً	haseneten	bir iyilik, güzellik
+L:Hasanap	حَسَنَة	بِالْحَسَنَةِ	bil-haseneti	iyilikle
+L:Hasanap	حَسَنَة	اَلْحَسَنَةِ	el-haseneti	iyilik(ten)
+L:'aAxirap	آخِرَة	اَلْءَاخِرَةِ	el-âhireti	ahiret(te)
+L:'aAxirap	آخِرَة	بِالْءَاخِرَةِ	bil-âhireti	ahirete (iman)
+L:Ea*aAb	عَذَابْ	عَذَابٌ	azâbün	bir azap
+L:Ea*aAb	عَذَابْ	عَذَابًا	azâben	bir azap
+L:Ea*aAb	عَذَابْ	اَلْعَذَابِ	el-azâbi	azap(tan)
+L:naAr	نَارْ	اَلنَّارِ	en-nâri	ateş(in)
+L:naAr	نَارْ	نَارًا	nâran	bir ateş(e)
+L:naAr	نَارْ	نَارٍ	nârin	ateş(ten)
+V:gfr:I	غَفَرَ	يَغْفِرُ	yağfiru	bağışlar
+V:gfr:I	غَفَرَ	اِغْفِرْ	iğfir	bağışla!
+V:gfr:I	غَفَرَ	لِيَغْفِرَ	liyağfire	bağışlaması için
+L:wa`liday	وَالِدَيْنْ	وَبِالْوَٰلِدَيْنِ	ve bil-vâlideyni	ve anne babaya
+L:wa`liday	وَالِدَيْنْ	بِوَٰلِدَيْهِ	bivâlideyhi	anne babasına
+L:wa`liday	وَالِدَيْنْ	اَلْوَٰلِدَانِ	el-vâlidâni	anne baba
+L:mu&omin	مُؤْمِنْ	اَلْمُؤْمِنِينَ	el-mü’minîne	müminler(i), müminlere
+L:mu&omin	مُؤْمِنْ	مُؤْمِنِينَ	mü’minîne	müminler, inananlar
+L:mu&omin	مُؤْمِنْ	اَلْمُؤْمِنُونَ	el-mü’minûne	müminler
+V:qwm:I	قَامَ	تَقُومُ	tekûmü	kopar (kıyamet); kalkarsın
+V:qwm:I	قَامَ	يَقُومُ	yekûmü	kalkar, ayakta durur
+V:qwm:I	قَامَ	قَامُوا۟	kâmû	kalktılar
+L:HisaAb	حِسَابْ	اَلْحِسَابِ	el-hisâbi	hesap(ın)
+L:HisaAb	حِسَابْ	حِسَابٍ	hisâbin	hesap (biğayri hisâbin: hesapsız)
+L:HisaAb	حِسَابْ	حِسَابًا	hisâben	bir hesap
+P:a	أَ	أَلَمْ	elem	-medi mi?
+P:a	أَ	أَفَلَا	efelâ	-mez mi? (akıl etmez misiniz?)
+P:a	أَ	أَوَلَمْ	eve lem	ve -medi mi?
+L:kayof	كَيْفَ	كَيْفَ	keyfe	nasıl
+V:fEl:I	فَعَلَ	يَفْعَلُونَ	yef’alûne	yaparlar
+V:fEl:I	فَعَلَ	تَفْعَلُوا۟	tef’alû	yapmanız; (lem ile) yapmazsanız
+V:fEl:I	فَعَلَ	يَفْعَلُ	yef’alü	yapar
+L:>aSoHa`b	أَصْحَابْ	أَصْحَٰبُ	ashâbü	ehli, arkadaşları (…’ın)
+V:jEl:I	جَعَلَ	جَعَلَ	ce’ale	kıldı, yaptı
+V:jEl:I	جَعَلَ	جَعَلْنَا	ce’alnâ	kıldık, yaptık
+V:jEl:I	جَعَلَ	جَعَلْنَٰهُ	ce’alnâhü	onu kıldık
+L:kayod	كَيْدْ	كَيْدًا	keyden	bir tuzak
+L:kayod	كَيْدْ	كَيْدُ	keydü	tuzağı (…’ın)
+V:rsl:IV	أَرْسَلَ	أَرْسَلْنَا	erselnâ	gönderdik
+V:rsl:IV	أَرْسَلَ	أَرْسَلْنَٰكَ	erselnâke	seni gönderdik
+V:rsl:IV	أَرْسَلَ	أَرْسَلَ	ersele	gönderdi
+L:Tayor	طَيْرْ	اَلطَّيْرِ	et-tayri	kuşlar(ın)
+V:rmy:I	رَمَى	يَرْمُونَ	yermûne	atarlar (iftira atarlar)
+L:HijaArap	حِجَارَة	حِجَارَةً	hicâraten	taşlar
+L:sij~iyl	سِجِّيلْ	سِجِّيلٍ	siccîlin	pişmiş çamur(dan)
+P:ka	كَ	كَذَٰلِكَ	kezâlike	işte böyle, bunun gibi
+P:ka	كَ	كَمَا	kemâ	-dığı gibi
+P:ka	كَ	كَمَثَلِ	kemeseli	… misali gibi
+V:k*b:II	كَذَّبَ	كَذَّبُوا۟	kezzebû	yalanladılar
+V:k*b:II	كَذَّبَ	كَذَّبَ	kezzebe	yalanladı
+V:k*b:II	كَذَّبَ	كَذَّبَتْ	kezzebet	yalanladı (dişil)
+L:*a`lik	ذٰلِكَ	ذَٰلِكَ	zâlike	şu, o; işte bu
+L:*a`lik	ذٰلِكَ	كَذَٰلِكَ	kezâlike	işte böyle, bunun gibi
+L:*a`lik	ذٰلِكَ	تِلْكَ	tilke	şu, o (dişil)
+L:yatiym	يَتِيمْ	اَلْيَتَٰمَىٰ	el-yetâmâ	yetimler
+L:yatiym	يَتِيمْ	اَلْيَتِيمَ	el-yetîme	yetimi
+L:TaEaAm	طَعَامْ	اَلطَّعَامَ	et-ta’âme	yemeği
+L:TaEaAm	طَعَامْ	طَعَامُ	ta’âmü	yemeği (…’ın)
+L:misokiyn	مِسْكِينْ	اَلْمِسْكِينِ	el-miskîni	yoksul(un)
+L:misokiyn	مِسْكِينْ	مِسْكِينًا	miskînen	bir yoksul
+L:wayol	وَيْلْ	وَيْلٌ	veylün	vay haline!
+L:wayol	وَيْلْ	يَٰوَيْلَنَآ	yâ veylenâ	vay halimize!
+R:3MP	هُمْ	هُمْ	hüm	onlar
+L:Ean	عَنْ	عَنْ	an	-den; hakkında
+L:Ean	عَنْ	عَنْهُمْ	anhüm	onlardan
+L:Ean	عَنْ	عَمَّا	ammâ	-dığı şeyden
+L:Salaw`p	صَلَاة	اَلصَّلَوٰةَ	es-salâte	namazı
+L:Salaw`p	صَلَاة	صَلَاتِهِمْ	salâtihim	namazları(ndan)
+L:Salaw`p	صَلَاة	بِالصَّلَوٰةِ	bis-salâti	namazla
+B:III	فَاعَلَ	نَادَىٰ	nâdâ	seslendi
+B:III	فَاعَلَ	يُسَٰرِعُونَ	yüsâri’ûne	yarışırlar, koşuşurlar
+B:III	فَاعَلَ	هَاجَرُوا۟	hâcerû	hicret ettiler, göç ettiler
+V:mnE:I	مَنَعَ	مَنَعَكَ	mene’ake	seni engelledi (seni ne alıkoydu?)
+L:yad	يَدْ	أَيْدِيهِمْ	eydîhim	elleri
+L:yad	يَدْ	يَدَيْهِ	yedeyhi	iki eli; (beyne yedeyhi) önündeki
+L:yad	يَدْ	يَدَىْ	yedey	iki eli; (beyne yedey) önünde
+L:>abaA^	أَبْ	لِأَبِيهِ	li’ebîhi	babasına
+L:>abaA^	أَبْ	يَٰٓأَبَتِ	yâ ebeti	babacığım!
+L:>abaA^	أَبْ	ءَابَآءَنَا	âbâenâ	atalarımızı
+V:gny:IV	أَغْنَى	يُغْنِى	yuğnî	fayda verir (lâ ile: vermez)
+V:gny:IV	أَغْنَى	تُغْنِىَ	tuğniye	(len ile) asla fayda vermez
+V:gny:IV	أَغْنَى	تُغْنِ	tuğni	fayda vermez (kısalmış)
+L:maAl	مَالْ	أَمْوَٰلَهُمْ	emvâlehüm	mallarını
+L:maAl	مَالْ	بِأَمْوَٰلِهِمْ	bi’emvâlihim	mallarıyla
+L:maAl	مَالْ	مَالًا	mâlen	mal, servet
+V:ksb:I	كَسَبَ	كَسَبَتْ	kesebet	kazandı (dişil)
+V:ksb:I	كَسَبَ	يَكْسِبُونَ	yeksibûne	kazanırlar
+V:ksb:I	كَسَبَ	كَسَبُوا۟	kesebû	kazandılar
+P:sa	سَ	سَيَقُولُ	seyekûlü	diyecek
+P:sa	سَ	سَيَقُولُونَ	seyekûlûne	diyecekler
+P:sa	سَ	سَتَجِدُنِىٓ	setecidünî	beni bulacaksın
+V:Sly:I	صَلِيَ	يَصْلَوْنَهَا	yaslevnehâ	ona girerler (ateşe)
+L:*uw	ذُو	ذُو	zû	sahibi
+L:*uw	ذُو	ذِى	zî	sahibi(ne)
+L:*uw	ذُو	بِذَاتِ	bizâti	(bizâtis-sudûr) göğüslerin içindekini
+L:{mora>at	اِمْرَأَة	اِمْرَأَتُ	imraetü	karısı (…’ın)
+L:{mora>at	اِمْرَأَة	اِمْرَأَتَهُۥ	imraetehû	karısını
+S:3FS	ـهَا	فِيهَا	fîhâ	onda, orada (dişil)
+S:3FS	ـهَا	بِهَا	bihâ	onunla, ona (dişil)
+S:3FS	ـهَا	مِنْهَا	minhâ	ondan (dişil)
+L:<il~aA	إِلَّا	إِلَّا	illâ	ancak, -den başka
+L:Hay~	حَيّ	اَلْحَىِّ	el-hayyi	diri olan(a)
+L:Hay~	حَيّ	حَيًّا	hayyen	diri (olarak)
+V:Ax*:I	أَخَذَ	أَخَذْنَا	ehaznâ	aldık, yakaladık
+V:Ax*:I	أَخَذَ	أَخَذَ	ehaze	aldı
+V:Ax*:I	أَخَذَ	فَأَخَذَتْهُمُ	fe’ehazethümü	böylece onları yakaladı
+L:samaA^'	سَمَاءْ	اَلسَّمَٰوَٰتِ	es-semâvâti	gökler(de)
+L:samaA^'	سَمَاءْ	اَلسَّمَآءِ	es-semâi	gök(ten)
+L:samaA^'	سَمَاءْ	سَمَٰوَٰتٍ	semâvâtin	gökler
+L:>aroD	أَرْضْ	اَلْأَرْضِ	el-ardı	yer(de), yeryüzü(nde)
+L:man	مَنْ	مَنْ	men	kim; o kimse ki
+L:man	مَنْ	لِمَنْ	limen	kimin için; … kimseye
+L:man	مَنْ	أَفَمَنْ	efemen	… kimse mi?
+L:*aA	ذَا	ذَا	zâ	bu (men zâ: kim?)
+L:Eind	عِنْدَ	عِنْدَ	inde	yanında, katında
+L:Eind	عِنْدَ	عِنْدَهُۥ	indehû	O’nun katında
+L:Eind	عِنْدَ	عِنْدَنَا	indenâ	bizim katımızda
+L:<i*on	إِذْنْ	بِإِذْنِ	bi’izni	izniyle (…’ın)
+L:<i*on	إِذْنْ	بِإِذْنِهِۦ	bi’iznihî	O’nun izniyle
+L:<i*on	إِذْنْ	بِإِذْنِى	bi’iznî	benim iznimle
+V:Elm:I	عَلِمَ	يَعْلَمُونَ	ya’lemûne	bilirler
+V:Elm:I	عَلِمَ	يَعْلَمُ	ya’lemü	bilir
+V:Elm:I	عَلِمَ	تَعْلَمُونَ	ta’lemûne	bilirsiniz
+L:bayon	بَيْنَ	بَيْنَ	beyne	arasında
+L:bayon	بَيْنَ	بَيْنَهُمْ	beynehüm	aralarında
+L:bayon	بَيْنَ	بَيْنَهُمَا	beynehümâ	ikisinin arasında
+L:xalof	خَلْفْ	خَلْفَهُمْ	halfehüm	arkalarında(ki)
+L:xalof	خَلْفْ	خَلْفِهِۦ	halfihî	arkasından
+V:HwT:IV	أَحَاطَ	أَحَاطَ	ehâta	kuşattı, kavradı
+L:$aYo'	شَيْءْ	شَىْءٍ	şey’in	(her) şey(e)
+L:$aYo'	شَيْءْ	شَيْـًٔا	şey’en	bir şey(i), hiçbir şey(i)
+L:$aYo'	شَيْءْ	بِشَىْءٍ	bişey’in	bir şey(i)
+L:Eilom	عِلْمْ	عِلْمٍ	ilmin	bir bilgi (biğayri ilmin: bilmeden)
+L:Eilom	عِلْمْ	اَلْعِلْمِ	el-ilmi	ilim, bilgi
+L:Eilom	عِلْمْ	عِلْمًا	ilmen	ilim bakımından
+V:$yA:I	شَاءَ	يَشَآءُ	yeşâü	diler
+V:$yA:I	شَاءَ	شَآءَ	şâe	diledi
+V:$yA:I	شَاءَ	نَشَآءُ	neşâü	dileriz
+V:wsE:I	وَسِعَ	وَسِعَ	vesi’a	kapladı, kuşattı
+S:3D	ـهُمَا	بَيْنَهُمَا	beynehümâ	ikisinin arasında
+S:3D	ـهُمَا	عَلَيْهِمَا	aleyhimâ	ikisinin üzerine
+S:3D	ـهُمَا	لَهُمَا	lehümâ	ikisi için, ikisine
+L:Ealiy~	عَلِيّ	اَلْعَلِىُّ	el-aliyyü	yüce olan
+L:Ealiy~	عَلِيّ	عَلِيًّا	aliyyen	yüce
+L:EaZiym	عَظِيمْ	عَظِيمٌ	azîmün	büyük(tür)
+L:EaZiym	عَظِيمْ	عَظِيمًا	azîmen	büyük
+L:EaZiym	عَظِيمْ	اَلْعَظِيمُ	el-azîmü	pek büyük olan
+L:>an	أَنْ	أَنْ	en	-mek, -mesi; ki
+L:>an	أَنْ	أَلَّا	ellâ	-memek, -memesi için
+L:>an	أَنْ	كَأَنْ	ke’en	sanki
+L:qawom	قَوْمْ	يَٰقَوْمِ	yâ kavmi	ey kavmim!
+L:qawom	قَوْمْ	لِقَوْمٍ	likavmin	bir kavim için
+L:qawom	قَوْمْ	قَوْمًا	kavmen	bir kavmi
+L:'aAya`t	آيَة	بِـَٔايَٰتِنَا	bi’âyâtinâ	ayetlerimize, ayetlerimizle
+L:'aAya`t	آيَة	بِـَٔايَٰتِ	bi’âyâti	ayetlerine (…’ın)
+L:'aAya`t	آيَة	لَءَايَٰتٍ	le’âyâtin	elbette ayetler (deliller) var
+P:la	لَ	لَقَدْ	lekad	andolsun ki, gerçekten
+P:la	لَ	لَءَايَٰتٍ	le’âyâtin	elbette ayetler (deliller) var
+P:la	لَ	لَفِى	lefî	elbette … içinde
+L:kul~	كُلّ	كُلِّ	külli	her
+L:kul~	كُلّ	بِكُلِّ	bikülli	her …i (bikülli şey’in: her şeyi)
+L:kul~	كُلّ	لِكُلِّ	likülli	her … için
+L:<in	إِنْ	إِنْ	in	eğer; değil
+L:<in	إِنْ	لَئِنْ	le’in	andolsun eğer
+L:<ilaY`	إِلَى	إِلَىٰ	ilâ	-e, -e doğru
+L:<ilaY`	إِلَى	إِلَيْهِ	ileyhi	ona, O’na
+L:<ilaY`	إِلَى	إِلَيْكَ	ileyke	sana
+L:>an~	أَنَّ	أَنَّ	enne	-dığı(nı), ki
+L:>an~	أَنَّ	أَنَّهُمْ	ennehüm	onların …dığı(nı)
+L:>an~	أَنَّ	بِأَنَّهُمْ	bi’ennehüm	onlar … olduğu için
+L:nafos	نَفْسْ	أَنْفُسَهُمْ	enfüsehüm	kendilerini
+L:nafos	نَفْسْ	نَفْسٍ	nefsin	bir can, bir kişi
+L:nafos	نَفْسْ	أَنْفُسَكُمْ	enfüseküm	kendinizi
+L:qad	قَدْ	لَقَدْ	lekad	andolsun ki, gerçekten
+L:qad	قَدْ	قَدْ	kad	gerçekten, muhakkak
+V:kfr:I	كَفَرَ	كَفَرُوا۟	keferû	inkâr ettiler
+V:kfr:I	كَفَرَ	كَفَرَ	kefera	inkâr etti
+V:kfr:I	كَفَرَ	يَكْفُرُونَ	yekfürûne	inkâr ederler
+L:rasuwl	رَسُولْ	رَسُولَهُۥ	resûlehû	O’nun elçisini
+L:rasuwl	رَسُولْ	رَسُولٌ	resûlün	bir elçi
+L:rasuwl	رَسُولْ	رَسُولًا	resûlen	bir elçi
+L:<i*	إِذْ	إِذْ	iz	hani; o zaman
+L:<i*	إِذْ	إِذًا	izen	o halde, o takdirde
+L:kita`b	كِتَابْ	اَلْكِتَٰبَ	el-kitâbe	Kitabı
+L:kita`b	كِتَابْ	كِتَٰبٌ	kitâbün	bir kitap
+L:kita`b	كِتَابْ	كِتَٰبًا	kitâben	bir kitap
+L:vum~	ثُمَّ	ثُمَّ	sümme	sonra
+L:Haq~	حَقّ	بِالْحَقِّ	bil-hakkı	hak ile, gerçekle
+L:Haq~	حَقّ	اَلْحَقُّ	el-hakku	hak, gerçek
+L:Haq~	حَقّ	حَقًّا	hakkan	gerçekten, hak olarak
+V:Aty:I	أَتَى	يَأْتِىَ	ye’tiye	gelmesi (en ile)
+V:Aty:I	أَتَى	يَأْتِ	ye’ti	gelir; gelince (kısalmış)
+V:Aty:I	أَتَى	فَأْتُوا۟	fe’tû	getirin! (bi- ile)
+L:>uwla`^}ik	أُولٰئِكَ	أُو۟لَٰٓئِكَ	ülâike	işte onlar
+L:qabol	قَبْلَ	قَبْلُ	kablü	önce(den)
+L:qabol	قَبْلَ	قَبْلِهِمْ	kablihim	onlardan önce
+L:qabol	قَبْلَ	قَبْلِكَ	kablike	senden önce
+L:>aw	أَوْ	أَوْ	ev	veya
+V:Eml:I	عَمِلَ	تَعْمَلُونَ	ta’melûne	yaparsınız
+V:Eml:I	عَمِلَ	يَعْمَلُونَ	ya’melûne	yaparlar
+V:Eml:I	عَمِلَ	عَمِلُوا۟	amilû	yaptılar
+L:xayor	خَيْرْ	خَيْرٌ	hayrun	hayır; daha hayırlı
+L:xayor	خَيْرْ	خَيْرًا	hayran	bir hayır, iyilik
+L:xayor	خَيْرْ	بِخَيْرٍ	bihayrin	bir hayırla
+V:nzl:IV	أَنْزَلَ	أُنْزِلَ	ünzile	indirildi
+V:nzl:IV	أَنْزَلَ	أَنْزَلْنَا	enzelnâ	indirdik
+V:nzl:IV	أَنْزَلَ	أَنْزَلْنَٰهُ	enzelnâhü	onu indirdik
+L:law	لَوْ	لَوْ	lev	eğer … olsaydı
+L:law	لَوْ	أَوَلَوْ	eve lev	ya … olsa da mı?
+V:dEw:I	دَعَا	يَدْعُونَ	yed’ûne	çağırırlar, yalvarırlar
+V:dEw:I	دَعَا	تَدْعُونَ	ted’ûne	çağırırsınız, yalvarırsınız
+V:dEw:I	دَعَا	اُدْعُوا۟	ud’û	çağırın!, dua edin!
+L:sabiyl	سَبِيلْ	سَبِيلِ	sebîli	yolu(nda) (…’ın)
+L:sabiyl	سَبِيلْ	سَبِيلًا	sebîlen	bir yol
+L:sabiyl	سَبِيلْ	اَلسَّبِيلِ	es-sebîli	yol(dan)
+L:>amor	أَمْرْ	أَمْرًا	emran	bir iş
+L:>amor	أَمْرْ	اَلْأَمْرِ	el-emri	iş(in), emir
+L:>amor	أَمْرْ	أَمْرُ	emru	emri (…’ın)
+L:maE	مَعَ	مَعَ	me’a	ile, beraber
+L:maE	مَعَ	مَعَهُۥ	me’ahû	onunla beraber
+L:maE	مَعَ	مَعَكُمْ	me’aküm	sizinle beraber
+S:3FP	ـهُنَّ	عَلَيْهِنَّ	aleyhinne	onların (kadınların) üzerine
+S:3FP	ـهُنَّ	لَهُنَّ	lehünne	onlar (kadınlar) için
+S:3FP	ـهُنَّ	فِيهِنَّ	fîhinne	onlarda (dişil)
+L:baEod	بَعْدَ	بَعْدِ	ba’di	sonra(sından)
+L:baEod	بَعْدَ	بَعْدِهِۦ	ba’dihî	ondan sonra
+L:baEod	بَعْدَ	بَعْدِهِمْ	ba’dihim	onlardan sonra
+L:Ealiym	عَلِيمْ	عَلِيمٌ	alîmün	her şeyi bilen(dir)
+L:Ealiym	عَلِيمْ	اَلْعَلِيمُ	el-alîmü	her şeyi bilen
+L:Ealiym	عَلِيمْ	عَلِيمًا	alîmen	her şeyi bilen
+L:baEoD	بَعْضْ	بَعْضٍ	ba’dın	bir kısım, (diğer) bir kısmı
+L:baEoD	بَعْضْ	بَعْضُهُمْ	ba’duhüm	bir kısmı, bazıları
+L:baEoD	بَعْضْ	بِبَعْضٍ	biba’dın	bir kısmıyla, diğeriyle
+L:duwn	دُونَ	دُونِ	dûni	başka(sı) (min dûni: -den başka)
+L:duwn	دُونَ	دُونِهِۦ	dûnihî	O’ndan başka
+B:VIII	اِفْتَعَلَ	تَتَّقُونَ	tettekûne	sakınırsınız
+B:VIII	اِفْتَعَلَ	يَفْتَرُونَ	yefterûne	uydururlar (yalan)
+B:VIII	اِفْتَعَلَ	اِتَّخَذُوا۟	ittehazû	edindiler
+V:wqy:VIII	اِتَّقَى	اِتَّقُوا۟	ittekû	sakının!
+V:wqy:VIII	اِتَّقَى	تَتَّقُونَ	tettekûne	sakınırsınız
+V:wqy:VIII	اِتَّقَى	يَتَّقُونَ	yettekûne	sakınırlar
+L:>am	أَمْ	أَمْ	em	yoksa
+L:>am	أَمْ	أَمَّنْ	emmen	yoksa kim?
+L:>am	أَمْ	أَمَّا	emmâ	… ise, … e gelince
+V:rwd:IV	أَرَادَ	يُرِيدُ	yürîdü	ister
+V:rwd:IV	أَرَادَ	أَرَادَ	erâde	istedi
+V:rwd:IV	أَرَادَ	يُرِيدُونَ	yürîdûne	isterler
+L:Sa`liH	صَالِحْ	اَلصَّٰلِحَٰتِ	es-sâlihâti	salih amelleri, iyi işleri
+L:Sa`liH	صَالِحْ	صَٰلِحًا	sâlihan	salih, iyi (bir iş)
+L:Sa`liH	صَالِحْ	اَلصَّٰلِحِينَ	es-sâlihîne	salihler(den)
+L:lam~aA	لَمَّا	لَمَّا	lemmâ	-ınca, … zaman
+L:jan~ap	جَنَّة	جَنَّٰتٍ	cennâtin	cennetler, bahçeler
+L:jan~ap	جَنَّة	اَلْجَنَّةِ	el-cenneti	cennet(in)
+L:jan~ap	جَنَّة	جَنَّةٌ	cennetün	bir cennet, bahçe
+L:muwsaY`	مُوسَى	مُوسَىٰ	mûsâ	Mûsâ
+L:muwsaY`	مُوسَى	يَٰمُوسَىٰ	yâ mûsâ	ey Mûsâ!
+V:tbE:VIII	اِتَّبَعَ	اِتَّبَعَ	ittebe’a	uydu
+V:tbE:VIII	اِتَّبَعَ	يَتَّبِعُونَ	yettebi’ûne	uyarlar
+V:tbE:VIII	اِتَّبَعَ	تَتَّبِعُوا۟	tettebi’û	(lâ ile) uymayın
+L:{bon	اِبْنْ	بَنِىٓ	benî	oğulları (…’nın)
+L:{bon	اِبْنْ	يَٰبَنِىٓ	yâ benî	ey …oğulları!
+L:{bon	اِبْنْ	اِبْنُ	ibnü	oğlu (…’ın)
+L:Hat~aY`	حَتَّى	حَتَّىٰ	hattâ	-e kadar, ta ki
+L:ZaAlim	ظَالِمْ	اَلظَّٰلِمِينَ	ez-zâlimîne	zalimler(i), zalimlere
+L:ZaAlim	ظَالِمْ	اَلظَّٰلِمُونَ	ez-zâlimûne	zalimler
+L:ZaAlim	ظَالِمْ	لِلظَّٰلِمِينَ	liz-zâlimîne	zalimler için, zalimlere
+L:bal	بَلْ	بَلْ	bel	hayır, bilakis
+L:Eabod	عَبْدْ	عِبَادِهِۦ	ibâdihî	O’nun kulları(ndan)
+L:Eabod	عَبْدْ	عِبَادِنَا	ibâdinâ	kullarımız(dan)
+L:Eabod	عَبْدْ	عِبَادِى	ibâdî	kullarım
+V:Ax*:VIII	اِتَّخَذَ	اِتَّخَذُوا۟	ittehazû	edindiler
+V:Ax*:VIII	اِتَّخَذَ	اِتَّخَذَ	ittehaze	edindi
+V:Ax*:VIII	اِتَّخَذَ	تَتَّخِذُوا۟	tettehizû	edinmeniz; (lâ ile) edinmeyin
+L:m~ubiyn	مُبِينْ	مُبِينٌ	mübînün	apaçık
+L:m~ubiyn	مُبِينْ	اَلْمُبِينُ	el-mübînü	apaçık olan
+L:m~ubiyn	مُبِينْ	مُبِينًا	mübînen	apaçık
+L:qalob	قَلْبْ	قُلُوبِهِمْ	kulûbihim	kalpleri(nde)
+L:qalob	قَلْبْ	قُلُوبِ	kulûbi	kalpleri (…’ın)
+L:qalob	قَلْبْ	قُلُوبِكُمْ	kulûbiküm	kalpleriniz(de)
+L:la`kin	لٰكِنْ	لَٰكِنِ	lâkini	fakat, ama
+V:Zlm:I	ظَلَمَ	ظَلَمُوا۟	zalemû	zulmettiler
+V:Zlm:I	ظَلَمَ	يُظْلَمُونَ	yuzlemûne	haksızlığa uğratılırlar (lâ ile: uğratılmazlar)
+V:Zlm:I	ظَلَمَ	ظَلَمَ	zaleme	zulmetti
+L:raHomap	رَحْمَة	رَحْمَةً	rahmeten	bir rahmet
+L:raHomap	رَحْمَة	رَحْمَتِهِۦ	rahmetihî	O’nun rahmeti(nden)
+L:raHomap	رَحْمَة	بِرَحْمَةٍ	birahmetin	bir rahmetle
+V:sAl:I	سَأَلَ	أَسْـَٔلُكُمْ	es’elüküm	sizden isterim (lâ ile: istemem)
+V:sAl:I	سَأَلَ	يَسْـَٔلُونَكَ	yes’elûneke	sana sorarlar
+V:sAl:I	سَأَلَ	سَأَلْتَهُمْ	seeltehüm	onlara sordun (le’in ile: sorsan)
+L:>ahol	أَهْلْ	أَهْلِ	ehli	ehli, halkı (…’ın)
+L:>ahol	أَهْلْ	يَٰٓأَهْلَ	yâ ehle	ey … ehli!
+L:>ahol	أَهْلْ	أَهْلِهِۦ	ehlihî	ailesi(ne), halkı
+L:>ajor	أَجْرْ	أَجْرًا	ecran	bir ücret, mükâfat
+L:>ajor	أَجْرْ	أَجْرٌ	ecrun	bir mükâfat
+L:>ajor	أَجْرْ	أَجْرِىَ	ecriye	ücretim, mükâfatım
+L:laEal~	لَعَلَّ	لَعَلَّكُمْ	le’alleküm	umulur ki siz …
+L:laEal~	لَعَلَّ	لَعَلَّهُمْ	le’allehüm	umulur ki onlar …
+L:laEal~	لَعَلَّ	لَعَلَّ	le’alle	umulur ki, belki
+L:Hakiym	حَكِيمْ	حَكِيمٌ	hakîmün	hikmet sahibi(dir)
+L:Hakiym	حَكِيمْ	اَلْحَكِيمُ	el-hakîmü	hikmet sahibi olan
+L:Hakiym	حَكِيمْ	حَكِيمًا	hakîmen	hikmet sahibi
+L:Eaziyz	عَزِيزْ	اَلْعَزِيزُ	el-azîzü	üstün, güçlü olan
+L:Eaziyz	عَزِيزْ	عَزِيزٌ	azîzün	üstün, güçlü(dür)
+L:Eaziyz	عَزِيزْ	عَزِيزًا	azîzen	üstün, güçlü
+V:wjd:I	وَجَدَ	تَجِدَ	tecide	bulursun (len ile: asla bulamazsın)
+V:wjd:I	وَجَدَ	يَجِدُونَ	yecidûne	bulurlar
+V:wjd:I	وَجَدَ	وَجَدْنَا	vecednâ	bulduk
+L:lan	لَنْ	لَنْ	len	asla … -meyecek
+L:gafuwr	غَفُورْ	غَفُورٌ	ğafûrun	çok bağışlayan(dır)
+L:gafuwr	غَفُورْ	غَفُورًا	ğafûran	çok bağışlayan
+L:gafuwr	غَفُورْ	اَلْغَفُورُ	el-ğafûru	çok bağışlayan olan
+L:qawol	قَوْلْ	قَوْلًا	kavlen	bir söz
+L:qawol	قَوْلْ	اَلْقَوْلُ	el-kavlü	söz
+L:qawol	قَوْلْ	قَوْلَ	kavle	sözü (…’ın)
+V:lys:I	لَيْسَ	لَيْسَ	leyse	değildir, yoktur
+V:lys:I	لَيْسَ	أَلَيْسَ	eleyse	değil midir?
+L:malak	مَلَكْ	اَلْمَلَٰٓئِكَةُ	el-melâiketü	melekler
+L:malak	مَلَكْ	لِلْمَلَٰٓئِكَةِ	lil-melâiketi	meleklere
+L:malak	مَلَكْ	مَلَكٌ	melekün	bir melek
+L:maval	مَثَلْ	مَثَلًا	meselen	bir misal, örnek
+L:maval	مَثَلْ	كَمَثَلِ	kemeseli	… misali gibi
+L:maval	مَثَلْ	مَثَلُ	meselü	misali, durumu (…’ın)
+V:xrj:IV	أَخْرَجَ	فَأَخْرَجْنَا	fe’ahracnâ	böylece çıkardık
+V:xrj:IV	أَخْرَجَ	أَخْرَجَ	ahrace	çıkardı
+V:xrj:IV	أَخْرَجَ	يُخْرِجُ	yuhricü	çıkarır
+V:Akl:I	أَكَلَ	كُلُوا۟	külû	yiyin!
+V:Akl:I	أَكَلَ	تَأْكُلُونَ	te’külûne	yersiniz
+V:Akl:I	أَكَلَ	يَأْكُلُونَ	ye’külûne	yerler
+L:hal	هَلْ	هَلْ	hel	…mı?
+L:waliY~	وَلِيّ	أَوْلِيَآءَ	evliyâe	dostlar, veliler
+L:waliY~	وَلِيّ	وَلِيًّا	veliyyen	bir dost, koruyucu
+L:waliY~	وَلِيّ	وَلِىٍّ	veliyyin	bir dost(tan)
+L:hudFY	هُدًى	هُدًى	hüden	bir hidayet, yol gösterici
+L:hudFY	هُدًى	اَلْهُدَىٰ	el-hüdâ	hidayet, doğru yol
+L:hudFY	هُدًى	بِالْهُدَىٰ	bil-hüdâ	hidayetle
+L:faDol	فَضْلْ	فَضْلِهِۦ	fadlihî	O’nun lütfu(ndan)
+L:faDol	فَضْلْ	فَضْلُ	fadlü	lütfu (…’ın)
+L:faDol	فَضْلْ	فَضْلًا	fadlen	bir lütuf
+L:$ayoTa`n	شَيْطَانْ	اَلشَّيْطَٰنُ	eş-şeytânü	şeytan
+L:$ayoTa`n	شَيْطَانْ	اَلشَّيَٰطِينَ	eş-şeyâtîne	şeytanlar(ı)
+L:$ayoTa`n	شَيْطَانْ	شَيْطَٰنٍ	şeytânin	bir şeytan(dan)
+L:>aw~al	أَوَّلْ	اَلْأَوَّلِينَ	el-evvelîne	öncekiler(in)
+L:>aw~al	أَوَّلْ	أَوَّلَ	evvele	ilk(i)
+L:>aw~al	أَوَّلْ	اَلْأُولَىٰ	el-ûlâ	ilk, birinci (dişil)
+V:xwf:I	خَافَ	أَخَافُ	ehâfü	korkarım
+V:xwf:I	خَافَ	تَخَفْ	tehaf	(lâ ile) korkma
+V:xwf:I	خَافَ	يَخَافُونَ	yehâfûne	korkarlar
+V:nZr:I	نَظَرَ	يَنْظُرُونَ	yenzurûne	bakarlar; beklerler
+V:nZr:I	نَظَرَ	اُنْظُرْ	unzur	bak!
+V:nZr:I	نَظَرَ	فَيَنْظُرُوا۟	feyenzurû	da baksınlar (… ki görsünler)
+L:>akovar	أَكْثَرْ	أَكْثَرَ	eksera	çoğu(nu)
+L:>akovar	أَكْثَرْ	أَكْثَرَهُمْ	ekserahüm	onların çoğu(nu)
+V:rjE:I	رَجَعَ	تُرْجَعُونَ	türce’ûne	döndürülürsünüz
+V:rjE:I	رَجَعَ	يَرْجِعُونَ	yerci’ûne	dönerler
+V:rjE:I	رَجَعَ	تُرْجَعُ	türce’u	döndürülür
+V:*kr:I	ذَكَرَ	وَاذْكُرْ	vezkür	ve an!
+V:*kr:I	ذَكَرَ	اُذْكُرُوا۟	uzkürû	anın!
+V:*kr:I	ذَكَرَ	ذُكِرَ	zükire	anıldı
+V:qtl:I	قَتَلَ	قُتِلَ	kutile	öldürüldü
+V:qtl:I	قَتَلَ	وَيَقْتُلُونَ	ve yaktülûne	ve öldürürler
+V:qtl:I	قَتَلَ	تَقْتُلُونَ	taktülûne	öldürürsünüz
+V:smE:I	سَمِعَ	يَسْمَعُونَ	yesme’ûne	işitirler
+V:smE:I	سَمِعَ	سَمِعْنَا	semi’nâ	işittik
+V:smE:I	سَمِعَ	سَمِعُوا۟	semi’û	işittiler
+L:layol	لَيْلْ	اَلَّيْلِ	el-leyli	gece(nin)
+L:layol	لَيْلْ	بِالَّيْلِ	bil-leyli	geceleyin
+L:layol	لَيْلْ	لَيْلًا	leylen	bir gece, geceleyin
+V:Amr:I	أَمَرَ	أَمَرَ	emera	emretti
+V:Amr:I	أَمَرَ	أُمِرْتُ	ümirtü	emrolundum
+V:Amr:I	أَمَرَ	يَأْمُرُ	ye’müru	emreder
+L:*ikor	ذِكْرْ	ذِكْرًا	zikran	bir zikir, öğüt
+L:*ikor	ذِكْرْ	ذِكْرِ	zikri	anılması, anmak (…’ı)
+L:*ikor	ذِكْرْ	اَلذِّكْرَ	ez-zikra	Zikri (Kur’an’ı), öğüdü
+R:1P	نَحْنُ	نَحْنُ	nahnü	biz
+L:lawolaA^	لَوْلَا	لَوْلَآ	levlâ	… olmasaydı; -meli değil miydi?
+L:n~abiY~	نَبِيّ	اَلنَّبِىُّ	en-nebiyyü	Peygamber
+L:n~abiY~	نَبِيّ	اَلنَّبِيِّۦنَ	en-nebiyyîne	peygamberler(i)
+L:n~abiY~	نَبِيّ	نَبِىٍّ	nebiyyin	bir peygamber
+L:xa`lid	خَالِدْ	خَٰلِدِينَ	hâlidîne	ebedi kalmak üzere
+L:xa`lid	خَالِدْ	خَٰلِدُونَ	hâlidûne	ebedi kalıcıdırlar
+L:xa`lid	خَالِدْ	خَٰلِدًا	hâliden	ebedi kalmak üzere (tekil)
+L:mivol	مِثْلْ	مِثْلَ	misle	benzerini
+L:mivol	مِثْلْ	مِثْلِهِۦ	mislihî	onun benzeri(nden)
+L:mivol	مِثْلْ	بِمِثْلِ	bimisli	benzerini (getirmek)
+L:jahan~am	جَهَنَّمْ	جَهَنَّمَ	cehenneme	cehennem
+L:jahan~am	جَهَنَّمْ	لِجَهَنَّمَ	licehenneme	cehennem için
+L:zawoj	زَوْجْ	أَزْوَٰجًا	ezvâcen	eşler, çiftler
+L:zawoj	زَوْجْ	زَوْجٍ	zevcin	(her) çift(ten), tür(den)
+L:zawoj	زَوْجْ	زَوْجَيْنِ	zevceyni	iki eş, çift
+L:Hayaw`p	حَيَاة	اَلْحَيَوٰةِ	el-hayâti	hayat(ın)
+L:Hayaw`p	حَيَاة	حَيَاتُنَا	hayâtünâ	hayatımız
+L:Hayaw`p	حَيَاة	بِالْحَيَوٰةِ	bil-hayâti	hayata, hayatla
+V:jzy:I	جَزَى	نَجْزِى	neczî	karşılık veririz
+V:jzy:I	جَزَى	تُجْزَوْنَ	tüczevne	karşılık görürsünüz
+V:jzy:I	جَزَى	لِيَجْزِىَ	liyecziye	karşılık vermesi için
+L:>aliym	أَلِيمْ	أَلِيمٌ	elîmün	acı (bir…), elem verici
+L:>aliym	أَلِيمْ	أَلِيمًا	elîmen	acı (bir…)
+L:>aliym	أَلِيمْ	اَلْأَلِيمَ	el-elîme	acı olan
+V:wHy:IV	أَوْحَى	أَوْحَيْنَآ	evhaynâ	vahyettik
+V:wHy:IV	أَوْحَى	يُوحَىٰٓ	yûhâ	vahyolunur
+V:wHy:IV	أَوْحَى	أُوحِىَ	ûhiye	vahyolundu
+R:2MS	أَنْتَ	أَنْتَ	ente	sen
+V:TwE:IV	أَطَاعَ	أَطِيعُوا۟	etî’û	itaat edin!
+V:TwE:IV	أَطَاعَ	وَأَطِيعُونِ	ve etî’ûni	ve bana itaat edin!
+V:TwE:IV	أَطَاعَ	وَأَطَعْنَا	ve eta’nâ	ve itaat ettik
+L:firoEawon	فِرْعَوْنْ	فِرْعَوْنَ	fir’avne	Firavun
+L:Eamal	عَمَلْ	أَعْمَٰلَهُمْ	a’mâlehüm	amellerini, yaptıklarını
+L:Eamal	عَمَلْ	عَمَلًا	amelen	bir amel, iş
+L:Eamal	عَمَلْ	أَعْمَٰلُكُمْ	a’mâlüküm	amelleriniz
+V:$rk:IV	أَشْرَكَ	يُشْرِكُونَ	yüşrikûne	ortak koşarlar
+V:$rk:IV	أَشْرَكَ	أَشْرَكُوا۟	eşrakû	ortak koştular
+V:$rk:IV	أَشْرَكَ	تُشْرِكُونَ	tüşrikûne	ortak koşarsınız
+L:quro'aAn	قُرْآنْ	اَلْقُرْءَانَ	el-kur’âne	Kur’an’ı
+L:quro'aAn	قُرْآنْ	قُرْءَانًا	kur’ânen	bir Kur’an (okunan kitap)
+V:wEd:I	وَعَدَ	تُوعَدُونَ	tû’adûne	size vaat edilir
+V:wEd:I	وَعَدَ	وَعَدَ	ve’ade	vaat etti
+V:wEd:I	وَعَدَ	يُوعَدُونَ	yû’adûne	onlara vaat edilir
+L:wajoh	وَجْهْ	وَجْهَكَ	vecheke	yüzünü
+L:wajoh	وَجْهْ	وُجُوهَكُمْ	vücûheküm	yüzlerinizi
+L:wajoh	وَجْهْ	وُجُوهٌ	vücûhün	yüzler
+L:qaliyl	قَلِيلْ	قَلِيلًا	kalîlen	az
+L:qaliyl	قَلِيلْ	قَلِيلٌ	kalîlün	az(dır)
+V:nfq:IV	أَنْفَقَ	يُنْفِقُونَ	yünfikûne	infak ederler, harcarlar
+V:nfq:IV	أَنْفَقَ	تُنْفِقُوا۟	tünfikû	infak etmeniz, harcamanız
+V:nfq:IV	أَنْفَقَ	أَنْفَقُوا۟	enfakû	infak ettiler
+L:yamiyn	يَمِينْ	اَلْيَمِينِ	el-yemîni	sağ (taraf)
+L:yamiyn	يَمِينْ	أَيْمَٰنِهِمْ	eymânihim	yeminleri; sağları
+L:yamiyn	يَمِينْ	أَيْمَٰنُكُمْ	eymânüküm	yeminleriniz; sağ elleriniz
+L:<insa`n	إِنْسَانْ	اَلْإِنْسَٰنُ	el-insânü	insan
+L:<insa`n	إِنْسَانْ	لِلْإِنْسَٰنِ	lil-insâni	insan için, insana
+L:qiya`map	قِيَامَة	اَلْقِيَٰمَةِ	el-kıyâmeti	kıyamet(in) (yevmel-kıyâmeti: kıyamet günü)
+V:Dll:IV	أَضَلَّ	يُضِلُّ	yudıllü	saptırır
+V:Dll:IV	أَضَلَّ	يُضْلِلِ	yudlili	saptırırsa (kısalmış)
+V:Dll:IV	أَضَلَّ	أَضَلَّ	edalle	saptırdı
+V:Hbb:IV	أَحَبَّ	يُحِبُّ	yuhibbü	sever
+V:Hbb:IV	أَحَبَّ	تُحِبُّونَ	tuhibbûne	seversiniz
+V:Hbb:IV	أَحَبَّ	يُحِبُّونَ	yuhibbûne	severler
+L:yawoma}i*	يَوْمَئِذٍ	يَوْمَئِذٍ	yevmeizin	o gün
+L:<ibora`hiym	إِبْرَاهِيمْ	إِبْرَٰهِيمَ	ibrâhîme	İbrâhîm
+L:<ibora`hiym	إِبْرَاهِيمْ	يَٰٓإِبْرَٰهِيمُ	yâ ibrâhîmü	ey İbrâhîm!
+L:>uxot	أَخْ	أَخِيهِ	ehîhi	kardeşi(ne)
+L:>uxot	أَخْ	أَخِى	ehî	kardeşim
+L:>uxot	أَخْ	إِخْوَٰنِهِنَّ	ihvânihinne	kardeşleri(nin) (kadınların)
+V:twb:I	تَابَ	تَابَ	tâbe	tövbe etti; tövbeyi kabul etti
+V:twb:I	تَابَ	تَابُوا۟	tâbû	tövbe ettiler
+V:twb:I	تَابَ	يَتُوبُ	yetûbü	tövbeyi kabul eder; tövbe eder
+L:kaviyr	كَثِيرْ	كَثِيرًا	kesîran	çok
+L:kaviyr	كَثِيرْ	كَثِيرٍ	kesîrin	çok(tan)
+V:rzq:I	رَزَقَ	رَزَقْنَٰهُمْ	razaknâhüm	onlara rızık olarak verdik
+V:rzq:I	رَزَقَ	رَزَقْنَٰكُمْ	razaknâküm	size rızık olarak verdik
+V:rzq:I	رَزَقَ	رَزَقَكُمُ	razakakümü	sizi rızıklandırdı
+V:tlw:I	تَلَا	تُتْلَىٰ	tütlâ	okunur
+V:tlw:I	تَلَا	يَتْلُوا۟	yetlû	okur
+V:tlw:I	تَلَا	يُتْلَىٰ	yütlâ	okunur
+L:>um~ap	أُمَّة	أُمَّةٍ	ümmetin	bir ümmet
+L:>um~ap	أُمَّة	أُمَمٍ	ümemin	ümmetler
+L:SaAdiq	صَادِقْ	صَٰدِقِينَ	sâdıkîne	doğru sözlüler (iseniz)
+L:SaAdiq	صَادِقْ	اَلصَّٰدِقِينَ	es-sâdıkîne	doğru sözlüler(i)
+L:SaAdiq	صَادِقْ	لَصَٰدِقُونَ	lesâdıkûne	elbette doğru söyleyenler(dir)
+V:nSr:I	نَصَرَ	يُنْصَرُونَ	yunsarûne	yardım görürler
+V:nSr:I	نَصَرَ	تُنْصَرُونَ	tunsarûne	yardım görürsünüz
+V:nSr:I	نَصَرَ	اُنْصُرْنِى	unsurnî	bana yardım et!
+V:Swb:IV	أَصَابَ	تُصِبْهُمْ	tusıbhüm	onlara isabet ederse, başlarına gelirse
+V:Swb:IV	أَصَابَ	أَصَابَ	esâbe	isabet etti, başa geldi
+V:Swb:IV	أَصَابَ	أَصَابَهُمْ	esâbehüm	başlarına geldi
+V:qDy:I	قَضَى	لَقُضِىَ	lekudıye	elbette hükmolunurdu (iş bitirilirdi)
+V:qDy:I	قَضَى	قُضِىَ	kudıye	hükmolundu, bitirildi
+V:qDy:I	قَضَى	يَقْضِى	yakdî	hükmeder
+L:maA^'	مَاءْ	مَآءً	mâen	bir su
+L:maA^'	مَاءْ	اَلْمَآءَ	el-mâe	suyu
+L:maA^'	مَاءْ	بِمَآءٍ	bimâin	bir suyla
+R:3FS	هِيَ	هِىَ	hiye	o (dişil)
+L:na*iyr	نَذِيرْ	نَذِيرٌ	nezîrun	bir uyarıcı
+L:na*iyr	نَذِيرْ	نَذِيرًا	nezîran	bir uyarıcı (olarak)
+L:na*iyr	نَذِيرْ	وَنُذُرِ	ve nüzüri	ve uyarılarım
+V:xrj:I	خَرَجَ	يَخْرُجُ	yahrucü	çıkar
+V:xrj:I	خَرَجَ	يَخْرُجُوا۟	yahrucû	çıkmaları (en/hattâ ile)
+V:xrj:I	خَرَجَ	خَرَجُوا۟	haracû	çıktılar
+L:Eayon	عَيْنْ	وَعُيُونٍ	ve uyûnin	ve pınarlar
+L:Eayon	عَيْنْ	عَيْنًا	aynen	bir pınar
+L:Eayon	عَيْنْ	بِأَعْيُنِنَا	bi’a’yüninâ	gözlerimizin önünde
+L:$ahiyd	شَهِيدْ	شَهِيدًا	şehîden	şahit
+L:$ahiyd	شَهِيدْ	شَهِيدٌ	şehîdün	şahit(tir)
+L:$ahiyd	شَهِيدْ	شُهَدَآءَ	şühedâe	şahitler
+L:nisaA^'	نِسَاءْ	اَلنِّسَآءِ	en-nisâi	kadınlar(dan)
+L:nisaA^'	نِسَاءْ	نِسَآءَكُمْ	nisâeküm	kadınlarınızı, eşlerinizi
+L:nisaA^'	نِسَاءْ	نِسَآءَهُمْ	nisâehüm	kadınlarını
+V:Sbr:I	صَبَرَ	صَبَرُوا۟	saberû	sabrettiler
+V:Sbr:I	صَبَرَ	فَاصْبِرْ	fesbir	öyleyse sabret!
+V:Sbr:I	صَبَرَ	وَاصْبِرْ	vesbir	ve sabret!
+L:walad	وَلَدْ	وَلَدًا	veleden	bir çocuk, evlat
+L:walad	وَلَدْ	وَلَدٌ	veledün	bir çocuk
+L:walad	وَلَدْ	أَوْلَٰدُهُمْ	evlâdühüm	çocukları
+S:2D	ـكُمَا	رَبِّكُمَا	rabbikümâ	ikinizin Rabbi(nin)
+S:2D	ـكُمَا	لَكُمَا	lekümâ	ikiniz için, ikinize
+L:rizoq	رِزْقْ	رِزْقًا	rızkan	bir rızık
+L:rizoq	رِزْقْ	اَلرِّزْقَ	er-rızka	rızkı
+L:rizoq	رِزْقْ	رِزْقٍ	rızkın	bir rızık(tan)
+V:jry:I	جَرَى	تَجْرِى	tecrî	akar (dişil: ırmaklar)
+V:jry:I	جَرَى	يَجْرِى	yecrî	akar, akıp gider
+L:qaroyap	قَرْيَة	قَرْيَةٍ	karyetin	bir şehir, kasaba
+L:qaroyap	قَرْيَة	اَلْقُرَىٰ	el-kurâ	şehirler, kasabalar
+L:qaroyap	قَرْيَة	اَلْقَرْيَةِ	el-karyeti	şehir(in), kasaba
+V:Drb:I	ضَرَبَ	ضَرَبَ	darabe	vurdu; (misal) verdi
+V:Drb:I	ضَرَبَ	اِضْرِبْ	idrib	vur!; (misal) ver!
+V:Drb:I	ضَرَبَ	ضَرَبُوا۟	darabû	vurdular; (misal) verdiler
+L:$adiyd	شَدِيدْ	شَدِيدُ	şedîdü	şiddetli(dir) (şedîdül-ıkâb: azabı şiddetli)
+L:$adiyd	شَدِيدْ	شَدِيدًا	şedîden	şiddetli
+L:$adiyd	شَدِيدْ	لَشَدِيدٌ	leşedîdün	elbette şiddetlidir
+L:>am~aA	أَمَّا	أَمَّا	emmâ	… ise, … e gelince
+V:mss:I	مَسَّ	مَسَّ	messe	dokundu, başa geldi
+V:mss:I	مَسَّ	مَسَّهُ	messehü	ona dokundu, başına geldi
+V:mss:I	مَسَّ	تَمَسُّوهُنَّ	temessûhünne	onlara (kadınlara) dokunmanız
+V:Dll:I	ضَلَّ	ضَلَّ	dalle	saptı
+V:Dll:I	ضَلَّ	ضَلُّوا۟	dallû	saptılar
+V:Dll:I	ضَلَّ	يَضِلُّ	yedıllü	sapar
+L:nahaAr	نَهَارْ	اَلنَّهَارِ	en-nehâri	gündüz(ün)
+V:qwm:IV	أَقَامَ	وَأَقِيمُوا۟	ve ekîmû	ve (dosdoğru) kılın!
+V:qwm:IV	أَقَامَ	وَأَقَامُوا۟	ve ekâmû	ve (dosdoğru) kıldılar
+V:qwm:IV	أَقَامَ	يُقِيمُونَ	yukîmûne	(dosdoğru) kılarlar
+V:qtl:III	قَاتَلَ	يُقَٰتِلُوكُمْ	yukâtilûküm	sizinle savaşmaları (lem ile: savaşmadılar)
+V:qtl:III	قَاتَلَ	يُقَٰتِلُونَكُمْ	yukâtilûneküm	sizinle savaşırlar
+V:qtl:III	قَاتَلَ	يُقَٰتِلُونَ	yukâtilûne	savaşırlar
+V:lqy:IV	أَلْقَى	وَأَلْقَيْنَا	ve elkaynâ	ve attık, bıraktık
+V:lqy:IV	أَلْقَى	أَلْقُوا۟	elkû	atın!, bırakın!
+V:lqy:IV	أَلْقَى	يُلْقِى	yulkî	atar, bırakır
+V:bEv:I	بَعَثَ	يُبْعَثُونَ	yub’asûne	diriltilirler
+V:bEv:I	بَعَثَ	بَعَثْنَا	be’asnâ	gönderdik; dirilttik
+V:bEv:I	بَعَثَ	بَعَثَ	be’ase	gönderdi; diriltti
+L:mujorim	مُجْرِمْ	اَلْمُجْرِمِينَ	el-mücrimîne	suçlular(ı), suçlulara
+L:mujorim	مُجْرِمْ	اَلْمُجْرِمُونَ	el-mücrimûne	suçlular
+L:mujorim	مُجْرِمْ	مُجْرِمِينَ	mücrimîne	suçlular
+L:nahar	نَهَرْ	اَلْأَنْهَٰرُ	el-enhâru	ırmaklar
+L:nahar	نَهَرْ	وَأَنْهَٰرٌ	ve enhârun	ve ırmaklar
+L:jamiyE	جَمِيعْ	جَمِيعًا	cemî’an	hep birlikte, hepsi
+L:jamiyE	جَمِيعْ	جَمِيعٌ	cemî’un	hepsi, topluca
+L:baSiyr	بَصِيرْ	بَصِيرٌ	basîrun	her şeyi gören(dir)
+L:baSiyr	بَصِيرْ	بَصِيرًا	basîran	her şeyi gören
+L:baSiyr	بَصِيرْ	اَلْبَصِيرُ	el-basîru	her şeyi gören (olan)
+L:bay~ina`t	بَيِّنَاتْ	بِالْبَيِّنَٰتِ	bil-beyyinâti	apaçık delillerle
+L:bay~ina`t	بَيِّنَاتْ	بَيِّنَٰتٍ	beyyinâtin	apaçık deliller
+L:bay~ina`t	بَيِّنَاتْ	اَلْبَيِّنَٰتُ	el-beyyinâtü	apaçık deliller
+L:niEomap	نِعْمَة	نِعْمَتَ	ni’mete	nimetini (…’ın)
+L:niEomap	نِعْمَة	نِعْمَةَ	ni’mete	nimetini (…’ın)
+L:niEomap	نِعْمَة	نِعْمَتَهُۥ	ni’metehû	O’nun nimetini
+V:zyd:I	زَادَ	يَزِيدُ	yezîdü	artırır
+V:zyd:I	زَادَ	زَادَهُمْ	zâdehüm	onlarda artırdı (onları artırdı)
+L:suw^'	سُوءْ	سُوٓءُ	sûü	kötülüğü, kötüsü (…’ın)
+L:suw^'	سُوءْ	اَلسُّوٓءَ	es-sûe	kötülüğü
+L:suw^'	سُوءْ	سُوٓءًا	sûen	bir kötülük
+L:xaloq	خَلْقْ	اَلْخَلْقَ	el-halka	yaratmayı, yaratılışı
+L:xaloq	خَلْقْ	خَلْقٍ	halkın	bir yaratılış
+L:xaloq	خَلْقْ	خَلْقًا	halkan	yaratılış(ça)
+L:mut~aqiyn	مُتَّقِينْ	اَلْمُتَّقِينَ	el-müttekîne	müttakiler(i)
+L:mut~aqiyn	مُتَّقِينْ	لِلْمُتَّقِينَ	lil-müttekîne	müttakiler için
+L:mut~aqiyn	مُتَّقِينْ	اَلْمُتَّقُونَ	el-müttekûne	müttakiler
+L:taHot	تَحْتَ	تَحْتِهَا	tahtihâ	onun altından
+L:taHot	تَحْتَ	تَحْتَ	tahte	altında
+L:taHot	تَحْتَ	تَحْتِهِمُ	tahtihimü	onların altından
+L:Eaduw~	عَدُوّ	عَدُوٌّ	adüvvün	bir düşman
+L:Eaduw~	عَدُوّ	عَدُوًّا	adüvven	bir düşman
+L:Eaduw~	عَدُوّ	أَعْدَآءً	a’dâen	düşmanlar
+V:Eql:I	عَقَلَ	تَعْقِلُونَ	ta’kılûne	akıl edersiniz
+V:Eql:I	عَقَلَ	يَعْقِلُونَ	ya’kılûne	akıl ederler
+L:mawot	مَوْتْ	اَلْمَوْتِ	el-mevti	ölüm(ün)
+L:mawot	مَوْتْ	مَوْتِهَا	mevtihâ	ölümü(nden) (dişil)
+L:>aEolam	أَعْلَمْ	أَعْلَمُ	a’lemü	daha iyi bilen
+L:gayob	غَيْبْ	اَلْغَيْبِ	el-ğaybi	gayb, görünmeyen
+L:gayob	غَيْبْ	بِالْغَيْبِ	bil-ğaybi	gayba (iman); görmeden
+L:>ajal	أَجَلْ	أَجَلٍ	ecelin	bir süre(ye)
+L:>ajal	أَجَلْ	أَجَلُهُمْ	ecelühüm	ecelleri, süreleri
+L:>ajal	أَجَلْ	أَجَلَهُنَّ	ecelehünne	sürelerini (kadınların)
+V:fry:VIII	اِفْتَرَى	يَفْتَرُونَ	yefterûne	uydururlar
+V:fry:VIII	اِفْتَرَى	اِفْتَرَىٰ	ifterâ	uydurdu
+V:fry:VIII	اِفْتَرَى	اِفْتَرَىٰهُ	ifterâhü	onu uydurdu
+V:hlk:IV	أَهْلَكَ	أَهْلَكْنَا	ehleknâ	helak ettik
+V:hlk:IV	أَهْلَكَ	أَهْلَكْنَٰهُمْ	ehleknâhüm	onları helak ettik
+V:ktb:I	كَتَبَ	كُتِبَ	kütibe	yazıldı, farz kılındı
+V:ktb:I	كَتَبَ	يَكْتُبُونَ	yektübûne	yazarlar
+V:ktb:I	كَتَبَ	كَتَبْنَا	ketebnâ	yazdık
+B:V	تَفَعَّلَ	تَذَكَّرُونَ	tezekkerûne	öğüt alırsınız, düşünürsünüz
+B:V	تَفَعَّلَ	يَتَفَكَّرُونَ	yetefekkerûne	düşünürler
+B:V	تَفَعَّلَ	تَبَيَّنَ	tebeyyene	açığa çıktı, belli oldu
+V:*kr:V	تَذَكَّرَ	تَذَكَّرُونَ	tezekkerûne	öğüt alırsınız
+V:*kr:V	تَذَكَّرَ	يَتَذَكَّرُونَ	yetezekkerûne	öğüt alırlar
+V:*kr:V	تَذَكَّرَ	يَتَذَكَّرُ	yetezekkeru	öğüt alır
